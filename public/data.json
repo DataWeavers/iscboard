@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-10T01:56:33.559Z",
+  "lastUpdated": "2026-12-11T04:58:21.711Z",
   "messages": [
+    {
+      "key": "professor or associate professor in information systems and innovation lse closing 11 january 2027",
+      "subject": "Professor or Associate Professor in Information Systems and Innovation, LSE (closing 11 January 2027)",
+      "sender": "Youngjin Yoo",
+      "date": "2026-12-10T13:22:11.000Z",
+      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;df425075.2612B",
+      "snippet": "Dear colleagues, The Information Systems and Innovation (ISI) Faculty Group at the LSE Department of Management is looking for a Professor or Associate Professor. Established in 1968, we are one of the oldest information systems groups in the world. Our programme has produced over 200 PhDs, many of whom became leading scholars in our field, and graduates of our MSc programme now lead at Microsoft, Amazon, McKinsey, HSBC and other global companies. [...]",
+      "typeTags": [
+        "Job Posting"
+      ],
+      "topicTags": [],
+      "eventTags": [],
+      "reposts": [
+        "2026-12-10T13:22:11.000Z"
+      ]
+    },
     {
       "key": "cisti2027 the 22nd iberian conference on information systems and technologies porto portugal and online deadline february 24",
       "subject": "CISTI’2027 - The 22nd Iberian Conference on Information Systems and Technologies, Porto, Portugal (and online) | Deadline: February 24",
@@ -4973,83 +4989,6 @@
       "eventTags": [],
       "reposts": [
         "2026-09-13T00:00:04.000Z"
-      ]
-    },
-    {
-      "key": "last call for submissions 2026 preicis sigdsa symposium",
-      "subject": "Last Call for Submissions— 2026 Pre-ICIS SIGDSA Symposium",
-      "sender": "Zadeh, Amir",
-      "date": "2026-09-11T17:31:13.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;77b32dfe.2609B",
-      "snippet": "Dear All, This is a final reminder that the submission deadline for the Pre-ICIS SIGDSA Research Track and Teaching &amp; Prototype Track is September 14, 2026, at 11:59 PM EDT. We invite you to submit your research and innovative teaching or prototype work for consideration at the 2026 Pre-ICIS SIGDSA Symposium, to be held on December 12–13, 2026, in conjunction with ICIS 2026 in Lisbon, Portugal. We encourage all interested authors to take advantage of this final opportunity to submit their work by the deadline. [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [
-        "Education & Teaching"
-      ],
-      "eventTags": [
-        "ICIS"
-      ],
-      "reposts": [
-        "2026-09-11T17:31:13.000Z"
-      ]
-    },
-    {
-      "key": "participation online study asking for help what should a robot request",
-      "subject": "Re: [Participation] Online study: Asking for help --- what should a robot request?",
-      "sender": "Amar Halilovic",
-      "date": "2026-09-11T14:04:07.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;ca2ff5eb.2609B",
-      "snippet": "Dear Dave, Yes, you should just follow the link. Best, Amar On Friday, September 11, 2026 14:40 CEST, &quot;Dave Chatterjee, Ph.D.&quot; &lt;00000009dfc8781c-dmarc-request@LISTSERV.ISWORLD.ORG&gt; wrote: Anna: This sounds very interesting. I am happy to participate. Should I just follow that link? Dave ___________________________________________________Dave Chatterjee, Ph.D. Adjunct Associate Professor, Pratt School of Engineering, Duke University Best-Selling Author LinkedIn Profile Author, The DeepFake Conspiracy Author -- Cybersecurity Readiness: A Holistic and High-Performance Approach, SAGE Publishing, 2021 Host and Producer, Cybersecurity Readiness Podcast Series Featured in Forbes, Chicago Tribune, USA Today, Yahoo!Finance, and Business Insider ______________________________________________________________________________ [...]",
-      "typeTags": [
-        "Job Posting",
-        "PhD & Funding"
-      ],
-      "topicTags": [
-        "Cybersecurity & Privacy"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-09-11T11:11:55.000Z",
-        "2026-09-11T12:40:39.000Z",
-        "2026-09-11T14:04:07.000Z"
-      ]
-    },
-    {
-      "key": "editor search j decision systems q1 apply by 31 oct",
-      "subject": "Editor Search | J. Decision Systems (Q1) – Apply by 31 Oct",
-      "sender": "Goodman, Richard",
-      "date": "2026-09-11T09:19:24.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;b6eeed13.2609B",
-      "snippet": "Journal of Decision Systems — Editor-in-Chief Required Deadline: 31 October 2026 Online call: https://editorresources.taylorandfrancis.com/editor_recruitment/editor-in-chief-needed-for-journal-of-decision-systems/ ***About the Role Journal of Decision Systems is seeking an Editor-in-Chief to succeed Prof. Ciara Heavin (UCC), who followed Prof. Dave Sammon (UCC) in the role. The appointment will commence in 2027. We welcome applications from academics with a strong track record in improving decision-making and decision support in systems development, human resources, health, marketing, product design, IT, finance and crisis management. [...]",
-      "typeTags": [
-        "General Discussion"
-      ],
-      "topicTags": [
-        "Health"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-09-11T09:19:24.000Z"
-      ]
-    },
-    {
-      "key": "caise 2027 call for papers",
-      "subject": "CAiSE 2027 Call for papers",
-      "sender": "Massimo Mecella",
-      "date": "2026-09-11T04:20:41.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;b1784a5a.2609B",
-      "snippet": "Full message available at: CAiSE 2027 Call for papers",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [],
-      "eventTags": [
-        "CAISE"
-      ],
-      "reposts": [
-        "2026-09-11T04:20:41.000Z"
       ]
     }
   ]
