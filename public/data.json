@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-13T03:31:03.337Z",
+  "lastUpdated": "2026-12-14T02:53:36.129Z",
   "messages": [
+    {
+      "key": "position lecturersenior lecturer in information systems university of canterbury new zealand closing 18 january 2026",
+      "subject": "Position: Lecturer/Senior Lecturer in Information Systems, University of Canterbury (New Zealand) - closing 18 January 2026",
+      "sender": "Annette Mills",
+      "date": "2026-12-14T00:37:01.000Z",
+      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;17a59d3.2612B",
+      "snippet": "Lecturer / Senior Lecturer in Information Systems Department of Accounting and Information Systems (ACIS) UC Business School, University of Canterbury Christchurch, New Zealand What You Will Do The UC Business School | Te Kura Umanga, University of Canterbury invites applications for a continuing (permanent) position at Lecturer / Senior Lecturer in Information Systems. Persons with experience across a range of Information Systems areas are encouraged to apply. You will: [...]",
+      "typeTags": [
+        "Job Posting"
+      ],
+      "topicTags": [],
+      "eventTags": [],
+      "reposts": [
+        "2026-12-14T00:37:01.000Z"
+      ]
+    },
     {
       "key": "cfp confirm 2027 bogota colombia deadline january 10 2027",
       "subject": "CFP Conf-IRM 2027, Bogota, Colombia - Deadline January 10, 2027",
@@ -5075,27 +5091,6 @@
       ],
       "reposts": [
         "2026-09-15T05:48:51.000Z"
-      ]
-    },
-    {
-      "key": "cfp trustsense 2027 ieee percom 2027 goa indien deadline nov 17",
-      "subject": "CFP: TrustSense 2027 @ IEEE PerCom 2027, Goa, Indien – Deadline Nov 17",
-      "sender": "Ebner, Katharina",
-      "date": "2026-09-14T13:46:28.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;4a0b2d09.2609B",
-      "snippet": "### Apologies for cross-posting ### Dear colleagues, If your research touches on trust, privacy, data quality, human participation, incentives, or related challenges in crowdsensing and pervasive systems, we would be very happy to receive submissions from the Information Systems community to TrustSense2027. The 4th International Workshop on Pervasive Computing Challenges in Trustable Crowdsensing Systems (TrustSense 2027) will be held in conjunction with IEEE PerCom 2027 (https://percom.org/) in Goa, India, March 8–12, 2027. IEEE PerCom is an ICORE/CORE A* ranked conference. [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [
-        "Cybersecurity & Privacy"
-      ],
-      "eventTags": [
-        "TRUSTSENSE",
-        "PERCOM"
-      ],
-      "reposts": [
-        "2026-09-14T13:46:28.000Z"
       ]
     }
   ]
