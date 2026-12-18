@@ -1,6 +1,44 @@
 {
-  "lastUpdated": "2026-12-17T17:26:24.030Z",
+  "lastUpdated": "2026-12-18T17:04:47.919Z",
   "messages": [
+    {
+      "key": "call for paper special issue on aidriven cloud application management information journal",
+      "subject": "Call for Paper: Special Issue on AI-Driven Cloud Application Management - Information Journal",
+      "sender": "Kyriakos Kritikos",
+      "date": "2026-12-18T07:19:24.000Z",
+      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;31f1e7d0.2612C",
+      "snippet": "*Special Issue URL: * https://www.mdpi.com/journal/information/special_issues/16C3BT5C77 *Special Issue Overview* Cloud computing has become a key paradigm for deploying and managing modern applications, offering scalability, flexibility, and access to diverse computing resources. However, effectively managing cloud applications entails complex trade-offs among cost, performance, quality, security, and functionality. Possible topics include, but are not limited to, the following: - AI-driven (legacy) application migration towards microservice, serverless, and hybrid cloud-native architectures; - Intelligent, multi-objective cloud application design considering quality, security, cost, and functionality, including service/component reuse and composite service selection; - AI-driven cloud application quality assurance and security validation, integrating DevSecOps and GitOps; - [...]",
+      "typeTags": [
+        "Journal & Special Issue"
+      ],
+      "topicTags": [
+        "AI & GenAI",
+        "Cybersecurity & Privacy"
+      ],
+      "eventTags": [],
+      "reposts": [
+        "2026-12-18T07:13:40.000Z",
+        "2026-12-18T07:19:24.000Z"
+      ]
+    },
+    {
+      "key": "last cfp 20th iadis int conf information systems 2027 in porto portugal",
+      "subject": "Last CFP - 20th IADIS Int. Conf. Information Systems 2027 in Porto, Portugal",
+      "sender": "",
+      "date": "2026-12-17T17:42:00.000Z",
+      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;cb291560.2612C",
+      "snippet": "-------- Call for Papers IS 2027 (Last Call): submissions until 11 January 2027 ----------- 20th IADIS International Conference Information Systems 2027 13 - 15 March 2027, Porto, Portugal ( http://www.is-conf.org/ ) * Keynote Speaker (confirmed): Professor Leslie Willcocks, The London School of Economics and Political Science, UK * Conference Scope The IS Conference aims to provide a forum for the discussion of IS taking a socio-technological perspective. It aims to address the issues related to design, development and use of IS in organisations from a socio-technological perspective, as well as to discuss IS professional practice, research and teaching. The conference [...]",
+      "typeTags": [
+        "Conference & Workshop"
+      ],
+      "topicTags": [
+        "Education & Teaching"
+      ],
+      "eventTags": [],
+      "reposts": [
+        "2026-12-17T17:42:00.000Z"
+      ]
+    },
     {
       "key": "call for papers wi 2027 track 17 knowledge management",
       "subject": "🎓 Call for Papers WI 2027 | Track 17 Knowledge Management",
@@ -4976,25 +5014,6 @@
       "eventTags": [],
       "reposts": [
         "2026-09-20T02:21:48.000Z"
-      ]
-    },
-    {
-      "key": "endowed bartlett chair professorassociate professor free enterprise",
-      "subject": "Endowed Bartlett Chair Professor/Associate Professor, Free Enterprise",
-      "sender": "Mohlmann, Mareike",
-      "date": "2026-09-18T17:52:49.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;4ede746b.2609C",
-      "snippet": "Endowed Bartlett Chair Professor/Associate Professor, Free Enterprise Job Description Summary Bentley University invites applications for the Bartlett Chair of Free Enterprise, an endowed position at the Associate or Full Professor level, to begin in Fall 2027. Funded by a generous gift from Bruce and Patricia Bartlett, the Bartlett Chair of Free Enterprise affirms Bentley's commitment to fostering free expression, intellectual pluralism, and the constructive exchange of ideas as central to a liberal education. Free Enterprise encompasses the institutions and conditions that enable individuals and organizations to pursue entrepreneurial ideas, enter and compete in markets, and create economic and societal value, [...]",
-      "typeTags": [
-        "Job Posting"
-      ],
-      "topicTags": [
-        "Business & Enterprise",
-        "Education & Teaching"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-09-18T17:52:49.000Z"
       ]
     }
   ]
