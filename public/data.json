@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:23:54.582Z",
+  "lastUpdated": "2026-12-24T18:03:03.372Z",
   "messages": [
     {
       "key": "episode 119 governing critical infrastructure you cannot patch",
@@ -4714,66 +4714,6 @@
       "eventTags": [],
       "reposts": [
         "2026-09-26T04:24:59.000Z"
-      ]
-    },
-    {
-      "key": "websci27 call for papers workshops tutorials and phd symposium",
-      "subject": "WebSci’27: Call for Papers, Workshops & Tutorials and PhD Symposium",
-      "sender": "Wendy Poh",
-      "date": "2026-09-25T08:55:08.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;b6130828.2609D",
-      "snippet": "Call for Contributions | WebSci’27 The 19th ACM Web Science Conference 2027 Singapore 25–28 May 2027 https://websci27.webscience.org/ The 19th ACM Web Science Conference (WebSci’27) invites researchers, practitioners and students to contribute to the global conversation on the future of the Web. Under the theme “Towards a Healthy, Safe, Flourishing and Equitable Web: Shaping our Digital Futures,” WebSci’27 brings together perspectives from computing, artificial intelligence, information science, communication, sociology, economics, psychology, policy, design and beyond to understand the Web as a sociotechnical system. [...]",
-      "typeTags": [
-        "Conference & Workshop",
-        "PhD & Funding"
-      ],
-      "topicTags": [
-        "AI & GenAI",
-        "Health"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-09-25T08:50:16.000Z",
-        "2026-09-25T08:55:08.000Z"
-      ]
-    },
-    {
-      "key": "call for amcis 2027 minitrack proposals",
-      "subject": "Call for AMCIS 2027 Minitrack Proposals",
-      "sender": "Stephen McCarthy",
-      "date": "2026-09-25T07:32:38.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;791066c.2609D",
-      "snippet": "Dear all, The SIGDSA track leadership team are pleased to invite proposals for minitracks at AMCIS 2027, which will be held in São Paulo, Brazil. As the conference preparation process begins, we encourage members of the SIGDSA community to help shape the program by proposing innovative and timely minitracks aligned with our track theme “Data Science, Analytics, and AI for Digital Humanities”. [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [
-        "AI & GenAI",
-        "Data Science & Analytics"
-      ],
-      "eventTags": [
-        "AMCIS"
-      ],
-      "reposts": [
-        "2026-09-25T07:32:38.000Z"
-      ]
-    },
-    {
-      "key": "amcis 2027 call for minitrack proposals submission site opens september 28",
-      "subject": "AMCIS 2027 Call for Minitrack Proposals – Submission Site Opens September 28",
-      "sender": "AMCIS 2027 Program Chairs",
-      "date": "2026-09-25T02:43:11.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;bcab0a76.2609D",
-      "snippet": "Dear AIS Community, We are pleased to announce the *AMCIS 2027 Call for Minitrack Proposals*. The *minitrack proposal submission site will open on Monday, September 28, 2026*. The *33rd Americas Conference on Information Systems (AMCIS 2027)* will be held at *Mackenzie Presbyterian University in São Paulo, Brazil, from July 26–30, 2027*. This will be the *first AMCIS hosted in Brazil*, and the conference theme is *“Digital Humanities.”* [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [],
-      "eventTags": [
-        "AMCIS"
-      ],
-      "reposts": [
-        "2026-09-25T02:43:11.000Z"
       ]
     }
   ]
