@@ -12,11 +12,12 @@ import { XMLParser } from 'fast-xml-parser';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { tagMessages } from './ai-tags.mjs';
+import { postKey, tagMessages } from './ai-tags.mjs';
 
 const FEED_URL = 'https://listserv.isworld.org/scripts/wa-ISWORLD.exe?RSS&L=AISWORLD&v=2.0&LIMIT=100';
 const DATA_PATH = new URL('../public/data.json', import.meta.url);
 const CATEGORIES_PATH = new URL('../config/categories.json', import.meta.url);
+const AI_RESULTS_PATH = new URL('../data/ai-results.json', import.meta.url);
 const AI_PATH = new URL('../config/ai.json', import.meta.url);
 const TOPICS_PATH = new URL('../config/topics.json', import.meta.url);
 const RETENTION_DAYS = 90; // drop threads whose most recent post is older than this
@@ -372,17 +373,24 @@ async function main() {
   }
 
   // Tag last, once reposts are merged. This covers every stored thread, not just
-  // those still in the feed, so a change to the tag lists reaches all of them.
+  // those still in the feed; ones the AI has already handled are not sent again.
+  const results = JSON.parse(await readFile(AI_RESULTS_PATH, 'utf-8'));
   const tagging = await tagMessages(messages, {
     ai,
     rules,
     topics,
+    results,
     ruleTags: m => ruleTags(m, rules, topics),
     apiKey: process.env.AI_API_KEY,
     accountId: process.env.AI_ACCOUNT_ID,
   });
   console.log(`AI tagged ${tagging.tagged} of ${tagging.needed} new or changed threads`);
   if (tagging.error) console.log(`::warning::AI tagging incomplete, using rules for ${tagging.needed - tagging.tagged} threads: ${tagging.error.replace(/\s+/g, ' ')}`);
+
+  // Forget results for posts that have left the board.
+  const kept = new Set(messages.map(postKey));
+  const current = Object.fromEntries(Object.entries(results).filter(([key]) => kept.has(key)));
+  await writeFile(AI_RESULTS_PATH, JSON.stringify(current, null, 2) + '\n', 'utf-8');
 
   const output = {
     lastUpdated: new Date().toISOString(),

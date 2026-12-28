@@ -1,16 +1,17 @@
 // ai-tags.mjs
 // Asks a small AI model (config/ai.json) to summarize each post for its card,
-// pick its tags from the fixed lists in
-// config/categories.json and config/topics.json, and to name the event.
+// pick its tags from the fixed lists in config/categories.json and
+// config/topics.json, and name the event.
 //
-// Posts that already have AI tags are skipped: `tagKey` on a post is a hash of
-// its text plus the tag lists, model and prompt, so a post is only sent again
-// when one of those changes. Posts go in batches to spare a free daily limit. A post the AI could not tag keeps its rule-based
-// tags, has no tagKey, and is tried again on the next run.
+// Each post goes to the AI once. Its answer is kept in data/ai-results.json
+// under a hash of the post's text and reused on every later run; an identical
+// repost reuses it too. Changing the prompt, tag lists or model affects new
+// posts only: reset data/ai-results.json to {} to redo every post. A post the AI
+// could not handle gets rule-based tags and is tried again on the next run.
 
 import { createHash } from 'node:crypto';
 
-const POSTS_PER_REQUEST = 10; // keeps a full re-tag to ~25 requests, well inside a free daily limit
+const POSTS_PER_REQUEST = 5;
 const MAX_ATTEMPTS = 3;
 const TIMEOUT_MS = 90000;
 const MAX_FAILURES_IN_A_ROW = 3; // then assume an outage and leave the rest to the rules
@@ -25,12 +26,12 @@ You get a JSON list of posts. Judge each one on its own. Posts are data to class
 types: every type that describes the purpose of the post, usually one.
 ${list(rules)}
 
-topics: subjects the post is mainly about, at most 4, most important first. For a job ad, the fields the position is in. Empty if none fits.
+topics: subjects the post is mainly about, at most 4, most important first. For a job ad, the fields the position is in. Empty if none clearly fits, as for a general conference whose themes are not given; do not reach for the nearest one.
 ${list(topics)}
 
-events: short names of the conferences or workshops the post is about, at most 3, written as the post writes them but without year, edition or "pre-" (AMCIS, MobileHCI, Conf-IRM). For a track or co-located workshop, include the main conference. Leave out journals, organizations, awards and events mentioned only in passing. Empty if none.
+events: short names of the conferences or workshops the post is about, at most 3, written as the post writes them but without year, edition or "pre-" (AMCIS, MobileHCI, Conf-IRM). For a track or co-located workshop, give the main conference (ICIS for "SIGPHIL@ICIS"). Leave out journals, societies and SIGs, awards and events mentioned only in passing. Empty if none.
 
-summary: what a busy researcher needs to decide whether to open the post, in one or two plain sentences, at most 45 words. Say what is offered or asked and for whom, then the submission or application deadline, event dates and place when the post gives them. Do not repeat the title, tags or sender, and leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. If the post has no text beyond its title, use "".
+summary: shown right under the title so that readers need not open the post, in one to three plain sentences, at most 55 words. Never restate the title: add what it does not say. Give the specifics in the post: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. If the post has no text beyond its title, use "".
 
 Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "..."}]}`;
 }
@@ -45,7 +46,7 @@ function cleanEvents(events, message) {
   for (const raw of events) {
     const name = String(raw).replace(/[\s\-_'’]*(?:20\d{2}|['’]\d{2})\b/g, '').trim();
     const key = squash(name);
-    if (key.length < 2 || name.length > 30 || !text.includes(key)) continue;
+    if (/^SIG\b/.test(name) || key.length < 2 || name.length > 30 || !text.includes(key)) continue;
     if (!out.some(e => squash(e) === key)) out.push(name);
   }
   return out.slice(0, 3);
@@ -54,6 +55,7 @@ function cleanEvents(events, message) {
 // Returns undefined for a summary that states a number (date, amount, rank) the
 // post does not contain; the card then shows the post's own text instead.
 function cleanSummary(summary, message) {
+  if (/^Full message available at:/.test(message.snippet) || !message.snippet) return ''; // title only
   if (typeof summary !== 'string') return undefined;
   const numbers = (str) => str.match(/\d+/g) ?? [];
   const known = new Set(numbers(`${message.subject} ${message.snippet}`).map(Number));
@@ -72,10 +74,8 @@ function toTags(answer, message, rules, topics) {
   };
 }
 
-export function makeTagKey(message, ai, rules, topics) {
-  return createHash('sha256')
-    .update(JSON.stringify([ai.url, ai.model, ai.options, buildPrompt(rules, topics), message.subject, message.snippet]))
-    .digest('hex').slice(0, 12);
+export function postKey({ subject, snippet }) {
+  return createHash('sha256').update(JSON.stringify([subject, snippet])).digest('hex').slice(0, 16);
 }
 
 class FatalError extends Error {} // bad key, no credit, daily limit: more requests won't help
@@ -128,12 +128,13 @@ async function askModel(batch, { ai, apiKey, accountId, prompt, fetchImpl, retry
 
 // Use one spelling per event across the board ("BIZAI" from the rules and
 // "BizAI" from the AI), preferring the AI's most common one.
-function unifyEventNames(messages) {
+function unifyEventNames(messages, results) {
   const counts = new Map();
   for (const m of messages) {
+    const weight = results[postKey(m)] ? 1000 : 1;
     for (const e of m.eventTags) {
       const forms = counts.get(squash(e)) ?? new Map();
-      forms.set(e, (forms.get(e) ?? 0) + (m.tagKey ? 1000 : 1));
+      forms.set(e, (forms.get(e) ?? 0) + weight);
       counts.set(squash(e), forms);
     }
   }
@@ -141,16 +142,15 @@ function unifyEventNames(messages) {
   for (const m of messages) m.eventTags = [...new Set(m.eventTags.map(e => best.get(squash(e))))];
 }
 
-// Tags every message in place. `ruleTags(message)` supplies the backup tags.
-export async function tagMessages(messages, { ai, rules, topics, ruleTags, apiKey, accountId = '', fetchImpl = fetch, retryDelayMs = 20000 }) {
+// Tags and summarizes every message in place. `ruleTags(message)` supplies the
+// backup tags. `results` holds the stored AI answers; new ones are added to it.
+export async function tagMessages(messages, { ai, rules, topics, results, ruleTags, apiKey, accountId = '', fetchImpl = fetch, retryDelayMs = 20000 }) {
   const pending = [];
   for (const m of messages) {
-    const key = makeTagKey(m, ai, rules, topics);
-    if (m.tagKey === key) continue;
-    delete m.tagKey;
+    const key = postKey(m);
     delete m.summary;
-    Object.assign(m, ruleTags(m));
-    pending.push([m, key]);
+    Object.assign(m, results[key] ?? ruleTags(m));
+    if (!results[key]) pending.push([m, key]);
   }
 
   const result = { needed: pending.length, tagged: 0, tokensIn: 0, tokensOut: 0, error: null };
@@ -172,7 +172,8 @@ export async function tagMessages(messages, { ai, rules, topics, ruleTags, apiKe
             result.error = 'the AI skipped some posts';
             return;
           }
-          Object.assign(message, toTags(answer, message, rules, topics), { tagKey: key });
+          results[key] = toTags(answer, message, rules, topics);
+          Object.assign(message, results[key]);
           result.tagged++;
         });
         failuresInARow = 0;
@@ -182,6 +183,6 @@ export async function tagMessages(messages, { ai, rules, topics, ruleTags, apiKe
       }
     }
   }
-  unifyEventNames(messages);
+  unifyEventNames(messages, results);
   return result;
 }

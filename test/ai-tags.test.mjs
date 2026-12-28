@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { tagMessages } from '../scripts/ai-tags.mjs';
+import { postKey, tagMessages } from '../scripts/ai-tags.mjs';
 import { ruleTags } from '../scripts/fetch-feed.mjs';
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
@@ -15,7 +15,7 @@ const reply = (tags, init) => {
   return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ posts }) } }] }));
 };
 const run = (messages, fetchImpl, extra = {}) => tagMessages(messages, {
-  ai, rules, topics, ruleTags: m => ruleTags(m, rules, topics), apiKey: 'test', accountId: 'acct', fetchImpl, retryDelayMs: 0, ...extra,
+  ai, rules, topics, results: {}, ruleTags: m => ruleTags(m, rules, topics), apiKey: 'test', accountId: 'acct', fetchImpl, retryDelayMs: 0, ...extra,
 });
 
 test('applies AI tags, dropping unknown labels and events the post does not name', async () => {
@@ -30,15 +30,16 @@ test('applies AI tags, dropping unknown labels and events the post does not name
   assert.deepEqual(m.eventTags, ['MobileHCI']);
 });
 
-test('does not ask again until the text changes', async () => {
+test('asks once per post, and again only if its text changes', async () => {
   let calls = 0;
   const answer = async (_, init) => { calls++; return reply({ types: ['Job Posting'], topics: [], events: [] }, init); };
   const m = post('Lecturer');
-  await run([m], answer);
-  await run([m], answer);
+  const results = {};
+  await run([m], answer, { results });
+  await run([m, post('Lecturer')], answer, { results });
   assert.equal(calls, 1);
   m.snippet = 'New text';
-  await run([m], answer);
+  await run([m], answer, { results });
   assert.equal(calls, 2);
 });
 
@@ -67,7 +68,7 @@ test('stops at once on a bad key or a used-up daily limit, leaving rule tags', a
     const result = await run(messages, async () => { calls++; return new Response(body, { status }); });
     assert.equal(calls, 1);
     assert.equal(result.tagged, 0);
-    assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop' && !m.tagKey));
+    assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop'));
   }
 });
 
@@ -88,12 +89,12 @@ test('fills in the account and reads JSON wrapped in other text', async () => {
     return new Response(JSON.stringify({ choices: [{ message: { content } }] }));
   });
   assert.deepEqual(m.typeTags, ['Job Posting']);
-  assert.ok(m.tagKey);
 });
 
 test('sends posts in batches and leaves skipped posts for the next run', async () => {
   let calls = 0;
   const messages = Array.from({ length: 25 }, (_, i) => post(`Workshop ${i}`));
+  const results = {};
   const result = await run(messages, async (_, init) => {
     calls++;
     const answers = JSON.parse(JSON.parse(init.body).messages[1].content)
@@ -101,9 +102,9 @@ test('sends posts in batches and leaves skipped posts for the next run', async (
       .map(p => ({ id: p.id, types: ['Conference & Workshop'], topics: [], events: [p.subject] }))
       .reverse();
     return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ posts: answers }) } }] }));
-  });
-  assert.equal(calls, 3);
+  }, { results });
+  assert.equal(calls, 5);
   assert.equal(result.tagged, 24);
-  assert.equal(messages[7].tagKey, undefined);
+  assert.equal(results[postKey(messages[7])], undefined);
   assert.deepEqual(messages[24].eventTags, ['Workshop 24']);
 });

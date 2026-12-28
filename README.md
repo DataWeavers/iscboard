@@ -50,10 +50,14 @@ for, e.g. "Job Posting"), Topic (what it is about, e.g. "Cybersecurity &
 Privacy") and Event (the conference it concerns, e.g. "AMCIS"). A small AI
 model picks Types and Topics from the fixed lists in `config/categories.json`
 and `config/topics.json`, and names the event; an event name is kept only if
-it appears in the post (`scripts/ai-tags.mjs`). Each post is sent once, and
-again only if its text, the tag lists or the AI settings change. In the same step
-the AI writes the short summary shown on the card; a summary that states a
-number the post doesn't contain is dropped. The AI needs
+it appears in the post (`scripts/ai-tags.mjs`). In the same step the AI writes
+the short summary shown on the card; a summary that states a number the post
+doesn't contain is dropped.
+
+Each post is sent to the AI once. The answer is stored in
+`data/ai-results.json` and reused on every later run. Changes to the tag lists
+or AI settings apply to new posts only; reset that file to `{}` to redo every
+post. The AI needs
 two repository secrets, `AI_API_KEY` (a Cloudflare Workers AI token) and
 `AI_ACCOUNT_ID` (the Cloudflare account ID); the vendor and model are set in
 `config/ai.json`.
