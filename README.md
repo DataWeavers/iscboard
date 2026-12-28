@@ -51,13 +51,16 @@ Privacy") and Event (the conference it concerns, e.g. "AMCIS"). A small AI
 model picks Types and Topics from the fixed lists in `config/categories.json`
 and `config/topics.json`, and names the event; an event name is kept only if
 it appears in the post (`scripts/ai-tags.mjs`). Each post is sent once, and
-again only if its text, the tag lists or the AI settings change. The AI needs
+again only if its text, the tag lists or the AI settings change. In the same step
+the AI writes the short summary shown on the card; a summary that states a
+number the post doesn't contain is dropped. The AI needs
 two repository secrets, `AI_API_KEY` (a Cloudflare Workers AI token) and
 `AI_ACCOUNT_ID` (the Cloudflare account ID); the vendor and model are set in
 `config/ai.json`.
 
 If the AI is unavailable or has no key, the keyword rules in the same two
-config files tag the post instead, and the AI tries again on the next run. A
+config files tag the post instead, its card opens to the original text, and
+the AI tries again on the next run. A
 post that matches no Type is "General Discussion."
 
 **3. Filtering.** The three tag groups are independent facets: picking tags
@@ -77,7 +80,8 @@ in `scripts/fetch-feed.mjs`).
 To tune this, edit the files in `config/` (tags and AI) or the constants at
 the top of `fetch-feed.mjs` (retention, dedup); there is no rebuild step
 beyond the daily cron. A pull request that changes tagging gets a "Preview
-tags" check, whose summary page lists old and new tags side by side.
+AI results" check, whose summary page shows a sample of posts with their new
+summaries and tags.
 
 ## Feedback
 

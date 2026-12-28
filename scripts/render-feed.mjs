@@ -116,6 +116,7 @@ function renderCardHtml(m) {
       <div class="item-top">${pills}${repostBadge}<span class="item-date">${esc(formatDateLabel(m.date))}</span></div>
       <div class="item-subject">${esc(m.subject)}</div>
       <span class="item-sender">${esc(m.sender || '')}</span>
+      ${m.summary ? `<div class="item-summary">${esc(m.summary)}</div>` : ''}
       ${tagsHtml}
     </a>`;
 }

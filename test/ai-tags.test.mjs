@@ -71,6 +71,15 @@ test('stops at once on a bad key or a used-up daily limit, leaving rule tags', a
   }
 });
 
+test('keeps a summary only if its numbers are in the post', async () => {
+  const m = post('Call for papers', 'Submit by March 5, 2027.');
+  const other = post('Another call', 'Submit by March 5, 2027.');
+  await run([m], async (_, init) => reply({ types: [], summary: 'Papers due March 5, 2027.' }, init));
+  await run([other], async (_, init) => reply({ types: [], summary: 'Papers due March 15, 2027.' }, init));
+  assert.equal(m.summary, 'Papers due March 5, 2027.');
+  assert.equal(other.summary, undefined);
+});
+
 test('fills in the account and reads JSON wrapped in other text', async () => {
   const m = post('Lecturer');
   await run([m], async (url) => {
