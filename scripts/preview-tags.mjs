@@ -1,6 +1,6 @@
 // preview-tags.mjs
 // Tags every post in data.json from scratch and prints old and new tags side
-// by side. Changes no files. Needs AI_API_KEY.
+// by side. Changes no files. Needs AI_API_KEY and AI_ACCOUNT_ID.
 
 import { appendFile, readFile } from 'node:fs/promises';
 import { tagMessages } from './ai-tags.mjs';
@@ -16,6 +16,7 @@ const before = messages.map(m => KEYS.map(k => m[k]));
 messages.forEach(m => delete m.tagKey);
 const tagging = await tagMessages(messages, {
   ai, rules, topics, ruleTags: m => ruleTags(m, rules, topics), apiKey: process.env.AI_API_KEY,
+  accountId: process.env.AI_ACCOUNT_ID,
 });
 
 const cell = (str) => str.replace(/[\\|`<>[\]*_@]/g, c => `&#${c.charCodeAt(0)};`).replace(/\s+/g, ' ');

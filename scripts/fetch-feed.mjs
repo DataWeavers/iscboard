@@ -379,6 +379,7 @@ async function main() {
     topics,
     ruleTags: m => ruleTags(m, rules, topics),
     apiKey: process.env.AI_API_KEY,
+    accountId: process.env.AI_ACCOUNT_ID,
   });
   console.log(`AI tagged ${tagging.tagged} of ${tagging.needed} new or changed threads`);
   if (tagging.error) console.log(`::warning::AI tagging incomplete, using rules for ${tagging.needed - tagging.tagged} threads: ${tagging.error.replace(/\s+/g, ' ')}`);

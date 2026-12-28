@@ -7,7 +7,7 @@ import { ruleTags } from '../scripts/fetch-feed.mjs';
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
 const { rules } = read('../config/categories.json');
 const { topics } = read('../config/topics.json');
-const ai = { url: 'https://ai.example/chat', model: 'test-model', options: {}, requestsPerMinute: 1e6 };
+const ai = { url: 'https://ai.example/{account_id}/chat', model: 'test-model', options: {}, requestsPerMinute: 1e6 };
 const post = (subject, snippet = '') => ({ subject, snippet, typeTags: [], topicTags: [], eventTags: [] });
 // Answers every post in the request with the same tags.
 const reply = (tags, init) => {
@@ -15,7 +15,7 @@ const reply = (tags, init) => {
   return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ posts }) } }] }));
 };
 const run = (messages, fetchImpl, extra = {}) => tagMessages(messages, {
-  ai, rules, topics, ruleTags: m => ruleTags(m, rules, topics), apiKey: 'test', fetchImpl, retryDelayMs: 0, ...extra,
+  ai, rules, topics, ruleTags: m => ruleTags(m, rules, topics), apiKey: 'test', accountId: 'acct', fetchImpl, retryDelayMs: 0, ...extra,
 });
 
 test('applies AI tags, dropping unknown labels and events the post does not name', async () => {
@@ -61,7 +61,7 @@ test('retries a temporary error', async () => {
 });
 
 test('stops at once on a bad key or a used-up daily limit, leaving rule tags', async () => {
-  for (const [status, body] of [[401, 'bad key'], [429, 'quotaId: GenerateRequestsPerDayPerProject']]) {
+  for (const [status, body] of [[401, 'bad key'], [429, 'you have used up your daily free allocation of 10,000 neurons']]) {
     let calls = 0;
     const messages = Array.from({ length: 50 }, (_, i) => post(`Workshop ${i}`));
     const result = await run(messages, async () => { calls++; return new Response(body, { status }); });
@@ -69,6 +69,17 @@ test('stops at once on a bad key or a used-up daily limit, leaving rule tags', a
     assert.equal(result.tagged, 0);
     assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop' && !m.tagKey));
   }
+});
+
+test('fills in the account and reads JSON wrapped in other text', async () => {
+  const m = post('Lecturer');
+  await run([m], async (url) => {
+    assert.equal(url, 'https://ai.example/acct/chat');
+    const content = 'Here you go:\n```json\n{"posts":[{"id":1,"types":["Job Posting"]}]}\n```';
+    return new Response(JSON.stringify({ choices: [{ message: { content } }] }));
+  });
+  assert.deepEqual(m.typeTags, ['Job Posting']);
+  assert.ok(m.tagKey);
 });
 
 test('sends posts in batches and leaves skipped posts for the next run', async () => {

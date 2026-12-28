@@ -27,3 +27,4 @@ jobs:
       - run: npm run preview-tags
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_ACCOUNT_ID: ${{ secrets.AI_ACCOUNT_ID }}
