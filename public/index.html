@@ -2232,8 +2232,9 @@
     try {
       const today = new Date();
       const todayText = today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+      const dateNote = `\n(Today is ${todayText}. If a post you list has a deadline marked "already passed", write "(closed)" after its link.)`;
       const payload = {
-        history: [...convo.slice(0, -1), { role: 'user', content: `(Today is ${todayText}.) ${query}` }],
+        history: [...convo.slice(0, -1), { role: 'user', content: query + dateNote }],
         posts: subset.map(m => ({
           subject: m.subject, date: m.date, url: m.url,
           typeTags: m.typeTags, topicTags: m.topicTags, eventTags: m.eventTags,
