@@ -2514,5 +2514,56 @@
       "PoEM"
     ],
     "summary": "Invites submissions for Forum Papers on enterprise modeling topics to the PoEM 2026 satellite events in Mytilene, Greece. The events run from December 1 to 3, 2026, and the submission deadline is October 12, 2026."
+  },
+  "6e7035c651aba4b0": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI"
+    ],
+    "eventTags": [
+      "ICIS"
+    ],
+    "summary": "A panel at ICIS Lisbon discusses how AI reshapes IS research and publishing, asking if governance needs to change. The event takes place on December 16, from 11:00 to 12:30 in Auditorium VIII, and includes audience participation."
+  },
+  "0cc995a6c7b4af9e": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [],
+    "eventTags": [
+      "WorldCIST"
+    ],
+    "summary": "Seeks papers for the 15th World Conference on Information Systems and Technologies in Cape Town and online. Submissions are due December 13; the conference runs from March 23 to 25."
+  },
+  "1c66f03062af3b72": {
+    "typeTags": [
+      "Job Posting"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "Copenhagen Business School seeks tenure-track assistant professors in Information Systems and Digitalization. The Department of Digitalization offers a collaborative research environment focused on the interplay between technology and organizations."
+  },
+  "6d00babcb9e473e4": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "Invites papers on trust and governance in data-sharing ecosystems for *Information Systems Management*. The special issue explores how diverse actors coordinate activities and co-create value while managing vulnerabilities and control."
+  },
+  "eea6ec1762b68a6b": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Digital Transformation"
+    ],
+    "eventTags": [
+      "KMIS"
+    ],
+    "summary": "Seeks papers for the KMIS international conference in Busan, South Korea, themed around the AI era, digital innovation, and maritime intelligence. The conference takes place from May 20 to 22, 2027."
   }
 }
