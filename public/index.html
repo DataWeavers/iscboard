@@ -121,11 +121,13 @@
   .item.open { grid-column: 1 / -1; border-color: oklch(78% 0.01 60); }
   .item-snippet { display: none; font-size: 14px; line-height: 1.55; color: oklch(34% 0.012 60); border-top: 1px solid oklch(92% 0.008 60); padding-top: 12px; text-wrap: pretty; max-width: 760px; }
   .item.open .item-snippet { display: block; }
-  .item-actions { display: none; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 12.5px; }
-  .item.open .item-actions { display: flex; }
+  .item-actions { display: flex; align-items: baseline; gap: 4px 14px; flex-wrap: wrap; font-size: 12px; margin-top: auto; }
+  .item-tags + .item-snippet + .item-actions { margin-top: 0; }
+  .item-actions .item-hint { display: none; }
+  .item.open .item-hint { display: inline; }
   .item-actions a { font-weight: 600; color: oklch(43% 0.12 250); text-decoration: underline; text-underline-offset: 2px; }
-  .item-actions span { color: oklch(52% 0.01 60); }
-  .item-toggle { font-size: 11.5px; font-weight: 600; color: oklch(46% 0.09 250); white-space: nowrap; align-self: flex-start; }
+  .item-hint { color: oklch(52% 0.01 60); }
+  .item-toggle { font-size: 11.5px; font-weight: 600; color: oklch(46% 0.09 250); white-space: nowrap; }
   .archive-note { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; font-size: 12.5px; line-height: 1.5; color: oklch(40% 0.012 60); background: oklch(96% 0.012 80); border: 1px solid oklch(90% 0.015 80); border-radius: 10px; padding: 10px 14px; margin-bottom: 20px; }
   .archive-note a { color: oklch(43% 0.12 250); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
   .empty { text-align: center; padding: 80px 0; color: oklch(52% 0.01 60); font-size: 15px; }
@@ -2264,19 +2266,20 @@
         a.appendChild(snip);
         const actions = document.createElement('div');
         actions.className = 'item-actions';
-        const ext = document.createElement('a');
-        ext.href = archiveUrl; ext.target = '_blank'; ext.rel = 'noopener';
-        ext.textContent = 'Open full post in archive ↗';
-        ext.addEventListener('click', () => track('post-click/' + ((m.typeTags && m.typeTags[0]) || 'untagged'), 'Post click-through'));
-        actions.appendChild(ext);
-        const hint = document.createElement('span');
-        hint.textContent = 'May ask you to log in';
-        actions.appendChild(hint);
-        a.appendChild(actions);
         const tg = document.createElement('span');
         tg.className = 'item-toggle';
         tg.textContent = 'Read';
-        a.appendChild(tg);
+        actions.appendChild(tg);
+        const ext = document.createElement('a');
+        ext.href = archiveUrl; ext.target = '_blank'; ext.rel = 'noopener';
+        ext.textContent = 'Original post ↗';
+        ext.addEventListener('click', () => track('post-click/' + ((m.typeTags && m.typeTags[0]) || 'untagged'), 'Post click-through'));
+        actions.appendChild(ext);
+        const hint = document.createElement('span');
+        hint.className = 'item-hint';
+        hint.textContent = 'May ask you to log in';
+        actions.appendChild(hint);
+        a.appendChild(actions);
         itemsWrap.appendChild(a);
       });
       section.appendChild(itemsWrap);
