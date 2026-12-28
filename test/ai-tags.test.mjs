@@ -7,7 +7,7 @@ import { ruleTags } from '../scripts/fetch-feed.mjs';
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
 const { rules } = read('../config/categories.json');
 const { topics } = read('../config/topics.json');
-const ai = { url: 'https://ai.example/{account_id}/chat', model: 'test-model', options: {}, requestsPerMinute: 1e6 };
+const ai = { url: 'https://ai.example/{account_id}/chat', model: 'test-model', options: {} };
 const post = (subject, snippet = '') => ({ subject, snippet, typeTags: [], topicTags: [], eventTags: [] });
 // Answers every post in the request with the same tags.
 const reply = (tags, init) => {
@@ -66,7 +66,7 @@ test('stops at once on a bad key or a used-up daily limit, leaving rule tags', a
     let calls = 0;
     const messages = Array.from({ length: 50 }, (_, i) => post(`Workshop ${i}`));
     const result = await run(messages, async () => { calls++; return new Response(body, { status }); });
-    assert.equal(calls, 1);
+    assert.ok(calls <= 4); // only the requests already under way
     assert.equal(result.tagged, 0);
     assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop'));
   }

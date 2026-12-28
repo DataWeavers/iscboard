@@ -11,11 +11,12 @@
 
 import { createHash } from 'node:crypto';
 
+const PARALLEL_REQUESTS = 4;
 const POSTS_PER_REQUEST = 5;
 const MAX_ATTEMPTS = 3;
 const TIMEOUT_MS = 90000;
 const MAX_FAILURES_IN_A_ROW = 3; // then assume an outage and leave the rest to the rules
-const BODY_CHARS = 3000;
+const BODY_CHARS = 8000;
 
 function buildPrompt(rules, topics) {
   const list = (entries) => entries.map(e => `- ${e.label}: ${e.about}`).join('\n');
@@ -31,7 +32,8 @@ ${list(topics)}
 
 events: short names of the conferences or workshops the post is about, at most 3, written as the post writes them but without year, edition or "pre-" (AMCIS, MobileHCI, Conf-IRM). For a track or co-located workshop, give the main conference (ICIS for "SIGPHIL@ICIS"). Leave out journals, societies and SIGs, awards and events mentioned only in passing. Empty if none.
 
-summary: shown right under the title, so that readers need not open the post. One to three plain sentences, at most 55 words. The reader has just read the title: every sentence must tell them something the title does not. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. Be exact with dates: an event's dates are not its submission deadline, so mention a deadline only if the post states one, and give a year only where the post gives it with that date. If the post adds nothing to its title, use "".
+summary: shown right under the title, so that readers need not open the post. One to three plain sentences, at most 60 words. The reader has just read the title: every sentence must tell them something the title does not.
+Always include the main deadlines the post states (submission, proposal, application, nomination or registration), even if the title has one, saying what each is for. If there are many, give the ones that are still open for new submissions first, and keep them when shortening the rest. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. Be exact with dates: an event's dates are not its submission deadline, so mention a deadline only if the post states one, and give a year only where the post gives it with that date. If the post adds nothing to its title, use "".
 Example. Title: "CFP: Workshop on Digital Work 2027". Bad: "The Workshop on Digital Work 2027 calls for papers." Good: "Seeks short papers on remote teams, gig work and workplace monitoring. Submissions are due March 1, 2027; the workshop meets online on May 4, 2027, and doctoral students attend free."
 
 Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "..."}]}`;
@@ -176,27 +178,31 @@ export async function tagMessages(messages, { ai, rules, topics, results, ruleTa
   } else {
     const options = { ai, apiKey, fetchImpl, retryDelayMs, accountId, prompt: buildPrompt(rules, topics), result };
     let failuresInARow = 0;
-    for (let start = 0; start < pending.length; start += POSTS_PER_REQUEST) {
-      if (start > 0) await sleep(60000 / ai.requestsPerMinute);
-      const batch = pending.slice(start, start + POSTS_PER_REQUEST);
-      try {
-        const answers = await askModel(batch.map(([m]) => m), options);
-        batch.forEach(([message, key], i) => {
-          const answer = answers.get(i);
-          if (!answer) {
-            result.error = 'the AI skipped some posts';
-            return;
-          }
-          results[key] = toTags(answer, message, rules, topics);
-          Object.assign(message, results[key]);
-          result.tagged++;
-        });
-        failuresInARow = 0;
-      } catch (err) {
-        result.error = err.message;
-        if (err instanceof FatalError || ++failuresInARow >= MAX_FAILURES_IN_A_ROW) break;
+    let stop = false;
+    const queue = [...pending];
+    const worker = async () => {
+      while (!stop && queue.length > 0) {
+        const batch = queue.splice(0, POSTS_PER_REQUEST);
+        try {
+          const answers = await askModel(batch.map(([m]) => m), options);
+          batch.forEach(([message, key], i) => {
+            const answer = answers.get(i);
+            if (!answer) {
+              result.error = 'the AI skipped some posts';
+              return;
+            }
+            results[key] = toTags(answer, message, rules, topics);
+            Object.assign(message, results[key]);
+            result.tagged++;
+          });
+          failuresInARow = 0;
+        } catch (err) {
+          result.error = err.message;
+          if (err instanceof FatalError || ++failuresInARow >= MAX_FAILURES_IN_A_ROW) stop = true;
+        }
       }
-    }
+    };
+    await Promise.all(Array.from({ length: PARALLEL_REQUESTS }, worker));
   }
   unifyEventNames(messages, results);
   return result;

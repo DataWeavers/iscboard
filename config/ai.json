@@ -6,6 +6,5 @@
     "temperature": 0,
     "max_completion_tokens": 10000,
     "chat_template_kwargs": { "enable_thinking": true }
-  },
-  "requestsPerMinute": 30
+  }
 }
