@@ -4,8 +4,8 @@
   "model": "@cf/zai-org/glm-4.7-flash",
   "options": {
     "temperature": 0,
-    "max_completion_tokens": 4000,
-    "chat_template_kwargs": { "enable_thinking": false }
+    "max_completion_tokens": 10000,
+    "chat_template_kwargs": { "enable_thinking": true }
   },
   "requestsPerMinute": 30
 }

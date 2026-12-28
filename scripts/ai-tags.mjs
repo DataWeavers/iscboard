@@ -31,7 +31,8 @@ ${list(topics)}
 
 events: short names of the conferences or workshops the post is about, at most 3, written as the post writes them but without year, edition or "pre-" (AMCIS, MobileHCI, Conf-IRM). For a track or co-located workshop, give the main conference (ICIS for "SIGPHIL@ICIS"). Leave out journals, societies and SIGs, awards and events mentioned only in passing. Empty if none.
 
-summary: shown right under the title so that readers need not open the post, in one to three plain sentences, at most 55 words. Never restate the title: add what it does not say. Give the specifics in the post: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. If the post has no text beyond its title, use "".
+summary: shown right under the title, so that readers need not open the post. One to three plain sentences, at most 55 words. The reader has just read the title: every sentence must tell them something the title does not. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. If the post adds nothing to its title, use "".
+Example. Title: "CFP: Workshop on Digital Work 2027". Bad: "The Workshop on Digital Work 2027 calls for papers." Good: "Seeks short papers on remote teams, gig work and workplace monitoring. Submissions are due March 1, 2027; the workshop meets online on May 4, 2027, and doctoral students attend free."
 
 Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "..."}]}`;
 }
@@ -44,7 +45,7 @@ function cleanEvents(events, message) {
   const text = squash(`${message.subject} ${message.snippet}`);
   const out = [];
   for (const raw of events) {
-    const name = String(raw).replace(/[\s\-_'’]*(?:20\d{2}|['’]\d{2})\b/g, '').trim();
+    const name = String(raw).replace(/^.*@/, '').replace(/[\s\-_'’]*(?:20\d{2}|['’]\d{2})\b/g, '').trim();
     const key = squash(name);
     if (/^SIG\b/.test(name) || key.length < 2 || name.length > 30 || !text.includes(key)) continue;
     if (!out.some(e => squash(e) === key)) out.push(name);
