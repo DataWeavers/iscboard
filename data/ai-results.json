@@ -232,16 +232,6 @@
     ],
     "summary": "Seeks papers on hypertext theory, social media, semantic web, and narrative systems. The conference takes place in Limassol, Cyprus, from September 13 to 17, 2027."
   },
-  "09e2cb1208cd5471": {
-    "typeTags": [
-      "Webinar & Podcast"
-    ],
-    "topicTags": [
-      "Education & Teaching"
-    ],
-    "eventTags": [],
-    "summary": "An online workshop coaching reviewers for MIS Quarterly and other journals, offering feedback from senior editors. Applications are due January 8, 2027, and the event takes place on February 4–5."
-  },
   "4394d9eee7c10f77": {
     "typeTags": [
       "Job Posting"
@@ -2565,5 +2555,13 @@
       "KMIS"
     ],
     "summary": "Seeks papers for the KMIS international conference in Busan, South Korea, themed around the AI era, digital innovation, and maritime intelligence. The conference takes place from May 20 to 22, 2027."
+  },
+  "328bea71ffb841ac": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "This online workshop coaches scholars on writing virtuous reviews for MIS Quarterly and other journals. Participants receive feedback from senior editors on a review they prepare. Applications are due January 8, 2027."
   }
 }
