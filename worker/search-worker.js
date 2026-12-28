@@ -6,7 +6,7 @@
 // that cites ONLY those posts. Keeping the key here is the whole point — a
 // static GitHub Pages site can't hold a secret, this can.
 //
-// Default backend: OpenAI GPT-5 nano (very cheap — ~$0.05/M in, $0.40/M out —
+// Default backend: OpenAI GPT-6 Luna (very cheap — ~$0.10/M in, $0.50/M out —
 // and, being a paid endpoint, not subject to the free-tier "high demand"
 // throttling that Gemini's free tier hits). At this board's volume the cost
 // is a few cents a month. To swap to Gemini/Claude, see the ALTERNATE
@@ -37,7 +37,7 @@
 // API data to train its models by default.
 // -------------------------------------------------------------------------
 
-const MODEL = 'gpt-5-nano';
+const MODEL = 'gpt-6-luna';
 const MAX_POSTS = 40;      // hard cap on what we'll accept from the client
 const SNIPPET_CHARS = 700; // trim each post body before sending to the model
 const MAX_RETRIES = 3;     // on transient 429/500/503
@@ -157,16 +157,18 @@ export default {
       { role: 'user', content: userContent },
     ];
 
-    // ---- OpenAI GPT-5 nano (default) --------------------------------------
-    // Chat Completions endpoint. GPT-5 nano is a reasoning model; for this
-    // simple retrieve-and-cite task keep reasoning minimal to cut latency.
+    // ---- OpenAI GPT-6 Luna (default) --------------------------------------
+    // Chat Completions endpoint. GPT-6 Luna is a reasoning model that
+    // defaults to 'medium'; this simple retrieve-and-cite task doesn't need it,
+    // so turn it off to cut latency and keep the token cap for the answer.
+    // (Luna accepts none/low/medium/high/xhigh/max, not GPT-5's 'minimal'.)
     const endpoint = 'https://api.openai.com/v1/chat/completions';
 
     const callModel = async () => {
       const payload = {
         model: MODEL,
         max_completion_tokens: 1024,
-        reasoning_effort: 'minimal',
+        reasoning_effort: 'none',
         messages,
       };
       return fetch(endpoint, {
@@ -216,7 +218,7 @@ export default {
 
 // ---- ALTERNATE BACKEND: Google Gemini (has a free tier) -----------------
 // To use Gemini instead of OpenAI, store the secret as GEMINI_API_KEY and
-// replace the "OpenAI GPT-5 nano (default)" block's endpoint/callModel with:
+// replace the "OpenAI GPT-6 Luna (default)" block's endpoint/callModel with:
 //
 //   const endpoint = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
 //   const callModel = async () => fetch(endpoint, {
