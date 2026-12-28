@@ -2109,6 +2109,40 @@
     return scored.slice(0, limit).map(x => x.m);
   }
 
+  // The model is poor at comparing dates, so do it here: after every date in a
+  // post's text, note whether it has passed. Dates without a year get the one
+  // that puts them closest after the post (allowing for a recent look back).
+  const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  const MONTH_RE = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?';
+  const DATE_RE = new RegExp(
+    `\\b${MONTH_RE}\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:\\s*[-–]\\s*(\\d{1,2})(?:st|nd|rd|th)?)?\\b(?:,?\\s*(20\\d\\d)\\b)?` +
+    `|\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(?:of\\s+)?${MONTH_RE}(?![a-z])(?:,?\\s*(20\\d\\d)\\b)?`, 'gi');
+
+  function markDates(text, postDate, today) {
+    const posted = new Date(postDate);
+    return text.replace(DATE_RE, (match, m1, d1, dEnd, y1, d2, m2, y2) => {
+      const month = MONTHS.indexOf((m1 || m2).slice(0, 3).toLowerCase());
+      const day = Number(dEnd || d1 || d2);
+      if (day < 1 || day > 31) return match;
+      let year = Number(y1 || y2);
+      if (!year) {
+        if (isNaN(posted)) return match;
+        year = posted.getFullYear();
+        if (posted - new Date(year, month, day) > 60 * 86400000) year++;
+      }
+      const startOfToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+      return `${match} (${new Date(year, month, day) < startOfToday ? 'already passed' : 'still ahead'})`;
+    });
+  }
+
+  // What the model reads for one post. The subject is left as it is, because
+  // the model uses it as the link text, so its dates are noted in the snippet.
+  function snippetForModel(m, today) {
+    const marked = markDates(m.subject || '', m.date, today);
+    const note = marked === m.subject ? '' : `[Title dates: ${marked}] `;
+    return note + markDates(m.snippet || '', m.date, today);
+  }
+
   // Minimal, safe markdown: escapes HTML first, then renders [text](url) links,
   // **bold**, "- " bullet lists, and paragraph breaks. No raw HTML passes through.
   function renderMarkdown(md) {
@@ -2196,12 +2230,14 @@
     }
 
     try {
+      const today = new Date();
+      const todayText = today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
       const payload = {
-        history: convo,
+        history: [...convo.slice(0, -1), { role: 'user', content: `(Today is ${todayText}.) ${query}` }],
         posts: subset.map(m => ({
           subject: m.subject, date: m.date, url: m.url,
           typeTags: m.typeTags, topicTags: m.topicTags, eventTags: m.eventTags,
-          snippet: m.snippet,
+          snippet: snippetForModel(m, today),
         })),
       };
       const r = await fetch(WORKER_URL, {
