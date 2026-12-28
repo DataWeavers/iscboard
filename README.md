@@ -51,7 +51,7 @@ Privacy") and Event (the conference it concerns, e.g. "AMCIS"). A small AI
 model picks Types and Topics from the fixed lists in `config/categories.json`
 and `config/topics.json`, and names the event; an event name is kept only if
 it appears in the post (`scripts/ai-tags.mjs`). In the same step the AI writes
-the short summary shown on the card; a summary that states a number the post
+the short summary that opens when a card is clicked; a summary that states a number the post
 doesn't contain is dropped.
 
 Each post is sent to the AI once. The answer is stored in
