@@ -71,7 +71,7 @@ function dropGuessedYears(summary, text) {
 const REMARK_RE = /\b(?:provided text|in the text|body (?:of|contains)|(?:is|are) likely|does not (?:state|provide)|no (?:specific |submission )*deadlines?)\b/i;
 
 // Too little text to hold more than the title does, such as "(Apologies for cross-posts)".
-const isTitleOnly = ({ snippet }) => snippet.length < 40 || /^Full message available at:/.test(snippet);
+const isTitleOnly = ({ snippet }) => !snippet || /^(?:Full message available at:|\W*apologies for (?:any )?cross[- ]?post\w*\W*$)/i.test(snippet);
 
 // Returns undefined for a summary that is missing, or that states a number (date, amount, rank) the
 // post does not contain; the card then shows the post's own text instead.
