@@ -1,0 +1,32 @@
+name: Title pass
+
+# Temporary, only on this branch: adds AI titles to posts that already have tags and summaries.
+on:
+  push:
+    branches: [claude/project-thread-6duo0h]
+    paths: [scripts/title-pass.mjs, .github/workflows/title-pass.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  titles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm test
+      - run: node scripts/title-pass.mjs
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_ACCOUNT_ID: ${{ secrets.AI_ACCOUNT_ID }}
+          SAMPLE: 30
+      - name: Save the titles
+        run: |
+          git config user.name "iscboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ai-results.json
+          git diff --cached --quiet || { git commit -m "chore: save AI titles [skip ci]" && git push; }

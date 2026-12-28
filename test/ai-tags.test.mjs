@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { postKey, tagMessages } from '../scripts/ai-tags.mjs';
+import { cleanTitle, displayTitle, postKey, tagMessages } from '../scripts/ai-tags.mjs';
 import { ruleTags } from '../scripts/fetch-feed.mjs';
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
@@ -102,6 +102,25 @@ test('keeps an overused topic only with a keyword, and one name per event', asyn
   await run([a, b], async (_, init) => reply({ types: [], topics: ['Business & Enterprise'], events: ['Pre-ICIS'] }, init));
   assert.deepEqual([a.topicTags, a.eventTags], [['Business & Enterprise'], ['ICIS']]);
   assert.deepEqual(b.topicTags, []);
+});
+
+test('starts every call for papers with "CFP: ", once', () => {
+  const show = (subject, stored) => displayTitle({ subject }, stored);
+  assert.equal(show('2nd CFP - ISD 2027'), 'CFP: ISD 2027');
+  assert.equal(show('Call for Papers | ISD 2027'), 'CFP: ISD 2027');
+  assert.equal(show('CHItaly 2027 - First Call for Papers'), 'CFP: CHItaly 2027');
+  assert.equal(show('Call for Papers', { title: 'KMIS 2027: Call for Papers', cfp: false }), 'CFP: KMIS 2027');
+  assert.equal(show('Last chance to submit!', { title: 'ISD 2027', cfp: true }), 'CFP: ISD 2027');
+  assert.equal(show('AI and the environment (ISJ call for papers)'), 'CFP: AI and the environment (ISJ call for papers)');
+  assert.equal(show('We are hiring!', { title: 'Lecturer, Oslo', cfp: false }), 'Lecturer, Oslo');
+});
+
+test('keeps the original title when the new one is unsafe or no summary holds the deadlines', () => {
+  const m = post('ISD’27 in Oslo', 'Papers for ISD 2027 are due May 1.');
+  assert.equal(cleanTitle('ISD 2027, Oslo', 'Papers due May 1.', m), 'ISD 2027, Oslo');
+  assert.equal(cleanTitle('ISD 2028, Oslo', 'Papers due May 1.', m), '');
+  assert.equal(cleanTitle('ECIS 2027, Oslo', 'Papers due May 1.', m), '');
+  assert.equal(cleanTitle('ISD 2027, Oslo', '', m), '');
 });
 
 test('fills in the account and reads JSON wrapped in other text', async () => {

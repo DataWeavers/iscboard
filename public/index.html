@@ -2235,7 +2235,7 @@
 
         const subjectEl = document.createElement('div');
         subjectEl.className = 'item-subject';
-        subjectEl.textContent = m.subject;
+        subjectEl.textContent = m.title || m.subject;
         a.appendChild(subjectEl);
 
         const senderEl = document.createElement('span');

@@ -37,6 +37,7 @@ const report = [
   ...messages.flatMap((m, i) => [
     '',
     `### ${cell(m.subject)}`,
+    `- Title: ${cell(m.title)}`,
     `- Type: ${change(before[i][0], m.typeTags)}`,
     `- Topic: ${change(before[i][1], m.topicTags)}`,
     `- Event: ${change(before[i][2], m.eventTags)}`,
