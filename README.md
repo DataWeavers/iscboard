@@ -52,8 +52,8 @@ model picks Types and Topics from the fixed lists in `config/categories.json`
 and `config/topics.json`, and names the event; an event name is kept only if
 it appears in the post (`scripts/ai-tags.mjs`). Each post is sent once, and
 again only if its text, the tag lists or the AI settings change. The AI needs
-an `AI_API_KEY` repository secret; the vendor and model are set in
-`config/ai.json`.
+an `AI_API_KEY` repository secret (a Google Gemini key); the vendor and model
+are set in `config/ai.json`.
 
 If the AI is unavailable or has no key, the keyword rules in the same two
 config files tag the post instead, and the AI tries again on the next run. A

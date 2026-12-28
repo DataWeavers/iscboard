@@ -7,20 +7,24 @@ import { ruleTags } from '../scripts/fetch-feed.mjs';
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
 const { rules } = read('../config/categories.json');
 const { topics } = read('../config/topics.json');
-const ai = { url: 'https://ai.example/chat', model: 'test-model', options: {} };
+const ai = { url: 'https://ai.example/chat', model: 'test-model', options: {}, requestsPerMinute: 1e6 };
 const post = (subject, snippet = '') => ({ subject, snippet, typeTags: [], topicTags: [], eventTags: [] });
-const reply = (answer) => new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(answer) } }] }));
+// Answers every post in the request with the same tags.
+const reply = (tags, init) => {
+  const posts = JSON.parse(JSON.parse(init.body).messages[1].content).map(p => ({ id: p.id, ...tags }));
+  return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ posts }) } }] }));
+};
 const run = (messages, fetchImpl, extra = {}) => tagMessages(messages, {
   ai, rules, topics, ruleTags: m => ruleTags(m, rules, topics), apiKey: 'test', fetchImpl, retryDelayMs: 0, ...extra,
 });
 
 test('applies AI tags, dropping unknown labels and events the post does not name', async () => {
   const m = post('MobileHCI 2027: call for papers');
-  await run([m], async () => reply({
+  await run([m], async (_, init) => reply({
     types: ['Conference & Workshop', 'General Discussion', 'Nonsense'],
     topics: ['Human-Computer Interaction', 'Nonsense'],
     events: ['MobileHCI 2027', 'ICIS'],
-  }));
+  }, init));
   assert.deepEqual(m.typeTags, ['Conference & Workshop']);
   assert.deepEqual(m.topicTags, ['Human-Computer Interaction']);
   assert.deepEqual(m.eventTags, ['MobileHCI']);
@@ -28,13 +32,13 @@ test('applies AI tags, dropping unknown labels and events the post does not name
 
 test('does not ask again until the text changes', async () => {
   let calls = 0;
-  const ai = async () => { calls++; return reply({ types: ['Job Posting'], topics: [], events: [] }); };
+  const answer = async (_, init) => { calls++; return reply({ types: ['Job Posting'], topics: [], events: [] }, init); };
   const m = post('Lecturer');
-  await run([m], ai);
-  await run([m], ai);
+  await run([m], answer);
+  await run([m], answer);
   assert.equal(calls, 1);
   m.snippet = 'New text';
-  await run([m], ai);
+  await run([m], answer);
   assert.equal(calls, 2);
 });
 
@@ -43,24 +47,43 @@ test('falls back to rules without a key, and the AI takes over later', async () 
   const result = await run([m], async () => assert.fail('should not call'), { apiKey: undefined });
   assert.match(result.error, /not set/);
   assert.deepEqual(m.typeTags, ['Job Posting']);
-  await run([m], async () => reply({ types: ['PhD & Funding'], topics: [], events: [] }));
+  await run([m], async (_, init) => reply({ types: ['PhD & Funding'], topics: [], events: [] }, init));
   assert.deepEqual(m.typeTags, ['PhD & Funding']);
 });
 
 test('retries a temporary error', async () => {
   let calls = 0;
   const m = post('Hello');
-  const result = await run([m], async () => ++calls === 1
+  const result = await run([m], async (_, init) => ++calls === 1
     ? new Response('busy', { status: 429 })
-    : reply({ types: ['Job Posting'], topics: [], events: [] }));
+    : reply({ types: ['Job Posting'], topics: [], events: [] }, init));
   assert.equal(result.tagged, 1);
 });
 
-test('stops early on a bad key, leaving rule tags', async () => {
+test('stops at once on a bad key or a used-up daily limit, leaving rule tags', async () => {
+  for (const [status, body] of [[401, 'bad key'], [429, 'quotaId: GenerateRequestsPerDayPerProject']]) {
+    let calls = 0;
+    const messages = Array.from({ length: 50 }, (_, i) => post(`Workshop ${i}`));
+    const result = await run(messages, async () => { calls++; return new Response(body, { status }); });
+    assert.equal(calls, 1);
+    assert.equal(result.tagged, 0);
+    assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop' && !m.tagKey));
+  }
+});
+
+test('sends posts in batches and leaves skipped posts for the next run', async () => {
   let calls = 0;
-  const messages = Array.from({ length: 50 }, (_, i) => post(`Workshop ${i}`));
-  const result = await run(messages, async () => { calls++; return new Response('bad key', { status: 401 }); });
-  assert.ok(calls <= 5);
-  assert.equal(result.tagged, 0);
-  assert.ok(messages.every(m => m.typeTags[0] === 'Conference & Workshop' && !m.tagKey));
+  const messages = Array.from({ length: 25 }, (_, i) => post(`Workshop ${i}`));
+  const result = await run(messages, async (_, init) => {
+    calls++;
+    const answers = JSON.parse(JSON.parse(init.body).messages[1].content)
+      .filter(p => p.subject !== 'Workshop 7')
+      .map(p => ({ id: p.id, types: ['Conference & Workshop'], topics: [], events: [p.subject] }))
+      .reverse();
+    return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ posts: answers }) } }] }));
+  });
+  assert.equal(calls, 3);
+  assert.equal(result.tagged, 24);
+  assert.equal(messages[7].tagKey, undefined);
+  assert.deepEqual(messages[24].eventTags, ['Workshop 24']);
 });
