@@ -93,12 +93,12 @@ prior turns (plus the accumulated posts) stay in context.
 
 The proxy is a Cloudflare Worker (`worker/search-worker.js`) — needed
 because a static GitHub Pages site can't safely hold the model API key.
-The Worker holds the key server-side and calls the **OpenAI API**, which
-isn't subject to the free-tier throttling that Gemini's free tier hits.
-Gemini (free tier), Claude, and Muse Spark alternatives are documented in
-the worker file.
+The Worker holds the key server-side (as the `GEMINI_API_KEY` secret) and
+calls **Google Gemini**. OpenAI, Claude, and Muse Spark alternatives are
+documented in the worker file. Merging a change to the Worker doesn't deploy
+it: paste the file into the Worker in the Cloudflare dashboard.
 
-Because the Worker holds a paid API key, it only answers requests whose
+Because the Worker holds an API key, it only answers requests whose
 `Origin` matches the `ALLOWED_ORIGINS` list at the top of
 `worker/search-worker.js` — update that list if the site ever moves
 domains. It also supports an optional Workers KV binding
