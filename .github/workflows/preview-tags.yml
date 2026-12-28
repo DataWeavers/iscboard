@@ -32,7 +32,7 @@ jobs:
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_ACCOUNT_ID: ${{ secrets.AI_ACCOUNT_ID }}
-          SAMPLE: 0
+          SAMPLE: 12
       - name: Save the AI's answers
         if: ${{ !cancelled() }}
         env:

@@ -81,7 +81,7 @@ function cleanSummary(summary, message) {
   const numbers = (str) => str.match(/\d+/g) ?? [];
   const text = `${message.subject} ${message.snippet}`;
   const known = new Set(numbers(text).map(Number));
-  const cleaned = dropGuessedYears(summary.trim(), text)
+  const cleaned = dropGuessedYears(summary.replace(/\*/g, '').trim(), text)
     .split(/(?<=[.!?]) (?=[A-Z])/).filter(s => !REMARK_RE.test(s)).join(' ');
   if (!cleaned) return undefined;
   return numbers(cleaned).every(n => known.has(Number(n))) ? cleaned : undefined;
