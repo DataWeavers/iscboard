@@ -1,7 +1,7 @@
 // fetch-feed.mjs
 // Fetches the AISWORLD listserv RSS feed, tags each post along three facets
-// (Type / Topic / Event — see computeTypeTags / computeTopicTags /
-// computeEventTags below), merges it into the existing data.json
+// (Type / Topic / Event — by AI in ai-tags.mjs, with the compute*Tags rules
+// below as backup), merges it into the existing data.json
 // (de-duplicating reposts of the same announcement), prunes old entries, and
 // writes public/data.json.
 //
@@ -11,10 +11,13 @@
 import { XMLParser } from 'fast-xml-parser';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { tagMessages } from './ai-tags.mjs';
 
 const FEED_URL = 'https://listserv.isworld.org/scripts/wa-ISWORLD.exe?RSS&L=AISWORLD&v=2.0&LIMIT=100';
 const DATA_PATH = new URL('../public/data.json', import.meta.url);
 const CATEGORIES_PATH = new URL('../config/categories.json', import.meta.url);
+const AI_PATH = new URL('../config/ai.json', import.meta.url);
 const TOPICS_PATH = new URL('../config/topics.json', import.meta.url);
 const RETENTION_DAYS = 90; // drop threads whose most recent post is older than this
 
@@ -240,6 +243,17 @@ function computeEventTags(subject) {
   return extractVenueTags(subject);
 }
 
+// Backup tags, used for any post the AI has not tagged.
+export function ruleTags({ subject, snippet }, rules, topics) {
+  const text = `${subject} ${snippet}`;
+  const eventTags = computeEventTags(subject);
+  return {
+    typeTags: computeTypeTags(text, rules, eventTags),
+    topicTags: computeTopicTags(text, topics),
+    eventTags,
+  };
+}
+
 async function loadExisting() {
   if (!existsSync(DATA_PATH)) return { messages: [] };
   try {
@@ -251,9 +265,10 @@ async function loadExisting() {
 }
 
 async function main() {
-  const [{ rules }, { topics }, existing] = await Promise.all([
+  const [{ rules }, { topics }, ai, existing] = await Promise.all([
     readFile(CATEGORIES_PATH, 'utf-8').then(JSON.parse),
     readFile(TOPICS_PATH, 'utf-8').then(JSON.parse),
+    readFile(AI_PATH, 'utf-8').then(JSON.parse),
     loadExisting(),
   ]);
 
@@ -287,9 +302,6 @@ async function main() {
     const sender = stripHtml(item['dc:creator'] ?? item.author ?? 'Unknown sender');
     const description = stripQuotedDigest(stripHtml(item.description ?? ''));
     const key = normalizeSubject(subject);
-    const eventTags = computeEventTags(subject);
-    const typeTags = computeTypeTags(`${subject} ${description}`, rules, eventTags);
-    const topicTags = computeTopicTags(`${subject} ${description}`, topics);
 
     const existingThread = byKey.get(key);
     if (existingThread) {
@@ -297,17 +309,9 @@ async function main() {
         existingThread.reposts.push(date);
         existingThread.reposts.sort();
       }
-      // Recompute tags fresh from the CURRENT rules on every fetch (no union
-      // with previously-stored tags). This is what makes tag/category rule
-      // changes self-heal: any thread still in the feed window is re-tagged
-      // from scratch on the next run instead of carrying stale tags forever.
-      // Tags follow the newest post's text — if this incoming repost is the
-      // latest, its text (and tags) become the thread's record; otherwise we
-      // keep the tags already derived from the newer post we have.
+      // The newest post's text becomes the thread's record; tags follow it
+      // (see tagMessages below).
       if (date >= existingThread.date) {
-        existingThread.typeTags = typeTags;
-        existingThread.topicTags = topicTags;
-        existingThread.eventTags = eventTags;
         existingThread.date = date;
         existingThread.url = link || existingThread.url;
         existingThread.snippet = description || existingThread.snippet;
@@ -321,9 +325,9 @@ async function main() {
         date,
         url: link,
         snippet: description,
-        typeTags,
-        topicTags,
-        eventTags,
+        typeTags: [],
+        topicTags: [],
+        eventTags: [],
         reposts: [date],
       });
     }
@@ -348,8 +352,6 @@ async function main() {
       ? [messages[i], messages[j]]
       : [messages[j], messages[i]];
     const mergedReposts = [...new Set([...keep.reposts, ...drop.reposts])].sort();
-    // Keep the surviving (newer) record's freshly-computed tags — consistent
-    // with the fresh-retag policy above; don't union in the dropped dupe's.
     const merged = {
       ...keep,
       reposts: mergedReposts,
@@ -369,6 +371,18 @@ async function main() {
     }
   }
 
+  // Tag last, once reposts are merged. This covers every stored thread, not just
+  // those still in the feed, so a change to the tag lists reaches all of them.
+  const tagging = await tagMessages(messages, {
+    ai,
+    rules,
+    topics,
+    ruleTags: m => ruleTags(m, rules, topics),
+    apiKey: process.env.AI_API_KEY,
+  });
+  console.log(`AI tagged ${tagging.tagged} of ${tagging.needed} new or changed threads`);
+  if (tagging.error) console.log(`::warning::AI tagging incomplete, using rules for ${tagging.needed - tagging.tagged} threads: ${tagging.error.replace(/\s+/g, ' ')}`);
+
   const output = {
     lastUpdated: new Date().toISOString(),
     messages,
@@ -378,7 +392,9 @@ async function main() {
   console.log(`Wrote ${messages.length} threads (${items.length} items in this fetch) to public/data.json`);
 }
 
-main().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
+}

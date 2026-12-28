@@ -1,13 +1,18 @@
 {
-  "_comment": "Cross-cutting topic tags — a message can match zero, one, or several. Tested against 'subject + description' (case-insensitive substring). These sit alongside (not instead of) the venue tag auto-extracted from the subject (e.g. HICSS, ISSRE, AMCIS).",
+  "_comment": "Topic tags: a post can match zero, one or several. 'about' is what the AI tagger reads to decide; 'keywords' is the backup rule (case-insensitive substring of 'subject + description') used when the AI is unavailable. These sit alongside the Type and Event tags.",
   "topics": [
-    { "id": "ai", "label": "AI & GenAI", "keywords": ["artificial intelligence", "generative ai", "genai", "gen ai", "large language model", "llm", "chatbot", "machine learning", " ai agent", "agentic ai", " ai ", " ai,", " ai.", "ai-generated", "ai-enhanced", "ai-driven"] },
-    { "id": "data", "label": "Data Science & Analytics", "keywords": ["data science", "analytics", "data mining", "big data"] },
-    { "id": "security", "label": "Cybersecurity & Privacy", "keywords": ["cybersecurity", "cyber security", "security", "privacy", "ransomware", "encryption"] },
-    { "id": "digital", "label": "Digital Transformation", "keywords": ["digital transformation", "digital sovereignty", "digital economy", "digital innovation", "digital governance"] },
-    { "id": "business", "label": "Business & Enterprise", "keywords": ["enterprise", "business process", "organizational", "e-business", "e-commerce"] },
-    { "id": "health", "label": "Health", "keywords": ["health", "well-being", "wellbeing", "medical"] },
-    { "id": "education", "label": "Education & Teaching", "keywords": ["education", "teaching", "pedagogy", "curriculum"] },
-    { "id": "sustainability", "label": "Sustainability", "keywords": ["sustainability", "sustainable", "climate"] }
+    { "id": "ai", "label": "AI & GenAI", "about": "Artificial intelligence, machine learning, generative or agentic AI.", "keywords": ["artificial intelligence", "generative ai", "genai", "gen ai", "large language model", "llm", "chatbot", "machine learning", " ai agent", "agentic ai", " ai ", " ai,", " ai.", "ai-generated", "ai-enhanced", "ai-driven"] },
+    { "id": "data", "label": "Data Science & Analytics", "about": "Data science, business analytics, data mining, big data.", "keywords": ["data science", "analytics", "data mining", "big data"] },
+    { "id": "security", "label": "Cybersecurity & Privacy", "about": "Information security, cybersecurity, privacy, digital identity and trust.", "keywords": ["cybersecurity", "cyber security", "security", "privacy", "ransomware", "encryption"] },
+    { "id": "digital", "label": "Digital Transformation", "about": "Digital transformation, digital innovation and the digital economy.", "keywords": ["digital transformation", "digital sovereignty", "digital economy", "digital innovation", "digital governance"] },
+    { "id": "business", "label": "Business & Enterprise", "about": "Enterprise systems, business processes, project management, IT in organizations, e-commerce. Not merely that a business school is involved.", "keywords": ["enterprise", "business process", "organizational transformation", "e-business", "e-commerce", "project management"] },
+    { "id": "platforms", "label": "Digital Platforms", "about": "Digital platforms, platform ecosystems, online marketplaces, social media.", "keywords": ["digital platform", "platform ecosystem", "marketplace", "social media"] },
+    { "id": "hci", "label": "Human-Computer Interaction", "about": "Human-computer interaction, interface design, user experience, collaborative computing, gamification.", "keywords": ["human-computer interaction", "human–computer interaction", "computer-supported cooperative", "interaction design", "interface design", "user experience", "gamification", "hypertext", "interactive computing"] },
+    { "id": "government", "label": "Digital Government", "about": "E-government, public sector IT, technology policy and regulation, smart cities.", "keywords": ["digital government", "e-government", "smart cit", "smart government", "policy and regulation", "policy, regulation"] },
+    { "id": "blockchain", "label": "Blockchain", "about": "Blockchain, distributed ledgers, cryptocurrency.", "keywords": ["blockchain", "distributed ledger", "cryptocurrenc"] },
+    { "id": "theory", "label": "Theory & Methods", "about": "Building theory, research methods (such as QCA or qualitative research), philosophy of the field.", "keywords": ["theorizing", "theorising", "theory construction", "theory development", "is theories", "qca ", "research method"] },
+    { "id": "health", "label": "Health", "about": "Health informatics, healthcare IT, well-being. Not employee health benefits.", "keywords": ["health info", "healthcare", "digital health", "sig health", "well-being", "wellbeing"] },
+    { "id": "education", "label": "Education & Teaching", "about": "Teaching, curriculum or education as the subject. Not a job ad that merely lists teaching among its duties.", "keywords": ["systems education", "engineering education", "security education", "is education", "teaching and learning", "learning, teaching", "pedagogy", "curriculum", "bachelor’s degree?", "bachelor&rsquo;s degree?"] },
+    { "id": "sustainability", "label": "Sustainability", "about": "Environmental sustainability, climate change, Green IS.", "keywords": ["sustainability", "sustainable", "climate change", "climate action", "green is"] }
   ]
 }

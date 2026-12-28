@@ -1,0 +1,6 @@
+{
+  "_comment": "The AI used for tagging. Any vendor with an OpenAI-style chat completions API works: change the address, model and options here, and put that vendor's key in the AI_API_KEY repository secret. 'options' is sent along with every request. Changing any of these re-tags every post.",
+  "url": "https://api.openai.com/v1/chat/completions",
+  "model": "gpt-6-luna",
+  "options": { "reasoning_effort": "low" }
+}

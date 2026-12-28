@@ -1833,6 +1833,8 @@
     'Journal & Special Issue': 30,
     'Job Posting': 10,
     'PhD & Funding': 300,
+    'Webinar & Podcast': 250,
+    'Publication & News': 100,
     'General Discussion': 210,
   };
 
@@ -1897,7 +1899,7 @@
       const pool = DATA.messages.filter(m => matchesFacets(m, fg.key));
       const tally = {};
       pool.forEach(m => (m[fg.key] || []).forEach(t => { tally[t] = (tally[t] || 0) + 1; }));
-      const limit = fg.key === 'eventTags' ? 14 : 10;
+      const limit = fg.key === 'eventTags' ? 14 : 13;
       const tags = Object.keys(tally).sort((a, b) => tally[b] - tally[a]).slice(0, limit);
 
       const groupEl = document.createElement('div');

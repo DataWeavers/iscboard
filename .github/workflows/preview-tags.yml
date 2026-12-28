@@ -1,0 +1,29 @@
+name: Preview tags
+
+# On a pull request that changes tagging, shows old and new tags side by side
+# on the run's summary page. Changes nothing on the site.
+on:
+  pull_request:
+    paths:
+      - config/**
+      - scripts/ai-tags.mjs
+      - scripts/fetch-feed.mjs
+      - scripts/preview-tags.mjs
+      - .github/workflows/preview-tags.yml
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm test
+      - run: npm run preview-tags
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}

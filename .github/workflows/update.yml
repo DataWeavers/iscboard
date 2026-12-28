@@ -35,6 +35,8 @@ jobs:
       - name: Fetch and rebuild data.json
         run: npm run fetch
         working-directory: .
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}   # AI tagging; without it, tags come from the rules
 
       - name: Commit updated data
         id: commit

@@ -45,21 +45,23 @@ client-side JS fills in afterward. The client JS still fully re-renders
 over this on every real page load (needed for filtering/Ask), so visitors
 never see a difference.
 
-**2. Categorization ("Type" tags).** Each post's subject + description is
-checked against a set of keyword/regex rules in `config/categories.json`
-— e.g. "conference", "workshop", "tenure-track", "fellowship". Every rule
-that matches applies, so a post can be tagged with more than one Type
-(a call for a specific conference legitimately gets both). A post that
-matches nothing falls back to "General Discussion." A post with a
-recognized event acronym (see below) also automatically gets "Conference
-& Workshop," even if the body text never uses that word.
+**2. Tagging.** Each post gets three kinds of tags: Type (what the post is
+for, e.g. "Job Posting"), Topic (what it is about, e.g. "Cybersecurity &
+Privacy") and Event (the conference it concerns, e.g. "AMCIS"). A small AI
+model picks Types and Topics from the fixed lists in `config/categories.json`
+and `config/topics.json`, and names the event; an event name is kept only if
+it appears in the post (`scripts/ai-tags.mjs`). Each post is sent once, and
+again only if its text, the tag lists or the AI settings change. The AI needs
+an `AI_API_KEY` repository secret; the vendor and model are set in
+`config/ai.json`.
 
-**3. Topic and Event tags.** Beyond Type, posts are tagged with subject
-matter (e.g. "AI & GenAI," "Cybersecurity & Privacy") and, when detectable,
-the specific event/venue acronym (e.g. "AMCIS," "HICSS"). These three tag
-groups — Type, Topic, Event — are independent facets: picking tags within
-a group is an OR (any match), across groups is an AND (must satisfy each
-group you've filtered on).
+If the AI is unavailable or has no key, the keyword rules in the same two
+config files tag the post instead, and the AI tries again on the next run. A
+post that matches no Type is "General Discussion."
+
+**3. Filtering.** The three tag groups are independent facets: picking tags
+within a group is an OR (any match), across groups is an AND (must satisfy
+each group you've filtered on).
 
 **4. De-duplication.** AISWORLD threads are often reposted verbatim over
 several weeks. The subject line is normalized (stripping "Re:"/"Fwd:" and
@@ -71,9 +73,10 @@ the link pointing at the most recent occurrence.
 are dropped from `data.json` to keep the board current (`RETENTION_DAYS`
 in `scripts/fetch-feed.mjs`).
 
-Tuning any of this — adding a keyword, changing retention, adjusting
-dedup — only requires editing `config/categories.json` or the constants
-at the top of `fetch-feed.mjs`; no rebuild step beyond the daily cron.
+To tune this, edit the files in `config/` (tags and AI) or the constants at
+the top of `fetch-feed.mjs` (retention, dedup); there is no rebuild step
+beyond the daily cron. A pull request that changes tagging gets a "Preview
+tags" check, whose summary page lists old and new tags side by side.
 
 ## Feedback
 
