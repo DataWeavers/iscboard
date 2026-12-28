@@ -1,1 +1,126 @@
-{}
+{
+  "78b9df52a20d41b2": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "The DATA BASE for Advances in Information Systems has published its November 2026 issue, featuring an editorial on human voice in digital systems. The full table of contents is available in the ACM Digital Library."
+  },
+  "eccc90e4f436edac": {
+    "typeTags": [
+      "PhD & Funding"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "Boston University's Questrom School of Business is seeking applicants for fully funded PhD positions in Information Systems. The program offers a five-year stipend and tuition support, with additional funding available for research and conference travel."
+  },
+  "52b410dc013623f1": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Data Science & Analytics"
+    ],
+    "eventTags": [
+      "ESWC"
+    ],
+    "summary": "The 24th European Semantic Web Conference (ESWC 2027) seeks final workshop proposals focusing on semantic technologies and knowledge graphs. The event will take place in Limassol, Cyprus, from May 23 to 27, 2027."
+  },
+  "809f4024d8e19a03": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [
+      "AI & GenAI"
+    ],
+    "eventTags": [],
+    "summary": "The December 2026 issue of MIS Quarterly Executive, part one of a special series on \"The Future of AI in the Enterprise,\" is now available. The issue features an updated website and executive briefings for each article."
+  },
+  "317b12ef64c89844": {
+    "typeTags": [
+      "Job Posting"
+    ],
+    "topicTags": [
+      "Data Science & Analytics"
+    ],
+    "eventTags": [],
+    "summary": "University College Dublin is hiring a Lecturer/Assistant Professor in Business Analytics to research how machine learning and data analytics address organizational problems. Applications are due by January 18, 2027."
+  },
+  "612c96313f941e51": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Business & Enterprise"
+    ],
+    "eventTags": [],
+    "summary": ""
+  },
+  "c526fed8f9f58f04": {
+    "typeTags": [
+      "Webinar & Podcast"
+    ],
+    "topicTags": [
+      "Business & Enterprise"
+    ],
+    "eventTags": [],
+    "summary": "Invites non-members to a virtual meeting on November 16, 2026, to learn about Location Analytics and its impact on research and practice."
+  },
+  "8e44b9045ed0a788": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Human-Computer Interaction"
+    ],
+    "eventTags": [
+      "AMCIS"
+    ],
+    "summary": "Seeks research on AI-powered digital humans, machine agency, and human-like interfaces. Submissions are due for the AMCIS 2027 mini-track in São Paulo, Brazil, on July 28-30, 2027."
+  },
+  "9f3e4443aab17063": {
+    "typeTags": [
+      "General Discussion"
+    ],
+    "topicTags": [
+      "Sustainability"
+    ],
+    "eventTags": [],
+    "summary": "Nominations are open for the SIG Green Award for the best journal paper on Green IS, with a deadline extended to October 26, 2025."
+  },
+  "58488a82863eb411": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Theory & Methods"
+    ],
+    "eventTags": [
+      "AQCA"
+    ],
+    "summary": "The 6th Annual QCA Conference of the Americas (AQCA 2027) will be held in Albuquerque on April 14-16, 2027. Abstracts are due December 1, 2026, and Santi Furnari will deliver the keynote."
+  },
+  "20070eb8918e752d": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Sustainability"
+    ],
+    "eventTags": [],
+    "summary": "Seeks short proposals and full papers on how generative AI impacts the environment for the Information Systems Journal special issue. Submissions are due December 31, 2026 for proposals and June 30, 2027 for full papers."
+  },
+  "ff90493ff8369cec": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [],
+    "eventTags": [
+      "ICIS"
+    ],
+    "summary": "Invites paper presentations for the SIGPHIL@ICIS workshop at ICIS 2026 in Lisbon. Keynote speakers include Varun Grover and Kalle Lyytinen, and the event takes place on December 13-14, 2026."
+  }
+}
