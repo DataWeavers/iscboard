@@ -71,7 +71,7 @@ class RejectedError extends Error {} // this request is not acceptable: repeatin
 const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
 // Returns the model's answers for a batch, keyed by position in the batch.
-async function askModel(batch, { ai, apiKey, accountId, prompt, fetchImpl, retryDelayMs }) {
+async function askModel(batch, { ai, apiKey, accountId, prompt, fetchImpl, retryDelayMs, result }) {
   const posts = batch.map((m, i) => ({ id: i + 1, subject: m.subject, body: m.snippet.slice(0, BODY_CHARS) }));
   let lastError;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
@@ -98,6 +98,8 @@ async function askModel(batch, { ai, apiKey, accountId, prompt, fetchImpl, retry
         throw new Error(text);
       }
       const data = await res.json();
+      result.tokensIn += data.usage?.prompt_tokens ?? 0;
+      result.tokensOut += data.usage?.completion_tokens ?? 0;
       // Not every model can be held to a JSON schema, so take the JSON out of
       // whatever surrounds it; toTags then drops anything not on the lists.
       const content = data.choices[0].message.content ?? '';
@@ -137,13 +139,13 @@ export async function tagMessages(messages, { ai, rules, topics, ruleTags, apiKe
     pending.push([m, key]);
   }
 
-  const result = { needed: pending.length, tagged: 0, error: null };
+  const result = { needed: pending.length, tagged: 0, tokensIn: 0, tokensOut: 0, error: null };
   if (pending.length > 0 && !apiKey) {
     result.error = 'AI_API_KEY is not set';
   } else if (pending.length > 0 && ai.url.includes('{account_id}') && !accountId) {
     result.error = 'AI_ACCOUNT_ID is not set';
   } else {
-    const options = { ai, apiKey, fetchImpl, retryDelayMs, accountId, prompt: buildPrompt(rules, topics) };
+    const options = { ai, apiKey, fetchImpl, retryDelayMs, accountId, prompt: buildPrompt(rules, topics), result };
     let failuresInARow = 0;
     for (let start = 0; start < pending.length; start += POSTS_PER_REQUEST) {
       if (start > 0) await sleep(60000 / ai.requestsPerMinute);

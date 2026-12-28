@@ -32,7 +32,7 @@ const rows = messages.flatMap((m, i) => {
 
 const report = [
   '# Tag preview',
-  `The AI tagged ${tagging.tagged} of ${messages.length} posts. ${rows.length} posts would change.`,
+  `The AI tagged ${tagging.tagged} of ${messages.length} posts. ${rows.length} posts would change. Tokens used: ${tagging.tokensIn} in, ${tagging.tokensOut} out.`,
   ...(tagging.error ? [`Problem: ${cell(tagging.error)}`] : []),
   '',
   '| Post | Type | Topic | Event |',
