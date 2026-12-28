@@ -32,6 +32,8 @@ const TYPE_HUES = {
   'Journal & Special Issue': 30,
   'Job Posting': 10,
   'PhD & Funding': 300,
+  'Webinar & Podcast': 250,
+  'Publication & News': 100,
   'General Discussion': 210,
 };
 
@@ -70,7 +72,7 @@ function renderFacetsHtml(messages) {
   return FACET_DEFS.map(fg => {
     const tally = {};
     messages.forEach(m => (m[fg.key] || []).forEach(t => { tally[t] = (tally[t] || 0) + 1; }));
-    const limit = fg.key === 'eventTags' ? 14 : 10;
+    const limit = fg.key === 'eventTags' ? 14 : 13;
     const tags = Object.keys(tally).sort((a, b) => tally[b] - tally[a]).slice(0, limit);
 
     const chips = tags.map(tag => `
@@ -114,6 +116,7 @@ function renderCardHtml(m) {
       <div class="item-top">${pills}${repostBadge}<span class="item-date">${esc(formatDateLabel(m.date))}</span></div>
       <div class="item-subject">${esc(m.subject)}</div>
       <span class="item-sender">${esc(m.sender || '')}</span>
+      ${m.summary ? `<div class="item-summary">${esc(m.summary)}</div>` : ''}
       ${tagsHtml}
     </a>`;
 }

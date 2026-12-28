@@ -121,6 +121,9 @@
   .item.open { grid-column: 1 / -1; border-color: oklch(78% 0.01 60); }
   .item-snippet { display: none; font-size: 14px; line-height: 1.55; color: oklch(34% 0.012 60); border-top: 1px solid oklch(92% 0.008 60); padding-top: 12px; text-wrap: pretty; max-width: 760px; }
   .item.open .item-snippet { display: block; }
+  .item-summary { font-size: 13.5px; line-height: 1.5; color: oklch(34% 0.012 60); text-wrap: pretty; }
+  .item.has-summary { cursor: default; }
+  .item.has-summary .item-actions { display: flex; }
   .item-actions { display: none; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 12.5px; }
   .item.open .item-actions { display: flex; }
   .item-actions a { font-weight: 600; color: oklch(43% 0.12 250); text-decoration: underline; text-underline-offset: 2px; }
@@ -1813,6 +1816,8 @@
     'Journal & Special Issue': 30,
     'Job Posting': 10,
     'PhD & Funding': 300,
+    'Webinar & Podcast': 250,
+    'Publication & News': 100,
     'General Discussion': 210,
   };
 
@@ -1877,7 +1882,7 @@
       const pool = DATA.messages.filter(m => matchesFacets(m, fg.key));
       const tally = {};
       pool.forEach(m => (m[fg.key] || []).forEach(t => { tally[t] = (tally[t] || 0) + 1; }));
-      const limit = fg.key === 'eventTags' ? 14 : 10;
+      const limit = fg.key === 'eventTags' ? 14 : 13;
       const tags = Object.keys(tally).sort((a, b) => tally[b] - tally[a]).slice(0, limit);
 
       const groupEl = document.createElement('div');
@@ -1935,8 +1940,11 @@
         const repostCount = m.reposts ? m.reposts.length : 1;
         const secondary = (m.topicTags || []).concat(m.eventTags || []).slice(0, 4);
         const a = document.createElement('div');
-        a.className = 'item';
-        a.tabIndex = 0;
+        // A summarized post says what matters on the card itself; others open
+        // to show the post's own text.
+        const hasSummary = typeof m.summary === 'string';
+        a.className = hasSummary ? 'item has-summary' : 'item';
+        if (!hasSummary) a.tabIndex = 0;
         const archiveUrl = m.url || 'https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A0=AISWORLD';
         const toggleOpen = e => {
           if (e.target.closest('a')) return;
@@ -1944,8 +1952,10 @@
           a.querySelector('.item-toggle').textContent = open ? 'Hide' : 'Read';
           if (open) track('post-expand/' + ((m.typeTags && m.typeTags[0]) || 'untagged'), 'Post expanded');
         };
-        a.addEventListener('click', toggleOpen);
-        a.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleOpen(e); } });
+        if (!hasSummary) {
+          a.addEventListener('click', toggleOpen);
+          a.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleOpen(e); } });
+        }
 
         const top = document.createElement('div');
         top.className = 'item-top';
@@ -1980,6 +1990,13 @@
         senderEl.textContent = m.sender || '';
         a.appendChild(senderEl);
 
+        if (m.summary) {
+          const summaryEl = document.createElement('div');
+          summaryEl.className = 'item-summary';
+          summaryEl.textContent = m.summary;
+          a.appendChild(summaryEl);
+        }
+
         if (secondary.length > 0) {
           const tagsWrap = document.createElement('div');
           tagsWrap.className = 'item-tags';
@@ -1993,25 +2010,31 @@
           a.appendChild(tagsWrap);
         }
 
-        const snip = document.createElement('div');
-        snip.className = 'item-snippet';
-        snip.textContent = (m.snippet || 'No preview available.').replace(/\s*\[\.\.\.\]\s*$/, '…');
-        a.appendChild(snip);
+        if (!hasSummary) {
+          const snip = document.createElement('div');
+          snip.className = 'item-snippet';
+          snip.textContent = (m.snippet || 'No preview available.').replace(/\s*\[\.\.\.\]\s*$/, '…');
+          a.appendChild(snip);
+        }
         const actions = document.createElement('div');
         actions.className = 'item-actions';
         const ext = document.createElement('a');
         ext.href = archiveUrl; ext.target = '_blank'; ext.rel = 'noopener';
-        ext.textContent = 'Open full post in archive ↗';
+        ext.textContent = hasSummary ? 'Original post ↗' : 'Open full post in archive ↗';
         ext.addEventListener('click', () => track('post-click/' + ((m.typeTags && m.typeTags[0]) || 'untagged'), 'Post click-through'));
         actions.appendChild(ext);
-        const hint = document.createElement('span');
-        hint.textContent = 'May ask you to log in';
-        actions.appendChild(hint);
+        if (!hasSummary) {
+          const hint = document.createElement('span');
+          hint.textContent = 'May ask you to log in';
+          actions.appendChild(hint);
+        }
         a.appendChild(actions);
-        const tg = document.createElement('span');
-        tg.className = 'item-toggle';
-        tg.textContent = 'Read';
-        a.appendChild(tg);
+        if (!hasSummary) {
+          const tg = document.createElement('span');
+          tg.className = 'item-toggle';
+          tg.textContent = 'Read';
+          a.appendChild(tg);
+        }
         itemsWrap.appendChild(a);
       });
       section.appendChild(itemsWrap);

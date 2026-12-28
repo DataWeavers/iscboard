@@ -1,0 +1,44 @@
+name: Preview AI results
+
+# On a pull request that changes tagging or summaries, tries the AI on a sample
+# of posts and shows the results on the run's summary page. Changes nothing on
+# the site.
+on:
+  pull_request:
+    paths:
+      - config/**
+      - scripts/ai-tags.mjs
+      - scripts/fetch-feed.mjs
+      - scripts/preview-tags.mjs
+      - .github/workflows/preview-tags.yml
+
+permissions:
+  contents: write   # saves the AI's answers to the pull request's branch, so no post is sent twice
+
+jobs:
+  preview:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm test
+      - run: npm run preview-tags
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_ACCOUNT_ID: ${{ secrets.AI_ACCOUNT_ID }}
+          SAMPLE: 12
+      - name: Save the AI's answers
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          git config user.name "iscboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ai-results.json
+          git diff --cached --quiet || { git commit -m "chore: save AI results [skip ci]" && git push origin "HEAD:$BRANCH"; }
