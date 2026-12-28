@@ -1,1 +1,128 @@
-{}
+{
+  "20070eb8918e752d": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Sustainability"
+    ],
+    "eventTags": [],
+    "summary": "Seeks proposals and full papers on how generative AI impacts the environment. Submissions for proposals are due December 31, 2026, and full papers are due June 30, 2027."
+  },
+  "ff90493ff8369cec": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Theory & Methods"
+    ],
+    "eventTags": [
+      "ICIS"
+    ],
+    "summary": "Invites paper presentations on native IS theories for the SIGPHIL@ICIS workshop. Keynote speakers are Varun Grover and Kalle Lyytinen, and the event takes place in Lisbon on December 13-14."
+  },
+  "612c96313f941e51": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Business & Enterprise"
+    ],
+    "eventTags": [],
+    "summary": ""
+  },
+  "c526fed8f9f58f04": {
+    "typeTags": [
+      "Webinar & Podcast"
+    ],
+    "topicTags": [
+      "Business & Enterprise"
+    ],
+    "eventTags": [],
+    "summary": "Invites non-members to a virtual meeting on November 16, 2026, to learn about Location Analytics and its impact on research and practice."
+  },
+  "8e44b9045ed0a788": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Human-Computer Interaction"
+    ],
+    "eventTags": [
+      "AMCIS"
+    ],
+    "summary": "Seeks research on AI-powered digital humans, machine agency, and human-like interfaces for the AMCIS 2027 mini-track in São Paulo, Brazil, held July 28-30."
+  },
+  "9f3e4443aab17063": {
+    "typeTags": [
+      "General Discussion"
+    ],
+    "topicTags": [
+      "Sustainability"
+    ],
+    "eventTags": [],
+    "summary": "Nominations are open for the SIG Green Award for the Best Journal Paper on Green IS (2025), with a deadline extended to October 26."
+  },
+  "58488a82863eb411": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Theory & Methods"
+    ],
+    "eventTags": [
+      "AQCA"
+    ],
+    "summary": "Announces a keynote by Santi Furnari for the 6th Annual QCA Conference of the Americas (AQCA 2027) in Albuquerque, April 14-16, 2027, and notes that abstracts are due December 1, 2026."
+  },
+  "78b9df52a20d41b2": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "The DATA BASE for Advances in Information Systems has published its November 2026 issue, featuring an editorial on human choice in digital systems. The issue is available in the ACM Digital Library."
+  },
+  "eccc90e4f436edac": {
+    "typeTags": [
+      "Job Posting"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "Boston University's Questrom School of Business seeks applicants for fully funded PhD positions in Information Systems. The program offers a five-year stipend and tuition support, with additional funding for research and conference travel."
+  },
+  "52b410dc013623f1": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI"
+    ],
+    "eventTags": [
+      "ESWC"
+    ],
+    "summary": "The 24th European Semantic Web Conference (ESWC 2027) seeks final workshop proposals for its May 23-27, 2027 event in Limassol, Cyprus. The conference focuses on semantic technologies and knowledge graphs."
+  },
+  "809f4024d8e19a03": {
+    "typeTags": [
+      "Journal & Special Issue"
+    ],
+    "topicTags": [
+      "AI & GenAI"
+    ],
+    "eventTags": [],
+    "summary": "MIS Quarterly Executive has published Part 1 of its December 2026 special issue on 'The Future of AI in the Enterprise,' with Part 2 expected in 2027. The issue is available on the journal's website."
+  },
+  "317b12ef64c89844": {
+    "typeTags": [
+      "Job Posting"
+    ],
+    "topicTags": [
+      "Business & Enterprise"
+    ],
+    "eventTags": [],
+    "summary": "University College Dublin is recruiting a Lecturer/Assistant Professor in Business Analytics to teach and research how machine learning and data analytics address organizational problems. Applications are due by January 18, 2027."
+  }
+}
