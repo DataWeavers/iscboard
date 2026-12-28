@@ -81,6 +81,12 @@ test('keeps a summary only if its numbers are in the post', async () => {
   assert.equal(other.summary, undefined);
 });
 
+test('drops a year the post does not give for that date', async () => {
+  const m = post('Award (2025), deadline October 26', 'Dinner on 3 May 2027 and talks June 5-6, 2027.');
+  await run([m], async (_, init) => reply({ types: [], summary: 'Due October 26, 2025. Dinner May 3, 2027; talks June 5-6, 2027.' }, init));
+  assert.equal(m.summary, 'Due October 26. Dinner May 3, 2027; talks June 5-6, 2027.');
+});
+
 test('fills in the account and reads JSON wrapped in other text', async () => {
   const m = post('Lecturer');
   await run([m], async (url) => {

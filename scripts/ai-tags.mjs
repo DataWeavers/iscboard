@@ -31,7 +31,7 @@ ${list(topics)}
 
 events: short names of the conferences or workshops the post is about, at most 3, written as the post writes them but without year, edition or "pre-" (AMCIS, MobileHCI, Conf-IRM). For a track or co-located workshop, give the main conference (ICIS for "SIGPHIL@ICIS"). Leave out journals, societies and SIGs, awards and events mentioned only in passing. Empty if none.
 
-summary: shown right under the title, so that readers need not open the post. One to three plain sentences, at most 55 words. The reader has just read the title: every sentence must tell them something the title does not. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. If the post adds nothing to its title, use "".
+summary: shown right under the title, so that readers need not open the post. One to three plain sentences, at most 55 words. The reader has just read the title: every sentence must tell them something the title does not. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, submission or application deadline, event dates, place and format. Leave out greetings, praise and links. State only what the post says: if a detail is missing or cut off, leave it out without comment. Be exact with dates: an event's dates are not its submission deadline, so mention a deadline only if the post states one, and give a year only where the post gives it with that date. If the post adds nothing to its title, use "".
 Example. Title: "CFP: Workshop on Digital Work 2027". Bad: "The Workshop on Digital Work 2027 calls for papers." Good: "Seeks short papers on remote teams, gig work and workplace monitoring. Submissions are due March 1, 2027; the workshop meets online on May 4, 2027, and doctoral students attend free."
 
 Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "..."}]}`;
@@ -53,14 +53,28 @@ function cleanEvents(events, message) {
   return out.slice(0, 3);
 }
 
+const MONTHS = 'jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec';
+const DATE_RE = new RegExp(`\\b((${MONTHS})[a-z]*\\.? (\\d{1,2})(?:\\s?(?:-|–|to)\\s?\\d{1,2})?),? (20\\d{2})\\b`, 'gi');
+
+// The model tends to complete "October 26" with a guessed year. Drop the year
+// unless the post has it right after that date.
+function dropGuessedYears(summary, text) {
+  return summary.replace(DATE_RE, (whole, date, month, day, year) => {
+    const inPost = new RegExp(`\\b(?:${month}[a-z]*\\W{0,3}${day}|${day}(?:st|nd|rd|th)?\\W{0,3}(?:of )?${month}[a-z]*)(?!\\d).{0,15}?${year}`, 'i');
+    return inPost.test(text) ? whole : date;
+  });
+}
+
 // Returns undefined for a summary that states a number (date, amount, rank) the
 // post does not contain; the card then shows the post's own text instead.
 function cleanSummary(summary, message) {
   if (/^Full message available at:/.test(message.snippet) || !message.snippet) return ''; // title only
   if (typeof summary !== 'string') return undefined;
   const numbers = (str) => str.match(/\d+/g) ?? [];
-  const known = new Set(numbers(`${message.subject} ${message.snippet}`).map(Number));
-  return numbers(summary).every(n => known.has(Number(n))) ? summary.trim() : undefined;
+  const text = `${message.subject} ${message.snippet}`;
+  const known = new Set(numbers(text).map(Number));
+  const cleaned = dropGuessedYears(summary.trim(), text);
+  return numbers(cleaned).every(n => known.has(Number(n))) ? cleaned : undefined;
 }
 
 function toTags(answer, message, rules, topics) {
