@@ -20,8 +20,8 @@ const BODY_CHARS = 8000;
 
 export const TITLE_RULES = `title: a clear title that says what this post is, at most 90 characters. The card shows the post's type and summary, with its deadlines, under it.
 - Remove "CFP", "Call for Papers", "Reminder", "Last call", "Deadline extended", deadlines, emojis, exclamation marks and shouting capitals. Fix obvious typing mistakes.
-- Keep what tells this post from others: the event's short name and year, the track or part of the event, the journal and special issue, the episode number of a podcast, and what is asked for if it is not papers (workshop proposals, mini-track proposals, tutorials, registration, nominations).
-- For an event, put its short name and year first, then its subject. Add the city only if there is room. Leave out ordinals such as "24th". If a name or theme is too long, shorten it to its main words.
+- Keep what tells this post from others: the event's short name and year, the track or part of the event, the journal and special issue, the podcast's episode number (always keep "Episode 12:"), and what is asked for if it is not papers (workshop proposals, mini-track proposals, tutorials, registration, nominations).
+- For an event, put its short name and year first, then its subject. For a track, workshop or conference whose name does not say what it is about, use its theme from the post, not a track number or "International Conference". Add the city only if there is room. Leave out ordinals such as "24th". If a name or theme is too long, shorten it to its main words.
 - For a job, use "Position, Field, Institution". If several different positions are offered, name them all or use a general word such as "Faculty Positions".
 - If the subject is vague ("Track Call for Paper", "Celebrate with us"), say what the post is about or what its news is.
 - Keep names and terms as the post writes them, and do not expand an abbreviation unless the post does. State nothing the post does not say.
