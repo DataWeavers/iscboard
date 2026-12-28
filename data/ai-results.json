@@ -26,9 +26,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": ""
   },
@@ -36,9 +34,7 @@
     "typeTags": [
       "Webinar & Podcast"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Invites non-members to a virtual meeting on November 16, 2026, to learn about Location Analytics and its impact on research and practice."
   },
@@ -176,9 +172,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CISTI"
     ],
@@ -199,8 +193,7 @@
       "Job Posting"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "Seeks a tenure-track Assistant Professor in Information Systems with a focus on AI and its business applications. Candidates must have a Ph.D. and a strong record of AI research."
@@ -221,9 +214,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
       "Conf-IRM"
     ],
@@ -256,7 +247,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Digital Transformation"
     ],
     "eventTags": [],
@@ -288,9 +278,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks papers on the socio-technological design, development, and use of information systems in organizations. Submissions are due January 11, 2027, and the conference takes place in Porto from March 13-15."
   },
@@ -298,9 +286,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "WI"
     ],
@@ -321,9 +307,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Invites submissions for the 6th International Workshop on TwinNetApp, held in conjunction with IEEE ICC 2027. The submission deadline is January 17, 2027, and the event takes place in Washington, DC."
   },
@@ -384,8 +368,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
-      "Business & Enterprise"
+      "Digital Transformation"
     ],
     "eventTags": [
       "ICDEc"
@@ -477,9 +460,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "JCIS"
     ],
@@ -489,9 +470,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "SIGMIS CPR"
     ],
@@ -506,7 +485,7 @@
       "AI & GenAI"
     ],
     "eventTags": [
-      "RSAC Conference webcast"
+      "RSAC Conference"
     ],
     "summary": "Presents a webcast on December 17 about defending against AI-powered impersonation and social engineering attacks. The talk, part of the RSAC Conference, covers how attackers use deepfakes and autonomous AI tools and offers practical defense strategies."
   },
@@ -514,25 +493,11 @@
     "typeTags": [
       "PhD & Funding"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CISTI"
     ],
     "summary": "Invites PhD students to present and discuss their research at the CISTI 2027 Doctoral Symposium. The event is in Porto, Portugal, and online on June 16-19. Submissions are due February 24."
-  },
-  "6e7035c651aba4b0": {
-    "typeTags": [
-      "General Discussion"
-    ],
-    "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
-    ],
-    "eventTags": [
-      "ICIS"
-    ]
   },
   "7c32326648ece53a": {
     "typeTags": [
@@ -549,8 +514,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Health",
-      "Digital Transformation"
+      "Health"
     ],
     "eventTags": [
       "AMCIS"
@@ -574,7 +538,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "AI & GenAI",
       "Cybersecurity & Privacy"
     ],
@@ -586,8 +549,7 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Cybersecurity & Privacy",
-      "Business & Enterprise"
+      "Cybersecurity & Privacy"
     ],
     "eventTags": [
       "ICIS"
@@ -598,9 +560,7 @@
     "typeTags": [
       "PhD & Funding"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Tilburg University seeks a PhD candidate in Information Systems with a competitive salary. Applications are due 24 January via the provided link. The position is part of a faculty that publishes in top IS journals and has won recent awards."
   },
@@ -608,10 +568,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "LSE is hiring a professor or associate professor in Information Systems and Innovation. Applications are due 11 January 2027. The position is within the Department of Management's established Information Systems and Innovation faculty group."
   },
@@ -619,10 +576,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation",
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "EGOS"
     ],
@@ -640,7 +594,7 @@
     "eventTags": [
       "WebAndTheCity"
     ],
-    "summary": "The 13th International Smart City Workshop, WebAndTheCity, focuses on AI-driven citiverse topics. The event is likely online or hybrid."
+    "summary": ""
   },
   "cbd1e59e1c1de43e": {
     "typeTags": [
@@ -670,9 +624,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CODE"
     ],
@@ -722,30 +674,13 @@
     ],
     "summary": "Held in Hefei, China from December 18-20, 2026, the conference focuses on building trustworthy, safe, and secure intelligence."
   },
-  "0cc995a6c7b4af9e": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
-    ],
-    "eventTags": [
-      "WorldCIST"
-    ],
-    "summary": "Held in Cape Town, South Africa from March 23-25, the conference is organized by the University of Johannesburg and ITMA."
-  },
   "fbf5188f34a99b80": {
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
-      "PreICIS",
-      "Changing Nature of Work"
+      "ICIS"
     ],
     "summary": "Features 28 papers in 9 thematic round tables and a keynote by Dr. Stella Pachidi. Registration costs $100 and includes meals, with a dinner at a rooftop restaurant."
   },
@@ -778,7 +713,6 @@
       "General Discussion"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "AI & GenAI"
     ],
     "eventTags": [],
@@ -789,7 +723,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Data Science & Analytics"
     ],
     "eventTags": [],
@@ -800,7 +733,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Data Science & Analytics"
     ],
     "eventTags": [],
@@ -811,8 +743,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
-      "Business & Enterprise"
+      "Digital Transformation"
     ],
     "eventTags": [
       "DBOSI"
@@ -824,8 +755,7 @@
       "Job Posting"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "Seeks a full professor for an endowed chair in AI at Loyola University Chicago's Quinlan School of Business to advance research at the intersection of AI, business, and society."
@@ -882,9 +812,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks a continuing permanent position at the University of Canterbury's Business School. Applications are due January 18, 2026."
   },
@@ -893,8 +821,7 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Cybersecurity & Privacy",
-      "Business & Enterprise"
+      "Cybersecurity & Privacy"
     ],
     "eventTags": [
       "ICIS"
@@ -919,8 +846,7 @@
     ],
     "topicTags": [
       "AI & GenAI",
-      "Health",
-      "Business & Enterprise"
+      "Health"
     ],
     "eventTags": [],
     "summary": "Seeks a Professor or Associate Professor to lead research at the intersection of AI, analytics, and healthcare systems. Applications are due December 22, 2026."
@@ -976,11 +902,10 @@
       "General Discussion"
     ],
     "topicTags": [
-      "Sustainability",
-      "Digital Transformation"
+      "Sustainability"
     ],
     "eventTags": [
-      "Pre-ICIS Workshop"
+      "ICIS"
     ],
     "summary": "Announces the upcoming Pre-ICIS Workshop in Lisbon, which will feature research on sustainability data, ESG, and generative AI. Also shares updates on conference tracks and reflections on COP31."
   },
@@ -993,40 +918,6 @@
     ],
     "eventTags": [
       "EDBT/ICDT"
-    ],
-    "summary": ""
-  },
-  "1c66f03062af3b72": {
-    "typeTags": [
-      "Job Posting"
-    ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
-    "eventTags": [],
-    "summary": ""
-  },
-  "6d00babcb9e473e4": {
-    "typeTags": [
-      "Journal & Special Issue"
-    ],
-    "topicTags": [
-      "Data Science & Analytics",
-      "Business & Enterprise"
-    ],
-    "eventTags": [],
-    "summary": ""
-  },
-  "eea6ec1762b68a6b": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "AI & GenAI",
-      "Digital Transformation"
-    ],
-    "eventTags": [
-      "KMIS"
     ],
     "summary": ""
   },
@@ -1059,9 +950,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "Conf-IRM"
     ],
@@ -1086,7 +975,6 @@
       "Journal & Special Issue"
     ],
     "topicTags": [
-      "Digital Transformation",
       "Theory & Methods"
     ],
     "eventTags": [],
@@ -1108,7 +996,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "AI & GenAI",
       "Data Science & Analytics"
     ],
@@ -1129,9 +1016,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "ICIS"
     ],
@@ -1142,7 +1027,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "AI & GenAI",
       "Data Science & Analytics"
     ],
@@ -1170,15 +1054,14 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "The author discusses a review request from a predatory journal publishing GenAI-written papers and questions how to handle such requests for Promotion and Tenure. No specific deadlines are mentioned."
+    "summary": "The author discusses a review request from a predatory journal publishing GenAI-written papers and questions how to handle such requests for Promotion and Tenure."
   },
   "fabb947ee1ca42a1": {
     "typeTags": [
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Platforms",
-      "Business & Enterprise"
+      "Digital Platforms"
     ],
     "eventTags": [
       "AMCIS"
@@ -1209,9 +1092,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
       "ISD"
     ],
@@ -1233,9 +1114,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": ""
   },
@@ -1244,7 +1123,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
@@ -1279,7 +1157,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Data Science & Analytics",
       "Cybersecurity & Privacy",
       "AI & GenAI"
@@ -1302,8 +1179,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Government",
-      "Digital Transformation"
+      "Digital Government"
     ],
     "eventTags": [
       "I4CS"
@@ -1315,7 +1191,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "AI & GenAI",
       "Digital Platforms",
       "Sustainability"
@@ -1328,7 +1203,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Data Science & Analytics"
     ],
     "eventTags": [],
@@ -1338,9 +1212,7 @@
     "typeTags": [
       "Webinar & Podcast"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Registration is open for the AISSAC–CACAIS 2026 Joint Seminar on 'Advancing African Scholarship in Global IS Research'. The event features IS journal editors and senior scholars discussing how African research reaches top journals."
   },
@@ -1371,8 +1243,7 @@
       "Job Posting"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Digital Transformation"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "ESCP Business School London seeks an Assistant or Associate Professor in Technology Management focusing on Digital Products and AI. The European Tenure Track position starts September 1, 2027, with applications due December 1, 2026."
@@ -1393,8 +1264,7 @@
       "Publication & News"
     ],
     "topicTags": [
-      "Digital Government",
-      "Digital Transformation"
+      "Digital Government"
     ],
     "eventTags": [],
     "summary": "Published in *SN Computer Science*, this article introduces the SCHub prototype to standardize data flow control across smart city platforms. It addresses interoperability challenges caused by the lack of unified protocols from IoT to semantic APIs."
@@ -1426,9 +1296,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "IWBOSE"
     ],
@@ -1459,9 +1327,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CISTI"
     ],
@@ -1483,9 +1349,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks faculty members of all ranks for the Department of Information Management and Business Intelligence at Fudan University. The position starts with a three-year contract and includes a competitive salary package."
   },
@@ -1494,8 +1358,7 @@
       "Journal & Special Issue"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Digital Transformation"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "Announces the November-December 2026 issue of JAIS. The issue features an editorial calling for a values-guided agenda for AI-mediated IS scholarship and a policy perspective on managing digital dependencies in a connected society."
@@ -1515,9 +1378,7 @@
     "typeTags": [
       "Journal & Special Issue"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "IWBOSE"
     ],
@@ -1561,7 +1422,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
@@ -1572,8 +1432,7 @@
       "General Discussion"
     ],
     "topicTags": [
-      "Education & Teaching",
-      "Business & Enterprise"
+      "Education & Teaching"
     ],
     "eventTags": [
       "ICIS"
@@ -1585,7 +1444,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
@@ -1608,12 +1466,9 @@
       "Webinar & Podcast"
     ],
     "topicTags": [
-      "Education & Teaching",
-      "Business & Enterprise"
+      "Education & Teaching"
     ],
-    "eventTags": [
-      "AISSAC Student Chapter Webinar"
-    ],
+    "eventTags": [],
     "summary": "Hosts a final webinar for the AISSAC Student Chapter in 2026 featuring Prof. Hanlie Smuts on career pathways in industry and academia. The event is part of the AISSAC-CACAIS Joint Seminar series."
   },
   "2149024568a21148": {
@@ -1645,7 +1500,6 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Theory & Methods"
     ],
     "eventTags": [
@@ -1658,7 +1512,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
@@ -1691,9 +1544,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks a tenure-track Assistant Professor to teach and conduct research in Information Systems. The position is at Cal Poly and applications will be evaluated starting next week."
   },
@@ -1734,8 +1585,7 @@
       "Publication & News"
     ],
     "topicTags": [
-      "Digital Government",
-      "Business & Enterprise"
+      "Digital Government"
     ],
     "eventTags": [],
     "summary": "A new article in JGITM uses a structured literature review to analyze e-government's role in fighting corruption. It reviews 164 studies covering 17 specific countries and 6 to 214 countries in general. Published in Vol 29, Issue 4."
@@ -1757,8 +1607,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Data Science & Analytics",
-      "Business & Enterprise"
+      "Data Science & Analytics"
     ],
     "eventTags": [
       "IABD"
@@ -1782,10 +1631,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "The University of the Bundeswehr Munich seeks a Full Professor (W3) in Information Systems, with a focus on the design of information systems. The position is in the Department of Computer Science."
   },
@@ -1793,9 +1639,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks a tenure-track assistant professor to teach business statistics, analytics and information systems courses starting in fall 2027. Requires an active research agenda and publication in high-quality journals."
   },
@@ -1815,7 +1659,7 @@
     ],
     "topicTags": [],
     "eventTags": [
-      "CODE at ISB"
+      "CODE"
     ],
     "summary": "Registration is now open for the Conference on the Digital Economy at the Indian School of Business (CODE at ISB) via the conference website."
   },
@@ -1844,9 +1688,7 @@
     "typeTags": [
       "Webinar & Podcast"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "IS Research SPARKS"
     ],
@@ -1880,9 +1722,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Université Laval seeks a tenure-track faculty in Information Systems. Candidates need a Ph.D. in business or a related field with IS specialization; AI expertise is an asset. ABDs are eligible."
   },
@@ -1913,9 +1753,7 @@
     "typeTags": [
       "General Discussion"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "The Nominating Committee seeks qualified candidates for open positions on the 2027 AIS Council, including President-Elect and Vice Presidents. The committee will assemble a ballot early in 2027. Candidates must meet the requirements outlined in the Bylaws."
   },
@@ -1946,9 +1784,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "The University of Texas at Dallas seeks an open-rank tenure-track faculty member in Information Systems at the Assistant, Associate, or Full Professor level. Candidates must have an outstanding publication record in top-tier journals. The position offers competitive salary and research support."
   },
@@ -1979,8 +1815,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
-      "Business & Enterprise"
+      "Digital Transformation"
     ],
     "eventTags": [
       "ECIS"
@@ -1992,8 +1827,7 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
+      "Business & Enterprise"
     ],
     "eventTags": [
       "AMCIS"
@@ -2005,7 +1839,6 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
       "Digital Platforms"
     ],
     "eventTags": [
@@ -2017,10 +1850,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise",
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CAiSE"
     ],
@@ -2041,11 +1871,10 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Human-Computer Interaction"
     ],
     "eventTags": [
-      "ACM SIGMIS CPR"
+      "SIGMIS CPR"
     ],
     "summary": "Invites submissions for the 64th ACM SIGMIS Computers and People Research Conference in St. Louis, USA, on May 19-21, 2027. The conference focuses on the intersection of information technology and people."
   },
@@ -2081,27 +1910,23 @@
     "eventTags": [
       "EdbA"
     ],
-    "summary": "Seeks papers on event data and behavioral analytics. The body contains only a cross-posting note."
+    "summary": ""
   },
   "42f7ecca15bceb25": {
     "typeTags": [
       "PhD & Funding"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks applications for the Schoeller Fellowships 2027 to support top-level research in business and society. The provided text does not state a deadline."
+    "summary": "Seeks applications for the Schoeller Fellowships 2027 to support top-level research in business and society."
   },
   "41e29f9861c1ff83": {
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks an open-rank tenure-track faculty in Operations/Supply Chain Management and Decision and Information Sciences at the University of Houston. The provided text does not state a deadline."
+    "summary": "Seeks an open-rank tenure-track faculty in Operations/Supply Chain Management and Decision and Information Sciences at the University of Houston."
   },
   "3a4f0a1a177fcc74": {
     "typeTags": [
@@ -2129,9 +1954,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Digital Transformation"
-    ],
+    "topicTags": [],
     "eventTags": [
       "WITS"
     ],
@@ -2165,11 +1988,10 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
       "Digital Platforms"
     ],
     "eventTags": [
-      "Pre-ICIS"
+      "ICIS"
     ],
     "summary": "The Pre-ICIS Workshop on Cross-Cultural Research in Information Systems welcomes extended abstracts on AI, globalization, and digital platforms. Submissions are due November 11, 2026, and the workshop will be held in Lisbon and online on December 12, 2026."
   },
@@ -2177,9 +1999,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "ICSOC"
     ],
@@ -2189,13 +2009,11 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "IWBOSE"
     ],
-    "summary": "Invites authors to submit papers for the IWBOSE 2027 workshop, which is co-located with SANER 2027. The body of the message is cut off and does not provide details on topics or deadlines."
+    "summary": "Invites authors to submit papers for the IWBOSE 2027 workshop, which is co-located with SANER 2027."
   },
   "6fbd5c60b002d768": {
     "typeTags": [
@@ -2211,9 +2029,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Invites applications for a tenure-track faculty position in Information Systems at Nanyang Technological University in Singapore. The role is open to candidates at the Assistant, Associate, or Full Professor level."
   },
@@ -2270,8 +2086,7 @@
       "Journal & Special Issue"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "Invites submissions to five peer-reviewed open-access journals covering AI, information systems, and innovation. Submissions are accepted on a rolling basis with no publication or submission fees."
@@ -2280,9 +2095,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "UKAIS"
     ],
@@ -2292,9 +2105,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Invites applications for a tenure track faculty position in the Computer Information Systems Department at California State Polytechnic University Pomona."
   },
@@ -2307,15 +2118,13 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Seeks papers on AI agents making autonomous decisions in organizations. The special issue explores how decision science adapts to agent-native environments. No submission deadline is mentioned in the text."
+    "summary": "Seeks papers on AI agents making autonomous decisions in organizations. The special issue explores how decision science adapts to agent-native environments."
   },
   "52eb22422cb4e1d1": {
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "CAiSE"
     ],
@@ -2350,9 +2159,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks a 9-month, non-tenure track Assistant Professor in Information Systems at New Mexico State University. The position is fully remote and starts January 14, 2027."
   },
@@ -2388,7 +2195,6 @@
       "Job Posting"
     ],
     "topicTags": [
-      "Business & Enterprise",
       "Data Science & Analytics"
     ],
     "eventTags": [],
@@ -2468,9 +2274,7 @@
     "typeTags": [
       "Webinar & Podcast"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Features a talk by Prof. Warut Khern-am-nuai from McGill University on emerging IS research on Wednesday, October 14, 2026, from 10:00 to 11:00 AM Pacific Time, available in hybrid format."
   },
@@ -2510,9 +2314,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "ECIS"
     ],
@@ -2536,7 +2338,6 @@
     ],
     "topicTags": [
       "AI & GenAI",
-      "Digital Transformation",
       "Business & Enterprise"
     ],
     "eventTags": [
@@ -2561,8 +2362,6 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "Digital Transformation",
-      "Business & Enterprise",
       "Theory & Methods"
     ],
     "eventTags": [
@@ -2615,11 +2414,10 @@
       "Conference & Workshop"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
+      "AI & GenAI"
     ],
     "eventTags": [
-      "Pre-ICIS"
+      "ICIS"
     ],
     "summary": "Seeks papers on AI, ML, RPA and generative AI applications, agents and socio-economic issues. The 11th annual workshop takes place in Lisbon on December 13, 2026."
   },
@@ -2638,9 +2436,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": "Seeks tenure-track faculty in Information Systems to join the Department of Decisions, Operations and Technology at CUHK Business School. Positions are available commencing Summer/Fall 2027."
   },
@@ -2648,9 +2444,7 @@
     "typeTags": [
       "Job Posting"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [],
     "summary": ""
   },
@@ -2659,8 +2453,7 @@
       "Webinar & Podcast"
     ],
     "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
+      "AI & GenAI"
     ],
     "eventTags": [],
     "summary": "Features a talk by Prof. Alok Gupta on how large language models can help explain human decision-making."
@@ -2704,9 +2497,7 @@
     "typeTags": [
       "Conference & Workshop"
     ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
+    "topicTags": [],
     "eventTags": [
       "ICSOC"
     ],

@@ -47,7 +47,7 @@ function cleanEvents(events, message) {
   const text = squash(`${message.subject} ${message.snippet}`);
   const out = [];
   for (const raw of events) {
-    const name = String(raw).replace(/^.*@/, '').replace(/[\s\-_'’]*(?:20\d{2}|['’]\d{2})\b/g, '').trim();
+    const name = String(raw).replace(/^.*@/, '').replace(/^pre-?(\w+)(?: workshop)?$/i, '$1').replace(/^(?:ACM|IEEE) /, '').replace(/ at .*$/, '').replace(/[\s\-_'’]*(?:20\d{2}|['’]\d{2})\b/g, '').trim();
     const key = squash(name);
     if (/^SIG\b/.test(name) || key.length < 2 || name.length > 30 || !text.includes(key)) continue;
     if (!out.some(e => squash(e) === key)) out.push(name);
@@ -67,25 +67,41 @@ function dropGuessedYears(summary, text) {
   });
 }
 
-// Returns undefined for a summary that states a number (date, amount, rank) the
+// Sentences about the post's own gaps ("No deadline is mentioned") or guesses.
+const REMARK_RE = /\b(?:provided text|in the text|body (?:of|contains)|(?:is|are) likely|does not (?:state|provide)|no (?:specific |submission )*deadlines?)\b/i;
+
+// Too little text to hold more than the title does, such as "(Apologies for cross-posts)".
+const isTitleOnly = ({ snippet }) => snippet.length < 40 || /^Full message available at:/.test(snippet);
+
+// Returns undefined for a summary that is missing, or that states a number (date, amount, rank) the
 // post does not contain; the card then shows the post's own text instead.
 function cleanSummary(summary, message) {
-  if (/^Full message available at:/.test(message.snippet) || !message.snippet) return ''; // title only
+  if (isTitleOnly(message)) return '';
   if (typeof summary !== 'string') return undefined;
   const numbers = (str) => str.match(/\d+/g) ?? [];
   const text = `${message.subject} ${message.snippet}`;
   const known = new Set(numbers(text).map(Number));
-  const cleaned = dropGuessedYears(summary.trim(), text);
+  const cleaned = dropGuessedYears(summary.trim(), text)
+    .split(/(?<=[.!?]) (?=[A-Z])/).filter(s => !REMARK_RE.test(s)).join(' ');
+  if (!cleaned) return undefined;
   return numbers(cleaned).every(n => known.has(Number(n))) ? cleaned : undefined;
 }
 
-function toTags(answer, message, rules, topics) {
+// Topics marked needsKeyword are ones the model gives to almost any post, so the
+// post must also contain one of their keywords.
+function hasKeyword(label, { subject, snippet }, topics) {
+  const { needsKeyword, keywords } = topics.find(t => t.label === label);
+  const text = `${subject} ${snippet}`.toLowerCase();
+  return !needsKeyword || keywords.some(k => text.includes(k));
+}
+
+export function toTags(answer, message, rules, topics) {
   const allowed = (values, entries) => [...new Set(values ?? [])].filter(v => entries.some(e => e.label === v));
   const fallback = rules.find(r => !r.pattern).label;
   const specific = allowed(answer.types, rules).filter(t => t !== fallback);
   return {
     typeTags: specific.length > 0 ? specific : [fallback],
-    topicTags: allowed(answer.topics, topics).slice(0, 4),
+    topicTags: allowed(answer.topics, topics).filter(t => hasKeyword(t, message, topics)).slice(0, 4),
     eventTags: cleanEvents(answer.events ?? [], message),
     summary: cleanSummary(answer.summary, message),
   };

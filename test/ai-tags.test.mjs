@@ -87,6 +87,23 @@ test('drops a year the post does not give for that date', async () => {
   assert.equal(m.summary, 'Due October 26. Dinner May 3, 2027; talks June 5-6, 2027.');
 });
 
+test('drops remarks about the post, and shows the post when nothing is left', async () => {
+  const text = 'Papers on trust are welcome, says the long text of this post.';
+  const [a, b, c] = [post('A', text), post('B', text), post('C', '(Apologies for cross-posts)')];
+  await run([a], async (_, init) => reply({ types: [], summary: 'Seeks papers on trust. No submission deadline is mentioned in the text.' }, init));
+  await run([b, c], async (_, init) => reply({ types: [], summary: '' }, init));
+  assert.equal(a.summary, 'Seeks papers on trust.');
+  assert.equal(b.summary, undefined);
+  assert.equal(c.summary, '');
+});
+
+test('keeps an overused topic only with a keyword, and one name per event', async () => {
+  const [a, b] = [post('Pre-ICIS workshop on enterprise systems'), post('Lecturer, business school')];
+  await run([a, b], async (_, init) => reply({ types: [], topics: ['Business & Enterprise'], events: ['Pre-ICIS'] }, init));
+  assert.deepEqual([a.topicTags, a.eventTags], [['Business & Enterprise'], ['ICIS']]);
+  assert.deepEqual(b.topicTags, []);
+});
+
 test('fills in the account and reads JSON wrapped in other text', async () => {
   const m = post('Lecturer');
   await run([m], async (url) => {
