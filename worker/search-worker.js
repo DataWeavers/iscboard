@@ -1,51 +1,47 @@
 // Cloudflare Worker — LLM search proxy for the Information Systems Community Board.
 //
 // The browser does cheap keyword pre-filtering on data.json first, then POSTs
-// only the handful of plausibly-relevant posts here. This Worker adds the
-// (server-side, never exposed) API key and asks the model to draft an answer
-// that cites ONLY those posts. Keeping the key here is the whole point — a
-// static GitHub Pages site can't hold a secret, this can.
+// only the handful of plausibly-relevant posts here. This Worker asks the
+// model to draft an answer that cites ONLY those posts. Going through the
+// Worker is the whole point — a static GitHub Pages site can't call the model
+// without exposing the account that pays for it, this can.
 //
-// Default backend: OpenAI GPT-5 nano (very cheap — ~$0.05/M in, $0.40/M out —
-// and, being a paid endpoint, not subject to the free-tier "high demand"
-// throttling that Gemini's free tier hits). At this board's volume the cost
-// is a few cents a month. To swap to Gemini/Claude, see the ALTERNATE
-// BACKEND block near the bottom.
+// Default backend: GLM-4.7-Flash, hosted by Cloudflare itself (Workers AI) and
+// reached through an AI binding, so there is no API key. The Workers Free plan
+// includes 10,000 "Neurons" a day (reset at 00:00 UTC), shared with anything
+// else on the account that uses Workers AI. Past that, Ask says it has hit
+// its daily limit; the Workers Paid plan bills the extra instead
+// ($0.06/M in, $0.40/M out). To swap to OpenAI, Gemini or Claude, see the
+// ALTERNATE BACKEND blocks near the bottom.
 //
 // ---- Deploy (one time) --------------------------------------------------
 //   1. https://dash.cloudflare.com  ->  Workers & Pages  ->  Create  ->  Worker
 //   2. Paste this file as the Worker code, Deploy.
-//   3. Worker  ->  Settings  ->  Variables and Secrets  ->  add a SECRET:
-//        Name:  OPENAI_API_KEY      Value: <your OpenAI API key>
-//      (Use "Encrypt" / Secret, NOT a plaintext variable. The key must never
-//       live in this file or the git repo.)
+//   3. Worker  ->  Settings  ->  Bindings  ->  Add  ->  Workers AI, with
+//        Variable name:  AI
 //   4. Copy the Worker URL (e.g. https://iscboard-search.<you>.workers.dev)
 //      and paste it into WORKER_URL in index.html and the .dc.html.
 //   5. Update ALLOWED_ORIGINS below with the origin(s) the site is served
 //      from. Requests from any other origin are rejected — this is what
 //      stops someone else's page from calling your worker (and burning your
-//      OpenAI credits) directly. Add a local dev origin (e.g.
+//      daily allowance) directly. Add a local dev origin (e.g.
 //      'http://localhost:3000') while testing with `npx serve public`, and
 //      remove it again before deploying.
 //   6. (Optional, recommended) Create a Workers KV namespace and bind it as
 //      RATE_LIMIT_KV (Worker -> Settings -> Bindings -> KV Namespace) to cap
 //      requests per visitor IP. Without this binding the worker still works,
 //      it just skips rate-limiting.
-//
-// Create the key at https://platform.openai.com/api-keys (a billing method is
-// required, but usage at this volume is negligible). Note: OpenAI does not use
-// API data to train its models by default.
 // -------------------------------------------------------------------------
 
-const MODEL = 'gpt-5-nano';
+const MODEL = '@cf/zai-org/glm-4.7-flash';
 const MAX_POSTS = 40;      // hard cap on what we'll accept from the client
 const SNIPPET_CHARS = 700; // trim each post body before sending to the model
-const MAX_RETRIES = 3;     // on transient 429/500/503
+const MAX_RETRIES = 3;     // on transient errors
 
 // Only these origins may call this worker. A static site's WORKER_URL is
 // visible in its client-side JS, so without this check anyone could script
 // requests straight at the worker (bypassing the board entirely) and spend
-// the OpenAI budget behind OPENAI_API_KEY. Keep this list to the site's real
+// the account's Workers AI allowance. Keep this list to the site's real
 // origin(s); the Origin header is attacker-controllable outside a browser,
 // so treat this as a basic deterrent, not a hard security boundary — the KV
 // rate limit below is the actual backstop.
@@ -157,56 +153,41 @@ export default {
       { role: 'user', content: userContent },
     ];
 
-    // ---- OpenAI GPT-5 nano (default) --------------------------------------
-    // Chat Completions endpoint. GPT-5 nano is a reasoning model; for this
-    // simple retrieve-and-cite task keep reasoning minimal to cut latency.
-    const endpoint = 'https://api.openai.com/v1/chat/completions';
-
-    const callModel = async () => {
-      const payload = {
-        model: MODEL,
-        max_completion_tokens: 1024,
-        reasoning_effort: 'minimal',
-        messages,
-      };
-      return fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          'content-type': 'application/json',
-          authorization: `Bearer ${env.OPENAI_API_KEY}`,
-        },
-        body: JSON.stringify(payload),
-      });
-    };
+    // ---- GLM-4.7-Flash on Workers AI (default) ----------------------------
+    // GLM reasons before answering unless told not to. This simple
+    // retrieve-and-cite task doesn't need it, and reasoning would use up the
+    // daily allowance and the token cap.
+    const callModel = () => env.AI.run(MODEL, {
+      messages,
+      max_completion_tokens: 1024,
+      temperature: 0.3,
+      chat_template_kwargs: { enable_thinking: false },
+    });
 
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-    // Retry on transient 429/500/502/503 with backoff.
-    let resp = null;
+    let data = null;
     let lastDetail = '';
     for (let attempt = 0; attempt < MAX_RETRIES; attempt++) {
       try {
-        const r = await callModel();
-        if (r.ok) { resp = r; break; }
-        if ([429, 500, 502, 503].includes(r.status)) {
-          lastDetail = (await r.text().catch(() => '')).slice(0, 300);
-          await sleep(400 * (attempt + 1));
-          continue;
-        }
-        lastDetail = (await r.text().catch(() => '')).slice(0, 300);
-        break; // non-transient error
+        data = await callModel();
+        break;
       } catch (e) {
-        lastDetail = 'network error';
-        await sleep(400 * (attempt + 1));
+        lastDetail = String((e && e.message) || e).slice(0, 300);
+        // Error 3036: the free daily allowance is used up. Sent as an answer
+        // because the page shows its own generic text for errors.
+        if (/\b3036\b|daily free allocation/.test(lastDetail)) {
+          return json({ answer: 'The assistant has reached its daily limit. Please try again tomorrow, or use the search box and filters.' }, 200, cors);
+        }
+        if (attempt < MAX_RETRIES - 1) await sleep(400 * (attempt + 1));
       }
     }
 
-    if (!resp) {
+    if (!data) {
       return json({ error: 'The assistant is busy right now. Please try again in a moment.', detail: lastDetail }, 503, cors);
     }
 
-    const data = await resp.json().catch(() => null);
-    const answer = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content
+    const answer = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content
       ? data.choices[0].message.content
       : "Sorry — I couldn't generate an answer just now.";
 
@@ -214,22 +195,26 @@ export default {
   },
 };
 
-// ---- ALTERNATE BACKEND: Google Gemini (has a free tier) -----------------
-// To use Gemini instead of OpenAI, store the secret as GEMINI_API_KEY and
-// replace the "OpenAI GPT-5 nano (default)" block's endpoint/callModel with:
+// ---- ALTERNATE BACKENDS: OpenAI / Google Gemini --------------------------
+// Both speak the OpenAI Chat Completions format. Store the key as a SECRET
+// (Settings -> Variables and Secrets), set MODEL, and replace callModel with:
 //
-//   const endpoint = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
-//   const callModel = async () => fetch(endpoint, {
-//     method: 'POST',
-//     headers: { 'content-type': 'application/json', authorization: `Bearer ${env.GEMINI_API_KEY}` },
-//     body: JSON.stringify({
-//       model: 'gemini-2.5-flash',   // GA/stable; or 'gemini-3.5-flash'
-//       max_tokens: 1024,
-//       reasoning_effort: 'low',
-//       messages, // same system + priorTurns + current-turn array built above
-//     }),
-//   });
-//   // response shape is the same (data.choices[0].message.content)
+//   const callModel = async () => {
+//     const r = await fetch('https://api.openai.com/v1/chat/completions', {
+//       method: 'POST',
+//       headers: { 'content-type': 'application/json', authorization: `Bearer ${env.OPENAI_API_KEY}` },
+//       body: JSON.stringify({ model: MODEL, messages, max_completion_tokens: 1024, reasoning_effort: 'none' }),
+//     });
+//     if (!r.ok) throw new Error(`${r.status}: ${await r.text()}`);
+//     return r.json();
+//   };
+//
+//   OpenAI: MODEL 'gpt-6-luna'.
+//   Gemini: MODEL 'gemini-3.5-flash-lite', secret GEMINI_API_KEY, URL
+//     'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
+//     max_tokens instead of max_completion_tokens, and no reasoning_effort.
+//     Google's terms don't allow its free tier for apps offered to users in
+//     the EEA, Switzerland or the UK.
 //
 // ---- ALTERNATE BACKEND: Anthropic Claude / Meta Muse Spark --------------
 // Both speak the Anthropic Messages format. Store the secret as
