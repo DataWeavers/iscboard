@@ -46,21 +46,6 @@
     "title": "SIG GIS Annual Meeting: Location Analytics",
     "cfp": false
   },
-  "8e44b9045ed0a788": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "AI & GenAI",
-      "Human-Computer Interaction"
-    ],
-    "eventTags": [
-      "AMCIS"
-    ],
-    "summary": "Seeks research on AI-powered digital humans, machine agency, and human-like interfaces for the AMCIS 2027 mini-track in São Paulo, Brazil, held July 28-30.",
-    "title": "AMCIS 2027: AI-Powered Digital Humans: Impacts, Challenges, and Ecosystem",
-    "cfp": true
-  },
   "9f3e4443aab17063": {
     "typeTags": [
       "General Discussion"
@@ -286,20 +271,6 @@
     "eventTags": [],
     "summary": "Seeks an Associate or Full Professor of Professional Practice in Technology Management at Columbia University. The role requires a senior practitioner with experience in tech strategy, digital transformation, and innovation management.",
     "title": "Associate or Full Professor of Professional Practice, Technology Management, Columbia University",
-    "cfp": false
-  },
-  "ecdb31751e6001bd": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Sustainability"
-    ],
-    "eventTags": [
-      "GoodIT"
-    ],
-    "summary": "Seeks special track proposals on using technology for social good and the UN Sustainable Development Goals. The conference is in Larnaca, Cyprus, from September 8 to 10, 2027.",
-    "title": "GoodIT 2027: Special Track Proposals, Information Technology for Social Good",
     "cfp": false
   },
   "95336b1c70b15041": {
@@ -2752,21 +2723,6 @@
     "title": "BIGS 2026: Bright Digital Futures in the Age of Responsible AI",
     "cfp": true
   },
-  "001af4fd11a57b8b": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "AI & GenAI",
-      "Business & Enterprise"
-    ],
-    "eventTags": [
-      "ICIS"
-    ],
-    "summary": "Seeks research on AI-enabled organizational transformation, including governance and employee experimentation. Submissions are due October 8, and the workshop takes place in Lisbon on December 12, 2026.",
-    "title": "SIG OSRA Pre-ICIS 2026 Workshop: AI and Organizational Transformation",
-    "cfp": true
-  },
   "9b9eebdd8096df31": {
     "typeTags": [
       "Conference & Workshop"
@@ -2940,20 +2896,6 @@
     "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026.",
     "title": "ICSOC 2026: Tutorial Proposals, Lodz",
     "cfp": false
-  },
-  "04c9b8c5bbba969f": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Business & Enterprise"
-    ],
-    "eventTags": [
-      "PoEM"
-    ],
-    "summary": "Invites submissions for Forum Papers on enterprise modeling topics to the PoEM 2026 satellite events in Mytilene, Greece. The events run from December 1 to 3, 2026, and the submission deadline is October 12, 2026.",
-    "title": "PoEM 2026: Practice of Enterprise Modeling, Forum Papers",
-    "cfp": true
   },
   "6e7035c651aba4b0": {
     "typeTags": [
