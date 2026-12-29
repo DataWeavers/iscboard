@@ -70,7 +70,7 @@
     ],
     "eventTags": [],
     "summary": "Nominations are open for the SIG Green Award for the Best Journal Paper on Green IS (2025), with a deadline extended to October 26.",
-    "title": "SIG Green Award for the Best Journal Paper on Green IS (2025)",
+    "title": "Nominations: SIG Green Award for the Best Journal Paper on Green IS (2025)",
     "cfp": false
   },
   "58488a82863eb411": {
@@ -85,7 +85,7 @@
     ],
     "summary": "Announces a keynote by Santi Furnari for the 6th Annual QCA Conference of the Americas (AQCA 2027) in Albuquerque, April 14-16, 2027, and notes that abstracts are due December 1, 2026.",
     "title": "AQCA 2027: QCA Conference of the Americas, Albuquerque",
-    "cfp": false
+    "cfp": true
   },
   "78b9df52a20d41b2": {
     "typeTags": [
@@ -94,7 +94,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "The DATA BASE for Advances in Information Systems has published its November 2026 issue, featuring an editorial on human choice in digital systems. The issue is available in the ACM Digital Library.",
-    "title": "The DATA BASE for Advances in Information Systems",
+    "title": "The DATA BASE for Advances in Information Systems, Volume 57, Issue 4",
     "cfp": false
   },
   "eccc90e4f436edac": {
@@ -104,7 +104,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Boston University's Questrom School of Business seeks applicants for fully funded PhD positions in Information Systems. The program offers a five-year stipend and tuition support, with additional funding for research and conference travel.",
-    "title": "PhD Positions, Information Systems, Boston University",
+    "title": "Fully Funded PhD Positions, Information Systems, Boston University",
     "cfp": false
   },
   "52b410dc013623f1": {
@@ -130,7 +130,7 @@
     ],
     "eventTags": [],
     "summary": "MIS Quarterly Executive has published Part 1 of its December 2026 special issue on 'The Future of AI in the Enterprise,' with Part 2 expected in 2027. The issue is available on the journal's website.",
-    "title": "MISQE: The Future of AI in the Enterprise",
+    "title": "MISQE Special Issue: The Future of AI in the Enterprise (Part 1)",
     "cfp": false
   },
   "577babc08cd3b34b": {
@@ -209,7 +209,7 @@
       "CISTI"
     ],
     "summary": "Seeks original scientific contributions on information systems and technologies. Submissions are due February 24; the conference takes place in Porto, Portugal, and online from June 16 to 19, 2027.",
-    "title": "Iberian Conference on Information Systems and Technologies, Porto, Portugal",
+    "title": "CISTI 2027: Iberian Conference on Information Systems and Technologies, Porto",
     "cfp": true
   },
   "ab43344dd9a48f6c": {
@@ -285,7 +285,7 @@
     ],
     "eventTags": [],
     "summary": "Seeks an Associate or Full Professor of Professional Practice in Technology Management at Columbia University. The role requires a senior practitioner with experience in tech strategy, digital transformation, and innovation management.",
-    "title": "Associate Professor, Technology Management, Columbia University",
+    "title": "Associate or Full Professor of Professional Practice, Technology Management, Columbia University",
     "cfp": false
   },
   "ecdb31751e6001bd": {
@@ -299,7 +299,7 @@
       "GoodIT"
     ],
     "summary": "Seeks special track proposals on using technology for social good and the UN Sustainable Development Goals. The conference is in Larnaca, Cyprus, from September 8 to 10, 2027.",
-    "title": "GoodIT 2027: Information Technology for Social Good, Larnaca",
+    "title": "GoodIT 2027: Special Track Proposals, Information Technology for Social Good",
     "cfp": false
   },
   "95336b1c70b15041": {
@@ -311,7 +311,7 @@
     ],
     "eventTags": [],
     "summary": "Invites papers on AI-driven cloud application management, including migration, design, and security validation for the Information Journal.",
-    "title": "AI-Driven Cloud Application Management",
+    "title": "Information Journal Special Issue: AI-Driven Cloud Application Management",
     "cfp": true
   },
   "3bfaa86697b49efc": {
@@ -321,7 +321,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Seeks papers on the socio-technological design, development, and use of information systems in organizations. Submissions are due January 11, 2027, and the conference takes place in Porto from March 13-15.",
-    "title": "IADIS Information Systems 2027",
+    "title": "IADIS Information Systems 2027, Porto",
     "cfp": true
   },
   "32f471d32e9d374f": {
@@ -346,7 +346,7 @@
     ],
     "eventTags": [],
     "summary": "Announces the upcoming book \"Governing Cybersecurity and AI\" by the author, which presents the Commitment-Preparedness-Discipline Framework. The book is scheduled for release in January 2027 and addresses governance failures in cybersecurity and AI.",
-    "title": "Governing Cybersecurity and AI",
+    "title": "Book: Governing Cybersecurity and AI",
     "cfp": false
   },
   "30cc52526d6414f0": {
@@ -400,7 +400,7 @@
       "AGen-AI"
     ],
     "summary": "Seeks papers on agentic and generative AI. The conference is hybrid and takes place in Prague from August 16 to 18.",
-    "title": "AGen-AI2027: Agentic and Generative AI, Prague",
+    "title": "AGen-AI 2027: Agentic and Generative AI, Prague",
     "cfp": true
   },
   "cfda8aa3a2242e8f": {
@@ -525,7 +525,7 @@
       "MobileHCI"
     ],
     "summary": "Seeks short papers and posters for early-stage research at MobileHCI 2027. The conference takes place in Limassol, Cyprus, on September 20-23, 2027. Accepted work is presented as posters.",
-    "title": "MobileHCI 2027: International Conference on Mobile Human-Computer Interaction, Limassol",
+    "title": "MobileHCI 2027: Late-Breaking Work & Posters, Limassol",
     "cfp": true
   },
   "1d188c4b32bc350e": {
@@ -549,7 +549,7 @@
       "SIGMIS CPR"
     ],
     "summary": "Seeks papers for the Global Engagement Track at SIGMIS CPR 2027, focusing on how emerging technologies like AI and VR transform work and governance. The conference is in St. Louis, USA, on May 19-21, 2027.",
-    "title": "Global Engagement Track, CPR 2027: Computers and People Research, St. Louis",
+    "title": "SIGMIS CPR 2027: Global Engagement Track, St. Louis",
     "cfp": true
   },
   "b58cae02228cb056": {
@@ -588,7 +588,7 @@
     ],
     "eventTags": [],
     "summary": "AIS Transactions on Human–Computer Interaction (THCI) has achieved Q1 status in both SJR and JCR rankings. This milestone follows the journal's recent inclusion in Scopus and Web of Science. The announcement coincides with SIGHCI's 25th anniversary celebration at ICIS 2026.",
-    "title": "ICIS 2026: Milestone",
+    "title": "AIS Transactions on Human–Computer Interaction Reaches Q1 Status",
     "cfp": false
   },
   "339e95b5b2387086": {
@@ -653,7 +653,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Tilburg University seeks a PhD candidate in Information Systems with a competitive salary. Applications are due 24 January via the provided link. The position is part of a faculty that publishes in top IS journals and has won recent awards.",
-    "title": "PhD position, Information Systems, Tilburg",
+    "title": "PhD Position, Information Systems, Tilburg University",
     "cfp": false
   },
   "cad5bde382321891": {
@@ -783,7 +783,7 @@
       "AISS"
     ],
     "summary": "Held in Hefei, China from December 18-20, 2026, the conference focuses on building trustworthy, safe, and secure intelligence.",
-    "title": "AISS 2026: Artificial Intelligence Safety and Security",
+    "title": "AISS 2026: Artificial Intelligence Safety and Security, Hefei",
     "cfp": false
   },
   "fbf5188f34a99b80": {
@@ -795,7 +795,7 @@
       "ICIS"
     ],
     "summary": "Features 28 papers in 9 thematic round tables and a keynote by Dr. Stella Pachidi. Registration costs $100 and includes meals, with a dinner at a rooftop restaurant.",
-    "title": "Changing Nature of Work 2026: Workshop",
+    "title": "Pre-ICIS Workshop on the Changing Nature of Work: Programme and Registration",
     "cfp": false
   },
   "4c3f70d118160563": {
@@ -847,7 +847,7 @@
     ],
     "eventTags": [],
     "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service.",
-    "title": "Assistant-Associate-Teaching-Professor, MIS, Northeastern University, Boston",
+    "title": "Assistant or Associate Teaching Professor, MIS, Northeastern University, Boston",
     "cfp": false
   },
   "f445b77642baf761": {
@@ -859,7 +859,7 @@
     ],
     "eventTags": [],
     "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service.",
-    "title": "Assistant-Associate-Teaching-Professor, MIS, Northeastern University, Boston",
+    "title": "Assistant or Associate Teaching Professor, MIS, Northeastern University, Boston",
     "cfp": false
   },
   "ae1da97985071c70": {
@@ -913,7 +913,7 @@
       "EU-DPRN Summit"
     ],
     "summary": "Seeks research papers on digital platforms and ecosystems for the 5th EU-DPRN Summit in St.Gallen. Submissions are due January 31, 2027, and the event includes a doctoral workshop and networking opportunities.",
-    "title": "EU-DPRN Summit",
+    "title": "EU-DPRN Summit 2027: Digital Platforms and Ecosystems, St.Gallen",
     "cfp": true
   },
   "fc943b79a7ba25a8": {
@@ -927,7 +927,7 @@
       "DTS International Conference"
     ],
     "summary": "Invites papers on SMEs' sociotechnical digital transformation for a track at the 5th DTS International Conference in Paris. The conference takes place May 19–22, 2027.",
-    "title": "Sociotechnical Digital Transformation in SMEs",
+    "title": "DTS 2027: Sociotechnical Digital Transformation in SMEs, Paris",
     "cfp": true
   },
   "cca9fb2ad4de4ef2": {
@@ -941,7 +941,7 @@
       "MobileHCI"
     ],
     "summary": "Seeks papers for the MobileHCI 2027 conference in Limassol, Cyprus, covering all aspects of mobile HCI technology and systems. The conference is scheduled for September 20–23, 2027.",
-    "title": "Mobile Human-Computer Interaction",
+    "title": "MobileHCI 2027: Mobile Human-Computer Interaction, Limassol",
     "cfp": true
   },
   "6e10ae2d960236cb": {
@@ -965,7 +965,7 @@
       "ICIS"
     ],
     "summary": "The University of Agder is hiring PhD candidates and associate professors, with a current call for a Cybersecurity Management PhD. They will be at ICIS in Lisbon to meet interested candidates.",
-    "title": "",
+    "title": "PhD Candidates and Associate Professors, University of Agder",
     "cfp": false
   },
   "29807eea01ed6302": {
@@ -979,7 +979,7 @@
       "WeB"
     ],
     "summary": "The WeB 2026 conference takes place tomorrow, December 12, 2026, at the Lisbon Congress Center. Participants can hear from three keynote speakers and conference presenters.",
-    "title": "WeB 2026 and keynote speech",
+    "title": "WeB 2026: Keynote Speakers, Lisbon",
     "cfp": false
   },
   "965b0ddb3a9e9812": {
@@ -1014,7 +1014,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Celebrates the 75th anniversary of the first modern computing program run in London on November 30, 1951.",
-    "title": "Modern computing era 75th anniversary",
+    "title": "Modern Computing Era Began 75 Years Ago",
     "cfp": false
   },
   "a1ad8ce5e900af89": {
@@ -1062,7 +1062,7 @@
       "ICIS"
     ],
     "summary": "Announces the upcoming Pre-ICIS Workshop in Lisbon, which will feature research on sustainability data, ESG, and generative AI. Also shares updates on conference tracks and reflections on COP31.",
-    "title": "SIG Green Pre-ICIS Workshop, Lisbon",
+    "title": "SIG Green Update: Pre-ICIS Workshop, Conference Tracks and COP31 Reflections",
     "cfp": false
   },
   "e6a3c5f0fe0caa52": {
@@ -1133,8 +1133,8 @@
       "ICIS"
     ],
     "summary": "Explores how artificial intelligence changes the intellectual territory of Systems Analysis and Design, including requirements work and model generation. The workshop runs on Sunday, December 13, from 13:30 to 15:00, during ICIS 2026 in Lisbon.",
-    "title": "ICIS 2026: SIGSAND Workshop, Here Be Dragons, Lisbon",
-    "cfp": true
+    "title": "ICIS 2026 SIGSAND Workshop: Systems Analysis and Design in the Age of AI",
+    "cfp": false
   },
   "4ee2146059ffece7": {
     "typeTags": [
@@ -1195,7 +1195,7 @@
       "ICIS"
     ],
     "summary": "The GCC AIS Chapter holds a virtual meeting on December 1, 2026, from 3 to 4 pm Doha time to connect IS scholars in the region. Attendees include researchers, educators, and practitioners.",
-    "title": "ICIS 2026: Ancillary Meeting",
+    "title": "ICIS 2026 Ancillary Meeting: GCC AIS Chapter (Virtual)",
     "cfp": false
   },
   "106f1710a9aca90c": {
@@ -1263,8 +1263,8 @@
       "Biz AI"
     ],
     "summary": "Invites scholars to the Biz AI 2027 conference at UT Dallas, which will be held March 26-28. Paper submissions and early registration are due January 15, 2027.",
-    "title": "BizAi 2027: invitation to join us at UT Dallas",
-    "cfp": false
+    "title": "Biz AI 2027, UT Dallas",
+    "cfp": true
   },
   "6d5b64ae40df55e4": {
     "typeTags": [
@@ -1273,7 +1273,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Invites applications for fully funded PhD positions in Information Systems for Fall 2027 admission. Candidates should have a Master's degree in data science, economics, statistics, or related fields and strong research aptitude.",
-    "title": "PhD Positions, Information Systems, University of Nevada, Reno",
+    "title": "Fully Funded PhD Positions, Information Systems, University of Nevada, Reno",
     "cfp": false
   },
   "71bdcad9241c1ada": {
@@ -1425,7 +1425,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Registration is open for the AISSAC–CACAIS 2026 Joint Seminar on 'Advancing African Scholarship in Global IS Research'. The event features IS journal editors and senior scholars discussing how African research reaches top journals.",
-    "title": "AISSAC–CACAIS 2026 Joint Seminar, Advancing African Scholarship in Global IS Research",
+    "title": "AISSAC–CACAIS 2026 Joint Seminar: Advancing African Scholarship in Global IS Research",
     "cfp": false
   },
   "60f1e1fa182aa518": {
@@ -1564,7 +1564,7 @@
       "CISTI"
     ],
     "summary": "Invites proposals for workshops to be held at CISTI'2027 in Porto, Portugal, and online. Submissions are due November 23. The conference takes place on June 16-19.",
-    "title": "CISTI 2027: Workshop Proposals",
+    "title": "CISTI 2027: Workshop Proposals, Porto",
     "cfp": false
   },
   "8024c95f82a2960e": {
@@ -1637,7 +1637,7 @@
     ],
     "eventTags": [],
     "summary": "Dr. Hamid Reza Nikkhah will present a longitudinal study on victim responses to the Equifax data breach during the IS Research SPARKS series on Nov 18, 2026. The talk is held both in person at TULL 460, University of Nevada Reno, and online via Zoom. Registration is required to attend.",
-    "title": "IS Research SPARKS, University of Nevada Reno",
+    "title": "IS Research SPARKS: Dr. Hamid Reza Nikkhah, University of Nevada Reno",
     "cfp": false
   },
   "c61d29ff78644301": {
@@ -1664,7 +1664,7 @@
     ],
     "eventTags": [],
     "summary": "The AIS College of Academic Leadership hosts a virtual panel on Dec 7, 2026, at 4 PM ET, featuring three IS leaders discussing AI-driven curriculum transformation. Panelists include Gwanhoo Lee, Narayan Ramasubbu, and Ryan Wright. The event is open to all AIS members and focuses on preparing business schools for the future of work.",
-    "title": "AIS CAL Annual General Meeting: AI-Driven Curriculum Transformation",
+    "title": "Virtual Panel: Leading AI-Driven Curriculum Transformation and Preparing for the Future of Work",
     "cfp": false
   },
   "262912b83e8d7c27": {
@@ -1690,7 +1690,7 @@
       "ICIS"
     ],
     "summary": "Shares a paper on preparing PhD students for the job market. Mentions the position at the University of Montana. The paper is available at the provided link.",
-    "title": "Professor, Information Systems, University of Montana",
+    "title": "",
     "cfp": false
   },
   "e9f80d81504f9246": {
@@ -1702,7 +1702,7 @@
     ],
     "eventTags": [],
     "summary": "Seeks a full-time professor in Information Systems with a focus on Cybersecurity at the Assistant, Associate, or Full Professor level. The position is at IÉSEG School of Management in France, starting September 2027.",
-    "title": "Professor, Information Systems (Cybersecurity), IÉSEG School of Management",
+    "title": "Open Rank Position, Information Systems (Cybersecurity), IÉSEG School of Management",
     "cfp": false
   },
   "ab73a78fd74a891f": {
@@ -1742,7 +1742,7 @@
       "WCLTA"
     ],
     "summary": "Seeks abstracts on learning, teaching and educational leadership for a hybrid conference in Cairo. Submissions are due November 6, 2026, and the event runs online and in-person from November 12-14, 2026.",
-    "title": "WCLTA 2026: Int. Conf. on AI, Cairo",
+    "title": "WCLTA 2026: Learning, Teaching and Educational Leadership, Cairo",
     "cfp": true
   },
   "0ce4861dff7a6f4b": {
@@ -1819,7 +1819,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Seeks a tenure-track Assistant Professor to teach and conduct research in Information Systems. The position is at Cal Poly and applications will be evaluated starting next week.",
-    "title": "Assistant Professor, Cal Poly",
+    "title": "Assistant Professor, Information Systems, Cal Poly",
     "cfp": false
   },
   "6a668f5f7334c597": {
@@ -1869,7 +1869,7 @@
     ],
     "eventTags": [],
     "summary": "A new article in JGITM uses a structured literature review to analyze e-government's role in fighting corruption. It reviews 164 studies covering 17 specific countries and 6 to 214 countries in general. Published in Vol 29, Issue 4.",
-    "title": "New Article Published in JGITM, Vol 29, Issue 4",
+    "title": "New Article: E-Government’s Role in Fighting Corruption, JGITM Vol 29, Issue 4",
     "cfp": false
   },
   "d44de561028d19fc": {
@@ -1922,7 +1922,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "The University of the Bundeswehr Munich seeks a Full Professor (W3) in Information Systems, with a focus on the design of information systems. The position is in the Department of Computer Science.",
-    "title": "",
+    "title": "Full Professor (W3), Information Systems, University of the Bundeswehr Munich",
     "cfp": false
   },
   "95eed1e77716f704": {
@@ -1993,7 +1993,7 @@
       "IS Research SPARKS"
     ],
     "summary": "Dr. Sarah Lebovitz from UVA will present at the IS Research SPARKS series on October 28. The session follows a previous talk by Prof. Warut Khern-am-nuai.",
-    "title": "IS Research SPARKS, University of Nevada Reno | October 28 – Dr. Sarah Lebovitz",
+    "title": "IS Research SPARKS: Dr. Sarah Lebovitz, University of Nevada Reno",
     "cfp": false
   },
   "ab6eddafa484898d": {
@@ -2068,7 +2068,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "The Nominating Committee seeks qualified candidates for open positions on the 2027 AIS Council, including President-Elect and Vice Presidents. The committee will assemble a ballot early in 2027. Candidates must meet the requirements outlined in the Bylaws.",
-    "title": "Nominating Committee for 2027 Council Elections",
+    "title": "AIS Council 2027: Nominating Committee Seeks Candidates",
     "cfp": false
   },
   "847794d7a80dd2a5": {
@@ -2096,7 +2096,7 @@
     ],
     "summary": "The 21st International Workshop on Security (IWSEC) takes place in Tokyo on November 24-26. Early bird registration ends on October 23, 2026. The workshop is co-organized by ISEC and CSEC.",
     "title": "IWSEC 2026: International Workshop on Security, Tokyo",
-    "cfp": true
+    "cfp": false
   },
   "0c157bba2336c533": {
     "typeTags": [
@@ -2159,7 +2159,7 @@
       "AMCIS"
     ],
     "summary": "AMCIS 2027 invites minitrack proposals for the IT Project Management track. Submissions are due October 15, 2026, and the conference takes place in São Paulo, Brazil, from July 26-30, 2027. The track addresses challenges in IT projects like uncertainty and evolving societal demands.",
-    "title": "AMCIS 2027: IT Project Management Track",
+    "title": "AMCIS 2027: Mini-track Proposals, IT Project Management",
     "cfp": false
   },
   "f514faf8d14a5eb1": {
@@ -2173,7 +2173,7 @@
       "AMCIS"
     ],
     "summary": "AMCIS 2027 seeks minitrack proposals for the SIGSAND track on Systems Analysis and Design in the Age of AI. The submission deadline is October 15, and the conference is in São Paulo, Brazil, from July 26-30, 2027. The track explores who designs and who uses systems amidst AI integration.",
-    "title": "AMCIS 2027: SIGSAND, Sao Paulo",
+    "title": "AMCIS 2027: Mini-track Proposals, Systems Analysis and Design in the Age of AI",
     "cfp": false
   },
   "fa96cd0deacd5cea": {
@@ -2438,7 +2438,7 @@
       "AMCIS"
     ],
     "summary": "Seeks proposals for a healthcare mini-track at AMCIS 2027 in São Paulo, Brazil, focusing on health informatics and health information technology. The conference runs from July 26 to 30, 2027.",
-    "title": "AMCIS 2027: Healthcare Mini-track Proposals",
+    "title": "AMCIS 2027: Mini-track Proposals, Healthcare",
     "cfp": false
   },
   "2cc19bbe0d211a02": {
@@ -2525,7 +2525,7 @@
       "AMCIS"
     ],
     "summary": "Seeks mini-track proposals for the 'Reimagining Digital Government' track at AMCIS 2027 in São Paulo. The event takes place on July 28-30, 2027.",
-    "title": "AMCIS 2027: Reimagining Digital Government, São Paulo",
+    "title": "AMCIS 2027: Mini-track Proposals, Reimagining Digital Government",
     "cfp": false
   },
   "1a263f53eeffef7f": {
@@ -2565,7 +2565,7 @@
       "AMCIS"
     ],
     "summary": "Seeks proposals for a mini-track on data science, analytics, and AI for digital humanities at AMCIS 2027 in São Paulo. Submissions are due October 15th.",
-    "title": "AMCIS 2027: Data Science, Analytics, and AI for Digital Humanities",
+    "title": "AMCIS 2027: Mini-track Proposals, Data Science, Analytics, and AI for Digital Humanities",
     "cfp": false
   },
   "89b6b1363594cd39": {
@@ -2581,7 +2581,7 @@
       "AIBB"
     ],
     "summary": "Invites proposals for special sessions and workshops for the 8th Joint International Conference on AI, Big Data and Blockchain (AIBB 2027) in Prague, Czech Republic, on August 16-18, in a hybrid format.",
-    "title": "AIBB 2027: Special Sessions and Workshops, Prague",
+    "title": "AIBB 2027: Special Session and Workshop Proposals, Prague",
     "cfp": false
   },
   "62081c55e40b4694": {
@@ -2607,8 +2607,8 @@
       "CIST"
     ],
     "summary": "The Conference on Information Systems and Technology (CIST 2026) will be held in San Francisco on October 31–November 1, 2026, with the theme 'Agentic AI in Action: Building and Governing the AI Ecosystem'.",
-    "title": "CIST 2026: Information Systems and Technology, San Francisco",
-    "cfp": true
+    "title": "CIST 2026: Conference on Information Systems and Technology, San Francisco",
+    "cfp": false
   },
   "76384ea96776fe46": {
     "typeTags": [
@@ -2621,7 +2621,7 @@
       "AMCIS"
     ],
     "summary": "Seeks proposals for a mini-track on AI and semantic technologies for intelligent information systems at AMCIS 2027 in São Paulo, Brazil. Submissions are due October 15, 2026.",
-    "title": "AMCIS 2027: AI and Semantic Technologies for Intelligent Information Systems, Sao Paulo",
+    "title": "AMCIS 2027: Mini-track Proposals, AI and Semantic Technologies",
     "cfp": false
   },
   "5434e0a5e22e3877": {
@@ -2635,7 +2635,7 @@
       "AMCIS"
     ],
     "summary": "Seeks minitrack proposals on data studies, examining how data are designed, produced, and governed. Submissions are due October 15, 2026, for the AMCIS 2027 conference.",
-    "title": "AMCIS 2027: SIG DATA Track, Data Studies",
+    "title": "AMCIS 2027: Mini-track Proposals, Data Studies",
     "cfp": false
   },
   "ac55175be8298033": {
@@ -2661,7 +2661,7 @@
       "AMCIS"
     ],
     "summary": "Invites proposals for minitracks on artificial intelligence and autonomous systems, focusing on machine agency, oversight, and human meaning. The track is part of the AMCIS 2027 conference.",
-    "title": "AMCIS 2027: Artificial Intelligence and Autonomous Systems, Machine Agency and Human Meaning",
+    "title": "AMCIS 2027: Mini-track Proposals, Artificial Intelligence and Autonomous Systems",
     "cfp": false
   },
   "35301faae14c307d": {
@@ -2685,7 +2685,7 @@
     "topicTags": [],
     "eventTags": [],
     "summary": "Features a talk by Prof. Warut Khern-am-nuai from McGill University on emerging IS research on Wednesday, October 14, 2026, from 10:00 to 11:00 AM Pacific Time, available in hybrid format.",
-    "title": "IS Research SPARKS, University of Nevada, Reno",
+    "title": "IS Research SPARKS: Prof. Warut Khern-am-nuai, University of Nevada, Reno",
     "cfp": false
   },
   "f42cb2f785b3d3f5": {
@@ -2724,7 +2724,7 @@
     ],
     "summary": "",
     "title": "",
-    "cfp": false
+    "cfp": true
   },
   "10d6db411f8b945f": {
     "typeTags": [
@@ -2792,7 +2792,7 @@
       "ECIS"
     ],
     "summary": "Invites research on how digital technologies shape organizational and societal boundaries through innovation, adoption, and diffusion, considering socio-technical and regulatory dimensions.",
-    "title": "IS Innovation, Adoption and Diffusion",
+    "title": "ECIS 2027: IS Innovation, Adoption and Diffusion",
     "cfp": true
   },
   "0ddcf385ce55c90a": {
@@ -2816,7 +2816,7 @@
       "ICIS"
     ],
     "summary": "Seeks proposals for short Table Talk sessions at ICIS 2026 in Lisbon to discuss community issues, research ideas, and methodological challenges. Submissions are due October 20.",
-    "title": "ICIS 2026: Table Talks @ ICIS",
+    "title": "ICIS 2026: Table Talk Proposals",
     "cfp": false
   },
   "5dfdc70b2b8861d0": {
@@ -2839,7 +2839,9 @@
       "Education & Teaching"
     ],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "b2f164a78aea9b25": {
     "typeTags": [
@@ -2909,7 +2911,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026."
+    "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026.",
+    "title": "",
+    "cfp": false
   },
   "80ab2d8a9d23fffd": {
     "typeTags": [
@@ -2921,7 +2925,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26."
+    "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26.",
+    "title": "ECIS 2027: Business Analytics Track",
+    "cfp": false
   },
   "7c4fa0ee6655a83d": {
     "typeTags": [
@@ -2933,7 +2939,9 @@
     "eventTags": [
       "DSPE Workshop"
     ],
-    "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume."
+    "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume.",
+    "title": "Digital Sourcing, Platforms and Ecosystems Workshop 2027, Obergurgl",
+    "cfp": true
   },
   "4ae8633a0cb209b0": {
     "typeTags": [
@@ -2943,7 +2951,9 @@
     "eventTags": [
       "ICSOC"
     ],
-    "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026."
+    "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026.",
+    "title": "ICSOC 2026: Tutorial Proposals, Lodz",
+    "cfp": false
   },
   "04c9b8c5bbba969f": {
     "typeTags": [
@@ -2956,7 +2966,7 @@
       "PoEM"
     ],
     "summary": "Invites submissions for Forum Papers on enterprise modeling topics to the PoEM 2026 satellite events in Mytilene, Greece. The events run from December 1 to 3, 2026, and the submission deadline is October 12, 2026.",
-    "title": "PoEM 2026: Forum Papers",
+    "title": "PoEM 2026: Practice of Enterprise Modeling, Forum Papers",
     "cfp": true
   },
   "6e7035c651aba4b0": {
@@ -2970,7 +2980,7 @@
       "ICIS"
     ],
     "summary": "A panel at ICIS Lisbon discusses how AI reshapes IS research and publishing, asking if governance needs to change. The event takes place on December 16, from 11:00 to 12:30 in Auditorium VIII, and includes audience participation.",
-    "title": "ICIS: Senior Scholars Panel",
+    "title": "ICIS 2026 Senior Scholars Panel: Is It (AI) Time to Change Governance in the IS Community?",
     "cfp": false
   },
   "0cc995a6c7b4af9e": {

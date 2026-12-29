@@ -20,7 +20,7 @@ const BODY_CHARS = 8000;
 
 export const TITLE_RULES = `title: a clear title that says what this post is, at most 90 characters. The card shows the post's type and summary, with its deadlines, under it.
 - Remove "CFP", "Call for Papers", "Reminder", "Last call", "Deadline extended", deadlines, emojis, exclamation marks and shouting capitals. Fix obvious typing mistakes.
-- Keep what tells this post from others: the event's short name and year, the track or part of the event, the journal and special issue, the podcast's episode number (always keep "Episode 12:"), and what is asked for if it is not papers (workshop proposals, mini-track proposals, tutorials, registration, nominations).
+- Keep what tells this post from others: the event's short name and year, the track or part of the event, the journal and special issue, the speaker of a talk, the podcast's episode number (always keep "Episode 12:"), and what is asked for if it is not papers (workshop proposals, mini-track proposals, tutorials, registration, nominations).
 - For an event, put its short name and year first, then its subject. For a track, workshop or conference whose name does not say what it is about, use its theme from the post, not a track number or "International Conference". Add the city only if there is room. Leave out ordinals such as "24th". If a name or theme is too long, shorten it to its main words.
 - For a job, use "Position, Field, Institution". If several different positions are offered, name them all or use a general word such as "Faculty Positions".
 - If the subject is vague ("Track Call for Paper", "Celebrate with us"), say what the post is about or what its news is.
@@ -28,7 +28,7 @@ export const TITLE_RULES = `title: a clear title that says what this post is, at
 - If the subject is already a clear title, return it unchanged.
 Examples: "CFP: Workshop on Digital Work (WDW'27), Oslo, Norway (Deadline: March 1, 2027)" becomes "WDW 2027: Workshop on Digital Work, Oslo". "REMINDER - we are hiring!!" from Example University, for a lecturer in data science, becomes "Lecturer, Data Science, Example University".
 
-cfp: true if the post calls for papers, abstracts or posters for a conference, workshop, track, journal or special issue. false for calls for workshop, track or mini-track proposals, reviewers, applications or nominations, and for programs, registration and published issues.`;
+cfp: true if the post calls for papers, abstracts or posters for a conference, workshop, track, journal or special issue. false for calls for workshop, track or mini-track proposals, reviewers, applications or nominations, and for programs, registration, invitations to attend and published issues.`;
 
 function buildPrompt(rules, topics) {
   const list = (entries) => entries.map(e => `- ${e.label}: ${e.about}`).join('\n');
@@ -122,7 +122,7 @@ const CFP_END_RE = new RegExp(`[^\\p{L}\\p{N})]+${CFP}[^\\p{L}\\p{N})]*$`, 'iu')
 // AI or the post's own subject says that it is one.
 export function displayTitle({ subject }, { title, cfp } = {}) {
   const base = (title || subject).replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(code));
-  if (!cfp && !CFP_RE.test(subject)) return base;
+  if (/call for participation/i.test(subject) || (!cfp && !CFP_RE.test(subject))) return base;
   const rest = base.replace(CFP_START_RE, '').replace(CFP_END_RE, '');
   return `CFP: ${rest || base}`;
 }

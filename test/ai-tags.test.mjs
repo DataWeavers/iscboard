@@ -112,6 +112,7 @@ test('starts every call for papers with "CFP: ", once', () => {
   assert.equal(show('Call for Papers', { title: 'KMIS 2027: Call for Papers', cfp: false }), 'CFP: KMIS 2027');
   assert.equal(show('Last chance to submit!', { title: 'ISD 2027', cfp: true }), 'CFP: ISD 2027');
   assert.equal(show('AI and the environment (ISJ call for papers)'), 'CFP: AI and the environment (ISJ call for papers)');
+  assert.equal(show('IWSEC 2026 Call for Participation', { title: 'IWSEC 2026', cfp: true }), 'IWSEC 2026');
   assert.equal(show('We are hiring!', { title: 'Lecturer, Oslo', cfp: false }), 'Lecturer, Oslo');
 });
 
