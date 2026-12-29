@@ -23,7 +23,7 @@ jobs:
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_ACCOUNT_ID: ${{ secrets.AI_ACCOUNT_ID }}
-          SAMPLE: 30
+          SAMPLE: 0
       - name: Save the titles
         run: |
           git config user.name "iscboard-bot"
