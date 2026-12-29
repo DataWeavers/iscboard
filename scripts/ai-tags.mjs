@@ -1,5 +1,5 @@
 // ai-tags.mjs
-// Asks a small AI model (config/ai.json) to summarize each post for its card,
+// Asks a small AI model (config/ai.json) to title and summarize each post for its card,
 // pick its tags from the fixed lists in config/categories.json and
 // config/topics.json, and name the event.
 //
@@ -17,6 +17,18 @@ const MAX_ATTEMPTS = 3;
 const TIMEOUT_MS = 90000;
 const MAX_FAILURES_IN_A_ROW = 3; // then assume an outage and leave the rest to the rules
 const BODY_CHARS = 8000;
+
+export const TITLE_RULES = `title: a clear title that says what this post is, at most 90 characters. The card shows the post's type and summary, with its deadlines, under it.
+- Remove "CFP", "Call for Papers", "Reminder", "Last call", "Deadline extended", deadlines, emojis, exclamation marks and shouting capitals. Fix obvious typing mistakes.
+- Keep what tells this post from others: the event's short name and year, the track or part of the event, the journal and special issue, the speaker of a talk, the podcast's episode number (always keep "Episode 12:"), and what is asked for if it is not papers (workshop proposals, mini-track proposals, tutorials, registration, nominations).
+- For an event, put its short name and year first, then its subject. For a track, workshop or conference whose name does not say what it is about, use its theme from the post, not a track number or "International Conference". Add the city only if there is room. Leave out ordinals such as "24th". If a name or theme is too long, shorten it to its main words.
+- For a job, use "Position, Field, Institution". If several different positions are offered, name them all or use a general word such as "Faculty Positions".
+- If the subject is vague ("Track Call for Paper", "Celebrate with us"), say what the post is about or what its news is.
+- Keep names and terms as the post writes them, and do not expand an abbreviation unless the post does. State nothing the post does not say.
+- If the subject is already a clear title, return it unchanged.
+Examples: "CFP: Workshop on Digital Work (WDW'27), Oslo, Norway (Deadline: March 1, 2027)" becomes "WDW 2027: Workshop on Digital Work, Oslo". "REMINDER - we are hiring!!" from Example University, for a lecturer in data science, becomes "Lecturer, Data Science, Example University".
+
+cfp: true if the post calls for papers, abstracts or posters for a conference, workshop, track, journal or special issue. false for calls for workshop, track or mini-track proposals, reviewers, applications or nominations, and for programs, registration, invitations to attend and published issues.`;
 
 function buildPrompt(rules, topics) {
   const list = (entries) => entries.map(e => `- ${e.label}: ${e.about}`).join('\n');
@@ -36,7 +48,9 @@ summary: shown right under the title, so that readers need not open the post. On
 Always include the main deadlines the post states (submission, proposal, application, nomination or registration), even if the title has one, saying what each is for. If there are many, give the ones that are still open for new submissions first, and keep them when shortening the rest. Look through the post for its specifics and use them: themes or fields sought, who can apply or attend, what is offered, event dates, place and format. Leave out greetings, praise and links. State only what the post says, and do not infer usual duties such as teaching: if a detail is missing or cut off, leave it out without comment. Be exact with dates: an event's dates are not its submission deadline, so mention a deadline only if the post states one, and give a year only where the post gives it with that date. If the post adds nothing to its title, use "".
 Example. Title: "CFP: Workshop on Digital Work 2027". Bad: "The Workshop on Digital Work 2027 calls for papers." Good: "Seeks short papers on remote teams, gig work and workplace monitoring. Submissions are due March 1, 2027; the workshop meets online on May 4, 2027, and doctoral students attend free."
 
-Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "..."}]}`;
+${TITLE_RULES}
+
+Answer with JSON only, one entry per post with its id, using the labels exactly as written above: {"posts": [{"id": 1, "types": [...], "topics": [...], "events": [...], "summary": "...", "title": "...", "cfp": false}]}`;
 }
 
 const squash = (str) => str.replace(/&[#\w]+;/g, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -87,6 +101,32 @@ function cleanSummary(summary, message) {
   return numbers(cleaned).every(n => known.has(Number(n))) ? cleaned : undefined;
 }
 
+// Returns '' where the original subject should stay: the title breaks a rule or
+// says something the post does not, or there is no summary to hold the
+// deadlines that a new title leaves out.
+export function cleanTitle(title, summary, message) {
+  if (typeof title !== 'string' || !summary || title.length > 110) return '';
+  const text = `${message.subject} ${message.snippet}`;
+  const known = new Set((text.match(/\d+/g) ?? []).map(Number));
+  const numbersKnown = (title.match(/\d+/g) ?? []).every(n => known.has(Number(n)));
+  const acronyms = title.match(/[\p{L}\p{N}&-]*\p{Lu}[\p{L}\p{N}&-]*\p{Lu}[\p{L}\p{N}&-]*/gu) ?? [];
+  return numbersKnown && acronyms.every(a => squash(text).includes(squash(a))) ? title.replace(/\*/g, '').trim() : '';
+}
+
+const CFP = '(?:(?:first|second|third|1st|2nd|3rd|last|final)\\s+)?(?:cfps?|call for papers?)(?![a-z])';
+const CFP_RE = /(?<![a-z])(?:cfps?|call for (?:papers?|contributions|abstracts))(?![a-z])/i;
+const CFP_START_RE = new RegExp(`^[^\\p{L}\\p{N}]*${CFP}[^\\p{L}\\p{N}"“]*(?:for (?:the )?)?`, 'iu');
+const CFP_END_RE = new RegExp(`[^\\p{L}\\p{N})]+${CFP}[^\\p{L}\\p{N})]*$`, 'iu');
+
+// The title on the card. Every call for papers starts with "CFP: ", whether the
+// AI or the post's own subject says that it is one.
+export function displayTitle({ subject }, { title, cfp } = {}) {
+  const base = (title || subject).replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(code));
+  if (/call for participation/i.test(subject) || (!cfp && !CFP_RE.test(subject))) return base;
+  const rest = base.replace(CFP_START_RE, '').replace(CFP_END_RE, '');
+  return `CFP: ${rest || base}`;
+}
+
 // Topics marked needsKeyword are ones the model gives to almost any post, so the
 // post must also contain one of their keywords.
 function hasKeyword(label, { subject, snippet }, topics) {
@@ -99,11 +139,14 @@ export function toTags(answer, message, rules, topics) {
   const allowed = (values, entries) => [...new Set(values ?? [])].filter(v => entries.some(e => e.label === v));
   const fallback = rules.find(r => !r.pattern).label;
   const specific = allowed(answer.types, rules).filter(t => t !== fallback);
+  const summary = cleanSummary(answer.summary, message);
   return {
     typeTags: specific.length > 0 ? specific : [fallback],
     topicTags: allowed(answer.topics, topics).filter(t => hasKeyword(t, message, topics)).slice(0, 4),
     eventTags: cleanEvents(answer.events ?? [], message),
-    summary: cleanSummary(answer.summary, message),
+    summary,
+    title: cleanTitle(answer.title, summary, message),
+    cfp: answer.cfp === true,
   };
 }
 
@@ -178,11 +221,15 @@ function unifyEventNames(messages, results) {
 // Tags and summarizes every message in place. `ruleTags(message)` supplies the
 // backup tags. `results` holds the stored AI answers; new ones are added to it.
 export async function tagMessages(messages, { ai, rules, topics, results, ruleTags, apiKey, accountId = '', fetchImpl = fetch, retryDelayMs = 20000 }) {
+  const apply = (m, stored) => {
+    const { title, cfp, ...tags } = stored ?? ruleTags(m);
+    Object.assign(m, tags, { title: displayTitle(m, stored) });
+  };
   const pending = [];
   for (const m of messages) {
     const key = postKey(m);
     delete m.summary;
-    Object.assign(m, results[key] ?? ruleTags(m));
+    apply(m, results[key]);
     if (!results[key]) pending.push([m, key]);
   }
 
@@ -208,7 +255,7 @@ export async function tagMessages(messages, { ai, rules, topics, results, ruleTa
               return;
             }
             results[key] = toTags(answer, message, rules, topics);
-            Object.assign(message, results[key]);
+            apply(message, results[key]);
             result.tagged++;
           });
           failuresInARow = 0;

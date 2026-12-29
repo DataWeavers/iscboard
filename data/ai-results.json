@@ -8,7 +8,9 @@
       "Sustainability"
     ],
     "eventTags": [],
-    "summary": "Seeks proposals and full papers on how generative AI impacts the environment. Submissions for proposals are due December 31, 2026, and full papers are due June 30, 2027."
+    "summary": "Seeks proposals and full papers on how generative AI impacts the environment. Submissions for proposals are due December 31, 2026, and full papers are due June 30, 2027.",
+    "title": "AI and the environment, ISJ",
+    "cfp": true
   },
   "ff90493ff8369cec": {
     "typeTags": [
@@ -20,7 +22,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Invites paper presentations on native IS theories for the SIGPHIL@ICIS workshop. Keynote speakers are Varun Grover and Kalle Lyytinen, and the event takes place in Lisbon on December 13-14."
+    "summary": "Invites paper presentations on native IS theories for the SIGPHIL@ICIS workshop. Keynote speakers are Varun Grover and Kalle Lyytinen, and the event takes place in Lisbon on December 13-14.",
+    "title": "SIGPHIL@ICIS 2026: Native IS Theories, Lisbon",
+    "cfp": true
   },
   "612c96313f941e51": {
     "typeTags": [
@@ -28,7 +32,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "c526fed8f9f58f04": {
     "typeTags": [
@@ -36,7 +42,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites non-members to a virtual meeting on November 16, 2026, to learn about Location Analytics and its impact on research and practice."
+    "summary": "Invites non-members to a virtual meeting on November 16, 2026, to learn about Location Analytics and its impact on research and practice.",
+    "title": "SIG GIS Annual Meeting: Location Analytics",
+    "cfp": false
   },
   "8e44b9045ed0a788": {
     "typeTags": [
@@ -49,7 +57,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks research on AI-powered digital humans, machine agency, and human-like interfaces for the AMCIS 2027 mini-track in São Paulo, Brazil, held July 28-30."
+    "summary": "Seeks research on AI-powered digital humans, machine agency, and human-like interfaces for the AMCIS 2027 mini-track in São Paulo, Brazil, held July 28-30.",
+    "title": "AMCIS 2027: AI-Powered Digital Humans: Impacts, Challenges, and Ecosystem",
+    "cfp": true
   },
   "9f3e4443aab17063": {
     "typeTags": [
@@ -59,7 +69,9 @@
       "Sustainability"
     ],
     "eventTags": [],
-    "summary": "Nominations are open for the SIG Green Award for the Best Journal Paper on Green IS (2025), with a deadline extended to October 26."
+    "summary": "Nominations are open for the SIG Green Award for the Best Journal Paper on Green IS (2025), with a deadline extended to October 26.",
+    "title": "Nominations: SIG Green Award for the Best Journal Paper on Green IS (2025)",
+    "cfp": false
   },
   "58488a82863eb411": {
     "typeTags": [
@@ -71,7 +83,9 @@
     "eventTags": [
       "AQCA"
     ],
-    "summary": "Announces a keynote by Santi Furnari for the 6th Annual QCA Conference of the Americas (AQCA 2027) in Albuquerque, April 14-16, 2027, and notes that abstracts are due December 1, 2026."
+    "summary": "Announces a keynote by Santi Furnari for the 6th Annual QCA Conference of the Americas (AQCA 2027) in Albuquerque, April 14-16, 2027, and notes that abstracts are due December 1, 2026.",
+    "title": "AQCA 2027: QCA Conference of the Americas, Albuquerque",
+    "cfp": true
   },
   "78b9df52a20d41b2": {
     "typeTags": [
@@ -79,7 +93,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "The DATA BASE for Advances in Information Systems has published its November 2026 issue, featuring an editorial on human choice in digital systems. The issue is available in the ACM Digital Library."
+    "summary": "The DATA BASE for Advances in Information Systems has published its November 2026 issue, featuring an editorial on human choice in digital systems. The issue is available in the ACM Digital Library.",
+    "title": "The DATA BASE for Advances in Information Systems, Volume 57, Issue 4",
+    "cfp": false
   },
   "eccc90e4f436edac": {
     "typeTags": [
@@ -87,7 +103,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Boston University's Questrom School of Business seeks applicants for fully funded PhD positions in Information Systems. The program offers a five-year stipend and tuition support, with additional funding for research and conference travel."
+    "summary": "Boston University's Questrom School of Business seeks applicants for fully funded PhD positions in Information Systems. The program offers a five-year stipend and tuition support, with additional funding for research and conference travel.",
+    "title": "Fully Funded PhD Positions, Information Systems, Boston University",
+    "cfp": false
   },
   "52b410dc013623f1": {
     "typeTags": [
@@ -99,7 +117,9 @@
     "eventTags": [
       "ESWC"
     ],
-    "summary": "The 24th European Semantic Web Conference (ESWC 2027) seeks final workshop proposals for its May 23-27, 2027 event in Limassol, Cyprus. The conference focuses on semantic technologies and knowledge graphs."
+    "summary": "The 24th European Semantic Web Conference (ESWC 2027) seeks final workshop proposals for its May 23-27, 2027 event in Limassol, Cyprus. The conference focuses on semantic technologies and knowledge graphs.",
+    "title": "ESWC 2027: Workshop Proposals",
+    "cfp": false
   },
   "809f4024d8e19a03": {
     "typeTags": [
@@ -109,7 +129,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "MIS Quarterly Executive has published Part 1 of its December 2026 special issue on 'The Future of AI in the Enterprise,' with Part 2 expected in 2027. The issue is available on the journal's website."
+    "summary": "MIS Quarterly Executive has published Part 1 of its December 2026 special issue on 'The Future of AI in the Enterprise,' with Part 2 expected in 2027. The issue is available on the journal's website.",
+    "title": "MISQE Special Issue: The Future of AI in the Enterprise (Part 1)",
+    "cfp": false
   },
   "577babc08cd3b34b": {
     "typeTags": [
@@ -122,7 +144,9 @@
     "eventTags": [
       "ISPDC"
     ],
-    "summary": "Seeks papers on the convergence of high-performance computing and agentic AI workflows. The event takes place July 7-9, 2027, in Limassol, Cyprus."
+    "summary": "Seeks papers on the convergence of high-performance computing and agentic AI workflows. The event takes place July 7-9, 2027, in Limassol, Cyprus.",
+    "title": "ISPDC 2027: International Symposium on Parallel and Distributed Computing",
+    "cfp": true
   },
   "1c688982e8c0e6ec": {
     "typeTags": [
@@ -134,7 +158,9 @@
     "eventTags": [
       "ISECON"
     ],
-    "summary": "Seeks papers from CIS, MIS, IT, and CS faculty. Submissions are due March 15, 2027, and the virtual event runs on April 24, 2027."
+    "summary": "Seeks papers from CIS, MIS, IT, and CS faculty. Submissions are due March 15, 2027, and the virtual event runs on April 24, 2027.",
+    "title": "ISECON 2027: Information Systems Education Conference",
+    "cfp": true
   },
   "9835c36662e6e8fc": {
     "typeTags": [
@@ -144,7 +170,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Discusses the challenge of securing critical infrastructure like water systems that cannot be patched or shut down. The episode explores how to govern systems where operators are locked out and services cannot be interrupted."
+    "summary": "Discusses the challenge of securing critical infrastructure like water systems that cannot be patched or shut down. The episode explores how to govern systems where operators are locked out and services cannot be interrupted.",
+    "title": "Episode 119: Governing Critical Infrastructure You Cannot Patch",
+    "cfp": false
   },
   "e20efaf0aeca004a": {
     "typeTags": [
@@ -156,7 +184,9 @@
     "eventTags": [
       "ESWC"
     ],
-    "summary": "Seeks contributions for tutorials, papers, and other formats on the Semantic Web and Knowledge Graphs. Tutorial proposals are due January 14, 2027, and the conference runs May 23-27, 2027, in Limassol, Cyprus."
+    "summary": "Seeks contributions for tutorials, papers, and other formats on the Semantic Web and Knowledge Graphs. Tutorial proposals are due January 14, 2027, and the conference runs May 23-27, 2027, in Limassol, Cyprus.",
+    "title": "ESWC 2027: European Semantic Web Conference, Limassol, Cyprus",
+    "cfp": true
   },
   "12770e3f411037eb": {
     "typeTags": [
@@ -166,7 +196,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "A workshop on Qualitative Comparative Analysis (QCA) held at USC Marshall. The event takes place March 18-20, 2027, and is organized by CARMA."
+    "summary": "A workshop on Qualitative Comparative Analysis (QCA) held at USC Marshall. The event takes place March 18-20, 2027, and is organized by CARMA.",
+    "title": "Southern California QCA Workshop at USC Marshall, March 18-20, 2027",
+    "cfp": false
   },
   "823d0b69132c38b2": {
     "typeTags": [
@@ -176,7 +208,9 @@
     "eventTags": [
       "CISTI"
     ],
-    "summary": "Seeks original scientific contributions on information systems and technologies. Submissions are due February 24; the conference takes place in Porto, Portugal, and online from June 16 to 19, 2027."
+    "summary": "Seeks original scientific contributions on information systems and technologies. Submissions are due February 24; the conference takes place in Porto, Portugal, and online from June 16 to 19, 2027.",
+    "title": "CISTI 2027: Iberian Conference on Information Systems and Technologies, Porto",
+    "cfp": true
   },
   "ab43344dd9a48f6c": {
     "typeTags": [
@@ -186,7 +220,9 @@
       "Digital Platforms"
     ],
     "eventTags": [],
-    "summary": "Seeks one-page extended abstracts on how markets and platforms work. Submissions are due March 15, 2027; the workshop is online on May 17–19, 2027, and welcomes work under review elsewhere."
+    "summary": "Seeks one-page extended abstracts on how markets and platforms work. Submissions are due March 15, 2027; the workshop is online on May 17–19, 2027, and welcomes work under review elsewhere.",
+    "title": "Marketplace Innovation Workshop 2027",
+    "cfp": true
   },
   "b87845a708e48145": {
     "typeTags": [
@@ -196,7 +232,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks a tenure-track Assistant Professor in Information Systems with a focus on AI and its business applications. Candidates must have a Ph.D. and a strong record of AI research."
+    "summary": "Seeks a tenure-track Assistant Professor in Information Systems with a focus on AI and its business applications. Candidates must have a Ph.D. and a strong record of AI research.",
+    "title": "Assistant Professor, Information Systems, University of Maryland Smith School of Business",
+    "cfp": false
   },
   "7ebb220416123e34": {
     "typeTags": [
@@ -208,7 +246,9 @@
     "eventTags": [
       "CSEE&T"
     ],
-    "summary": "Seeks papers on software engineering education and training methods. The conference takes place in Limassol, Cyprus, on July 8–9, 2027."
+    "summary": "Seeks papers on software engineering education and training methods. The conference takes place in Limassol, Cyprus, on July 8–9, 2027.",
+    "title": "CSEE&T 2027: Software Engineering Education and Training, Limassol",
+    "cfp": true
   },
   "729c5ea0f6bcdff1": {
     "typeTags": [
@@ -218,7 +258,9 @@
     "eventTags": [
       "Conf-IRM"
     ],
-    "summary": "Seeks papers on governing complexity in information systems, specifically regarding intelligent and fragile infrastructures. Submissions are due January 10, 2027; the conference is in Bogota, Colombia, from May 31 to June 2, 2027."
+    "summary": "Seeks papers on governing complexity in information systems, specifically regarding intelligent and fragile infrastructures. Submissions are due January 10, 2027; the conference is in Bogota, Colombia, from May 31 to June 2, 2027.",
+    "title": "Conf-IRM 2027: Information Resources Management, Bogota",
+    "cfp": true
   },
   "8f7c8dfb8e947424": {
     "typeTags": [
@@ -230,7 +272,9 @@
     "eventTags": [
       "Hypertext"
     ],
-    "summary": "Seeks papers on hypertext theory, social media, semantic web, and narrative systems. The conference takes place in Limassol, Cyprus, from September 13 to 17, 2027."
+    "summary": "Seeks papers on hypertext theory, social media, semantic web, and narrative systems. The conference takes place in Limassol, Cyprus, from September 13 to 17, 2027.",
+    "title": "Hypertext 2027: ACM Conference on Hypertext, Limassol",
+    "cfp": true
   },
   "4394d9eee7c10f77": {
     "typeTags": [
@@ -240,7 +284,9 @@
       "Digital Transformation"
     ],
     "eventTags": [],
-    "summary": "Seeks an Associate or Full Professor of Professional Practice in Technology Management at Columbia University. The role requires a senior practitioner with experience in tech strategy, digital transformation, and innovation management."
+    "summary": "Seeks an Associate or Full Professor of Professional Practice in Technology Management at Columbia University. The role requires a senior practitioner with experience in tech strategy, digital transformation, and innovation management.",
+    "title": "Associate or Full Professor of Professional Practice, Technology Management, Columbia University",
+    "cfp": false
   },
   "ecdb31751e6001bd": {
     "typeTags": [
@@ -252,7 +298,9 @@
     "eventTags": [
       "GoodIT"
     ],
-    "summary": "Seeks special track proposals on using technology for social good and the UN Sustainable Development Goals. The conference is in Larnaca, Cyprus, from September 8 to 10, 2027."
+    "summary": "Seeks special track proposals on using technology for social good and the UN Sustainable Development Goals. The conference is in Larnaca, Cyprus, from September 8 to 10, 2027.",
+    "title": "GoodIT 2027: Special Track Proposals, Information Technology for Social Good",
+    "cfp": false
   },
   "95336b1c70b15041": {
     "typeTags": [
@@ -262,7 +310,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Invites papers on AI-driven cloud application management, including migration, design, and security validation for the Information Journal."
+    "summary": "Invites papers on AI-driven cloud application management, including migration, design, and security validation for the Information Journal.",
+    "title": "Information Journal Special Issue: AI-Driven Cloud Application Management",
+    "cfp": true
   },
   "3bfaa86697b49efc": {
     "typeTags": [
@@ -270,7 +320,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks papers on the socio-technological design, development, and use of information systems in organizations. Submissions are due January 11, 2027, and the conference takes place in Porto from March 13-15."
+    "summary": "Seeks papers on the socio-technological design, development, and use of information systems in organizations. Submissions are due January 11, 2027, and the conference takes place in Porto from March 13-15.",
+    "title": "IADIS Information Systems 2027, Porto",
+    "cfp": true
   },
   "32f471d32e9d374f": {
     "typeTags": [
@@ -280,7 +332,9 @@
     "eventTags": [
       "WI"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "ca5dc742798c0a14": {
     "typeTags": [
@@ -291,7 +345,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Announces the upcoming book \"Governing Cybersecurity and AI\" by the author, which presents the Commitment-Preparedness-Discipline Framework. The book is scheduled for release in January 2027 and addresses governance failures in cybersecurity and AI."
+    "summary": "Announces the upcoming book \"Governing Cybersecurity and AI\" by the author, which presents the Commitment-Preparedness-Discipline Framework. The book is scheduled for release in January 2027 and addresses governance failures in cybersecurity and AI.",
+    "title": "Book: Governing Cybersecurity and AI",
+    "cfp": false
   },
   "30cc52526d6414f0": {
     "typeTags": [
@@ -299,7 +355,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites submissions for the 6th International Workshop on TwinNetApp, held in conjunction with IEEE ICC 2027. The submission deadline is January 17, 2027, and the event takes place in Washington, DC."
+    "summary": "Invites submissions for the 6th International Workshop on TwinNetApp, held in conjunction with IEEE ICC 2027. The submission deadline is January 17, 2027, and the event takes place in Washington, DC.",
+    "title": "TwinNetApp 2027: Workshop on TwinNetApp, Washington, DC",
+    "cfp": true
   },
   "1a85021837f4ae29": {
     "typeTags": [
@@ -312,7 +370,9 @@
     "eventTags": [
       "CHItaly"
     ],
-    "summary": "Seeks papers for the 17th International Biannual Conference of the Italian SIGCHI Chapter, focusing on responsible interaction design for sustainable futures. The conference is scheduled for September 7-10, in Brescia, Italy."
+    "summary": "Seeks papers for the 17th International Biannual Conference of the Italian SIGCHI Chapter, focusing on responsible interaction design for sustainable futures. The conference is scheduled for September 7-10, in Brescia, Italy.",
+    "title": "CHItaly 2027: Responsible Interaction Design for Sustainable Futures, Brescia",
+    "cfp": true
   },
   "6ffaf11633c561c4": {
     "typeTags": [
@@ -325,7 +385,9 @@
     "eventTags": [
       "MobiWis"
     ],
-    "summary": "Seeks papers for a hybrid conference in Prague on mobile web and intelligent information systems. The event runs from August 16 to 18."
+    "summary": "Seeks papers for a hybrid conference in Prague on mobile web and intelligent information systems. The event runs from August 16 to 18.",
+    "title": "MobiWis 2027: Mobile Web and Intelligent Information Systems, Prague",
+    "cfp": true
   },
   "6f08f432f6ee944f": {
     "typeTags": [
@@ -337,7 +399,9 @@
     "eventTags": [
       "AGen-AI"
     ],
-    "summary": "Seeks papers on agentic and generative AI. The conference is hybrid and takes place in Prague from August 16 to 18."
+    "summary": "Seeks papers on agentic and generative AI. The conference is hybrid and takes place in Prague from August 16 to 18.",
+    "title": "AGen-AI 2027: Agentic and Generative AI, Prague",
+    "cfp": true
   },
   "cfda8aa3a2242e8f": {
     "typeTags": [
@@ -351,7 +415,9 @@
     "eventTags": [
       "AIBB"
     ],
-    "summary": "Seeks papers on AI, big data and blockchain. The conference is hybrid and will be held in Prague from August 16 to 18."
+    "summary": "Seeks papers on AI, big data and blockchain. The conference is hybrid and will be held in Prague from August 16 to 18.",
+    "title": "AIBB 2027: AI, Big Data & Blockchain, Prague",
+    "cfp": true
   },
   "f09d7489a890f8a2": {
     "typeTags": [
@@ -363,7 +429,9 @@
     "eventTags": [
       "ICDEc"
     ],
-    "summary": "Seeks research on the intersection of technology, business, and society. The conference is hosted by HES-SO in Neuchâtel, Switzerland, from June 2 to 5, 2027."
+    "summary": "Seeks research on the intersection of technology, business, and society. The conference is hosted by HES-SO in Neuchâtel, Switzerland, from June 2 to 5, 2027.",
+    "title": "ICDEc 2027: International Conference on Digital Economy, Neuchâtel",
+    "cfp": true
   },
   "de022e0097f8b95b": {
     "typeTags": [
@@ -376,7 +444,9 @@
     "eventTags": [
       "WISE"
     ],
-    "summary": "Seeks submissions on cybersecurity, information security, privacy, and resilience education. The conference is hosted by IFIP WG 11.8 in Linköping, Sweden, from June 14 to 16."
+    "summary": "Seeks submissions on cybersecurity, information security, privacy, and resilience education. The conference is hosted by IFIP WG 11.8 in Linköping, Sweden, from June 14 to 16.",
+    "title": "WISE2027: World Conference on Information Security Education, Linköping",
+    "cfp": true
   },
   "87c263fd683143a9": {
     "typeTags": [
@@ -387,7 +457,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks papers on reframing IS education for the era of generative AI, focusing on competencies, assessment, and curriculum. Submissions are due June 1, 2027, with an extension to June 30, 2027."
+    "summary": "Seeks papers on reframing IS education for the era of generative AI, focusing on competencies, assessment, and curriculum. Submissions are due June 1, 2027, with an extension to June 30, 2027.",
+    "title": "JISE Special Issue: Reframing IS Education for the Era of Generative AI",
+    "cfp": true
   },
   "646a14419b52585d": {
     "typeTags": [
@@ -398,7 +470,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Announces the launch of a new open-access journal on collective intelligence, inviting conceptual and theoretical contributions. The inaugural issue is now available and covers topics like hybrid intelligence and organizational resilience."
+    "summary": "Announces the launch of a new open-access journal on collective intelligence, inviting conceptual and theoretical contributions. The inaugural issue is now available and covers topics like hybrid intelligence and organizational resilience.",
+    "title": "Collective Intelligence Perspectives: Inaugural Issue",
+    "cfp": false
   },
   "a0caa6ad9fc03b75": {
     "typeTags": [
@@ -409,7 +483,9 @@
       "Sustainability"
     ],
     "eventTags": [],
-    "summary": "Highlights two award-winning papers from the Journal of the AIS in 2026, including the Best Paper on Responsible AI Design and the Green IS Best Paper on cloud computing and environmental performance."
+    "summary": "Highlights two award-winning papers from the Journal of the AIS in 2026, including the Best Paper on Responsible AI Design and the Green IS Best Paper on cloud computing and environmental performance.",
+    "title": "Journal of the AIS: Award winning papers for 2026",
+    "cfp": false
   },
   "c30e4f073aa2a2c1": {
     "typeTags": [
@@ -420,7 +496,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Announces the acceptance of an article in Business Horizons discussing how to align security metrics with development speed in the age of agentic AI."
+    "summary": "Announces the acceptance of an article in Business Horizons discussing how to align security metrics with development speed in the age of agentic AI.",
+    "title": "Velocity and Vulnerability: Aligning Developer and Defender Metrics in the Age of Agentic AI",
+    "cfp": false
   },
   "8249e00ca59de64b": {
     "typeTags": [
@@ -432,7 +510,9 @@
     "eventTags": [
       "FiCloud"
     ],
-    "summary": "Invites submissions for the 14th International Conference on Future Internet of Things and Cloud, to be held in Prague on August 16-18, in a hybrid format."
+    "summary": "Invites submissions for the 14th International Conference on Future Internet of Things and Cloud, to be held in Prague on August 16-18, in a hybrid format.",
+    "title": "FiCloud 2027: Future Internet of Things and Cloud, Prague",
+    "cfp": true
   },
   "9fc1516f3fae77ca": {
     "typeTags": [
@@ -444,7 +524,9 @@
     "eventTags": [
       "MobileHCI"
     ],
-    "summary": "Seeks short papers and posters for early-stage research at MobileHCI 2027. The conference takes place in Limassol, Cyprus, on September 20-23, 2027. Accepted work is presented as posters."
+    "summary": "Seeks short papers and posters for early-stage research at MobileHCI 2027. The conference takes place in Limassol, Cyprus, on September 20-23, 2027. Accepted work is presented as posters.",
+    "title": "MobileHCI 2027: Late-Breaking Work & Posters, Limassol",
+    "cfp": true
   },
   "1d188c4b32bc350e": {
     "typeTags": [
@@ -454,7 +536,9 @@
     "eventTags": [
       "JCIS"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "4d99cf12919d45f1": {
     "typeTags": [
@@ -464,7 +548,9 @@
     "eventTags": [
       "SIGMIS CPR"
     ],
-    "summary": "Seeks papers for the Global Engagement Track at SIGMIS CPR 2027, focusing on how emerging technologies like AI and VR transform work and governance. The conference is in St. Louis, USA, on May 19-21, 2027."
+    "summary": "Seeks papers for the Global Engagement Track at SIGMIS CPR 2027, focusing on how emerging technologies like AI and VR transform work and governance. The conference is in St. Louis, USA, on May 19-21, 2027.",
+    "title": "SIGMIS CPR 2027: Global Engagement Track, St. Louis",
+    "cfp": true
   },
   "b58cae02228cb056": {
     "typeTags": [
@@ -477,7 +563,9 @@
     "eventTags": [
       "RSAC Conference"
     ],
-    "summary": "Presents a webcast on December 17 about defending against AI-powered impersonation and social engineering attacks. The talk, part of the RSAC Conference, covers how attackers use deepfakes and autonomous AI tools and offers practical defense strategies."
+    "summary": "Presents a webcast on December 17 about defending against AI-powered impersonation and social engineering attacks. The talk, part of the RSAC Conference, covers how attackers use deepfakes and autonomous AI tools and offers practical defense strategies.",
+    "title": "When Attackers Get Agentic: Defending Against AI-Powered Deception at Scale",
+    "cfp": false
   },
   "50734584b3ea5c02": {
     "typeTags": [
@@ -487,7 +575,9 @@
     "eventTags": [
       "CISTI"
     ],
-    "summary": "Invites PhD students to present and discuss their research at the CISTI 2027 Doctoral Symposium. The event is in Porto, Portugal, and online on June 16-19. Submissions are due February 24."
+    "summary": "Invites PhD students to present and discuss their research at the CISTI 2027 Doctoral Symposium. The event is in Porto, Portugal, and online on June 16-19. Submissions are due February 24.",
+    "title": "CISTI 2027: Doctoral Symposium, Porto",
+    "cfp": true
   },
   "7c32326648ece53a": {
     "typeTags": [
@@ -497,7 +587,9 @@
       "Human-Computer Interaction"
     ],
     "eventTags": [],
-    "summary": "AIS Transactions on Human–Computer Interaction (THCI) has achieved Q1 status in both SJR and JCR rankings. This milestone follows the journal's recent inclusion in Scopus and Web of Science. The announcement coincides with SIGHCI's 25th anniversary celebration at ICIS 2026."
+    "summary": "AIS Transactions on Human–Computer Interaction (THCI) has achieved Q1 status in both SJR and JCR rankings. This milestone follows the journal's recent inclusion in Scopus and Web of Science. The announcement coincides with SIGHCI's 25th anniversary celebration at ICIS 2026.",
+    "title": "AIS Transactions on Human–Computer Interaction Reaches Q1 Status",
+    "cfp": false
   },
   "339e95b5b2387086": {
     "typeTags": [
@@ -509,7 +601,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks papers on how information systems can support emergency and crisis management amid staff shortages and increasing disasters. The minitrack is part of the Health Informatics and Health Information Technology track at AMCIS 2027 in São Paulo."
+    "summary": "Seeks papers on how information systems can support emergency and crisis management amid staff shortages and increasing disasters. The minitrack is part of the Health Informatics and Health Information Technology track at AMCIS 2027 in São Paulo.",
+    "title": "AMCIS 2027: IS in Emergency and Crisis Management",
+    "cfp": true
   },
   "ff913e5594496de9": {
     "typeTags": [
@@ -521,7 +615,9 @@
     "eventTags": [
       "Bled eConference"
     ],
-    "summary": "Invites fully refereed research papers and special interest track submissions for the 40th Bled eConference. The conference theme focuses on learning from four decades of digital transformation to shape a fair, sovereign, and responsible future. The event takes place in Bled, Slovenia, from June 6 to 9."
+    "summary": "Invites fully refereed research papers and special interest track submissions for the 40th Bled eConference. The conference theme focuses on learning from four decades of digital transformation to shape a fair, sovereign, and responsible future. The event takes place in Bled, Slovenia, from June 6 to 9.",
+    "title": "Bled eConference 2027: Digital Transformation",
+    "cfp": true
   },
   "541093d4d802ba82": {
     "typeTags": [
@@ -532,7 +628,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "The Department of Computer Information Systems at Nicholls State University seeks a tenure-track Assistant Professor to teach undergraduate and MBA courses. Candidates should be prepared to teach in areas such as Computer Information Systems, Generative AI, Application Development, and Cybersecurity."
+    "summary": "The Department of Computer Information Systems at Nicholls State University seeks a tenure-track Assistant Professor to teach undergraduate and MBA courses. Candidates should be prepared to teach in areas such as Computer Information Systems, Generative AI, Application Development, and Cybersecurity.",
+    "title": "Tenure-track Faculty Position, Information Systems, Nicholls State University",
+    "cfp": false
   },
   "3ad3274d7cf88a30": {
     "typeTags": [
@@ -544,7 +642,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Appalachian State University seeks a distinguished professor in cybersecurity. Candidates should contact Dr. Jason Xiong at ICIS to discuss the opportunity. The position is for associate or full professor rank in Boone, North Carolina."
+    "summary": "Appalachian State University seeks a distinguished professor in cybersecurity. Candidates should contact Dr. Jason Xiong at ICIS to discuss the opportunity. The position is for associate or full professor rank in Boone, North Carolina.",
+    "title": "Lowe’s Tech Distinguished Professor and Program Director in Cybersecurity, Appalachian State University",
+    "cfp": false
   },
   "3c49aebf6c0b7307": {
     "typeTags": [
@@ -552,7 +652,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Tilburg University seeks a PhD candidate in Information Systems with a competitive salary. Applications are due 24 January via the provided link. The position is part of a faculty that publishes in top IS journals and has won recent awards."
+    "summary": "Tilburg University seeks a PhD candidate in Information Systems with a competitive salary. Applications are due 24 January via the provided link. The position is part of a faculty that publishes in top IS journals and has won recent awards.",
+    "title": "PhD Position, Information Systems, Tilburg University",
+    "cfp": false
   },
   "cad5bde382321891": {
     "typeTags": [
@@ -560,7 +662,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "LSE is hiring a professor or associate professor in Information Systems and Innovation. Applications are due 11 January 2027. The position is within the Department of Management's established Information Systems and Innovation faculty group."
+    "summary": "LSE is hiring a professor or associate professor in Information Systems and Innovation. Applications are due 11 January 2027. The position is within the Department of Management's established Information Systems and Innovation faculty group.",
+    "title": "Professor or Associate Professor, Information Systems and Innovation, LSE",
+    "cfp": false
   },
   "add27132d35181ab": {
     "typeTags": [
@@ -570,7 +674,9 @@
     "eventTags": [
       "EGOS"
     ],
-    "summary": "EGOS 2027 in Liverpool seeks short papers on the sub-theme 'Scale Matters' for organizational practice and politics. Submissions are due 15 January 2027. The theme explores scalability in innovation, business models, and AI computing infrastructures."
+    "summary": "EGOS 2027 in Liverpool seeks short papers on the sub-theme 'Scale Matters' for organizational practice and politics. Submissions are due 15 January 2027. The theme explores scalability in innovation, business models, and AI computing infrastructures.",
+    "title": "EGOS 2027: Scale Matters",
+    "cfp": true
   },
   "c305507ad1030259": {
     "typeTags": [
@@ -584,7 +690,9 @@
     "eventTags": [
       "WebAndTheCity"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "cbd1e59e1c1de43e": {
     "typeTags": [
@@ -596,7 +704,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Invites attendees to the SIGPHIL@ICIS workshop on Native IS Theories at ICIS, featuring keynotes by Varun Grover and Kalle Lyytinen and presentations by WIP researchers proposing new theories."
+    "summary": "Invites attendees to the SIGPHIL@ICIS workshop on Native IS Theories at ICIS, featuring keynotes by Varun Grover and Kalle Lyytinen and presentations by WIP researchers proposing new theories.",
+    "title": "SIGPHIL@ICIS: Native IS Theories",
+    "cfp": false
   },
   "6319e09b02810a55": {
     "typeTags": [
@@ -608,7 +718,9 @@
     "eventTags": [
       "ESWC"
     ],
-    "summary": "Calls for papers for the Research/Resources/In-Use tracks of the 24th European Semantic Web Conference (ESWC 2027) to be held in Limassol, Cyprus, from May 23-27, 2027."
+    "summary": "Calls for papers for the Research/Resources/In-Use tracks of the 24th European Semantic Web Conference (ESWC 2027) to be held in Limassol, Cyprus, from May 23-27, 2027.",
+    "title": "ESWC 2027: Research/Resources/In-Use Tracks, Limassol",
+    "cfp": true
   },
   "501b809f5f7cf91e": {
     "typeTags": [
@@ -618,7 +730,9 @@
     "eventTags": [
       "CODE"
     ],
-    "summary": "Reminds participants to register for CODE at ISB before December 05, 2026, to secure the early-bird fee. On-campus accommodation is available for registered participants."
+    "summary": "Reminds participants to register for CODE at ISB before December 05, 2026, to secure the early-bird fee. On-campus accommodation is available for registered participants.",
+    "title": "Early Bird Registration for CODE at ISB",
+    "cfp": false
   },
   "3816f8b21d37ce54": {
     "typeTags": [
@@ -628,7 +742,9 @@
       "Business & Enterprise"
     ],
     "eventTags": [],
-    "summary": "Offers two free places for the Spring 2027 project management course RevelationPM in exchange for completing a midterm and end-of-term survey. A waitlist is available for other places."
+    "summary": "Offers two free places for the Spring 2027 project management course RevelationPM in exchange for completing a midterm and end-of-term survey. A waitlist is available for other places.",
+    "title": "Spring 2027 Pilot: Project Management Places Open",
+    "cfp": false
   },
   "bd1b2c6b8bbcf0d2": {
     "typeTags": [
@@ -638,7 +754,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Discusses the limitations of one-time age checks, such as those used by Roblox, and introduces the concept of continuous age assurance in the 118th episode of the Cybersecurity Readiness Podcast."
+    "summary": "Discusses the limitations of one-time age checks, such as those used by Roblox, and introduces the concept of continuous age assurance in the 118th episode of the Cybersecurity Readiness Podcast.",
+    "title": "Episode 118: Beyond the One-Time Check: Continuous Age Assurance",
+    "cfp": false
   },
   "3aaeac8ad45b7386": {
     "typeTags": [
@@ -649,7 +767,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "2b8c995d83034be1": {
     "typeTags": [
@@ -662,7 +782,9 @@
     "eventTags": [
       "AISS"
     ],
-    "summary": "Held in Hefei, China from December 18-20, 2026, the conference focuses on building trustworthy, safe, and secure intelligence."
+    "summary": "Held in Hefei, China from December 18-20, 2026, the conference focuses on building trustworthy, safe, and secure intelligence.",
+    "title": "AISS 2026: Artificial Intelligence Safety and Security, Hefei",
+    "cfp": false
   },
   "fbf5188f34a99b80": {
     "typeTags": [
@@ -672,7 +794,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Features 28 papers in 9 thematic round tables and a keynote by Dr. Stella Pachidi. Registration costs $100 and includes meals, with a dinner at a rooftop restaurant."
+    "summary": "Features 28 papers in 9 thematic round tables and a keynote by Dr. Stella Pachidi. Registration costs $100 and includes meals, with a dinner at a rooftop restaurant.",
+    "title": "Pre-ICIS Workshop on the Changing Nature of Work: Programme and Registration",
+    "cfp": false
   },
   "4c3f70d118160563": {
     "typeTags": [
@@ -683,7 +807,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "A tenure track assistant professor position at the University of Bern, Switzerland, starting August 1, 2027, focusing on the design and application of AI in organizations."
+    "summary": "A tenure track assistant professor position at the University of Bern, Switzerland, starting August 1, 2027, focusing on the design and application of AI in organizations.",
+    "title": "Tenure Track Assistant Professor, Information Systems, University of Bern",
+    "cfp": false
   },
   "381b6fa4b8bb9320": {
     "typeTags": [
@@ -696,7 +822,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Seeks abstracts for roundtable mentoring on computational theory construction research. Submissions are due December 6, 2026. The workshop is part of ICIS 2026."
+    "summary": "Seeks abstracts for roundtable mentoring on computational theory construction research. Submissions are due December 6, 2026. The workshop is part of ICIS 2026.",
+    "title": "ICIS 2026 PDW: Generative AI and Computational Theory Construction",
+    "cfp": true
   },
   "2479cc683a2d4410": {
     "typeTags": [
@@ -706,7 +834,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "The post announces the 2026 IS Job Index, which analyzes the US job market for recent IS graduates. It highlights trends related to AI and is available as a full report and a LinkedIn series."
+    "summary": "The post announces the 2026 IS Job Index, which analyzes the US job market for recent IS graduates. It highlights trends related to AI and is available as a full report and a LinkedIn series.",
+    "title": "2026 IS Job Index: US Market Evolving with AI",
+    "cfp": false
   },
   "b314fb1061e0c4fc": {
     "typeTags": [
@@ -716,7 +846,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service."
+    "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service.",
+    "title": "Assistant or Associate Teaching Professor, MIS, Northeastern University, Boston",
+    "cfp": false
   },
   "f445b77642baf761": {
     "typeTags": [
@@ -726,7 +858,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service."
+    "summary": "Seeks an Assistant or Associate Teaching Professor to teach MIS, business analytics, and AI courses at Northeastern University's Boston campus starting August 2027. The position requires a doctorate and involves teaching, research, and service.",
+    "title": "Assistant or Associate Teaching Professor, MIS, Northeastern University, Boston",
+    "cfp": false
   },
   "ae1da97985071c70": {
     "typeTags": [
@@ -738,7 +872,9 @@
     "eventTags": [
       "DBOSI"
     ],
-    "summary": "Seeks papers for the Ninth Nordic Workshop on Digital Foundations of Business, Operations, Strategy, and Innovation. Submissions are due December 7, 2026, with notifications on December 21, 2026. The event takes place at Aalto University on February 4-5, 2027."
+    "summary": "Seeks papers for the Ninth Nordic Workshop on Digital Foundations of Business, Operations, Strategy, and Innovation. Submissions are due December 7, 2026, with notifications on December 21, 2026. The event takes place at Aalto University on February 4-5, 2027.",
+    "title": "DBOSI 2027: Digital Foundations of Business, Operations, Strategy, and Innovation, Aalto",
+    "cfp": true
   },
   "b78da938a0f6ced5": {
     "typeTags": [
@@ -748,7 +884,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks a full professor for an endowed chair in AI at Loyola University Chicago's Quinlan School of Business to advance research at the intersection of AI, business, and society."
+    "summary": "Seeks a full professor for an endowed chair in AI at Loyola University Chicago's Quinlan School of Business to advance research at the intersection of AI, business, and society.",
+    "title": "Professor and Endowed Chair of Business Administration in Artificial Intelligence, Loyola University Chicago",
+    "cfp": false
   },
   "18c347911cfce1e5": {
     "typeTags": [
@@ -760,7 +898,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Invites PhD students attending ICIS 2026 in Lisbon to the Doctoral Student Corner for networking and mentorship. The event is open to all students and offers opportunities to connect with senior scholars."
+    "summary": "Invites PhD students attending ICIS 2026 in Lisbon to the Doctoral Student Corner for networking and mentorship. The event is open to all students and offers opportunities to connect with senior scholars.",
+    "title": "ICIS 2026 Doctoral Student Corner",
+    "cfp": false
   },
   "eb29d8f2c66c6c25": {
     "typeTags": [
@@ -772,7 +912,9 @@
     "eventTags": [
       "EU-DPRN Summit"
     ],
-    "summary": "Seeks research papers on digital platforms and ecosystems for the 5th EU-DPRN Summit in St.Gallen. Submissions are due January 31, 2027, and the event includes a doctoral workshop and networking opportunities."
+    "summary": "Seeks research papers on digital platforms and ecosystems for the 5th EU-DPRN Summit in St.Gallen. Submissions are due January 31, 2027, and the event includes a doctoral workshop and networking opportunities.",
+    "title": "EU-DPRN Summit 2027: Digital Platforms and Ecosystems, St.Gallen",
+    "cfp": true
   },
   "fc943b79a7ba25a8": {
     "typeTags": [
@@ -784,7 +926,9 @@
     "eventTags": [
       "DTS International Conference"
     ],
-    "summary": "Invites papers on SMEs' sociotechnical digital transformation for a track at the 5th DTS International Conference in Paris. The conference takes place May 19–22, 2027."
+    "summary": "Invites papers on SMEs' sociotechnical digital transformation for a track at the 5th DTS International Conference in Paris. The conference takes place May 19–22, 2027.",
+    "title": "DTS 2027: Sociotechnical Digital Transformation in SMEs, Paris",
+    "cfp": true
   },
   "cca9fb2ad4de4ef2": {
     "typeTags": [
@@ -796,7 +940,9 @@
     "eventTags": [
       "MobileHCI"
     ],
-    "summary": "Seeks papers for the MobileHCI 2027 conference in Limassol, Cyprus, covering all aspects of mobile HCI technology and systems. The conference is scheduled for September 20–23, 2027."
+    "summary": "Seeks papers for the MobileHCI 2027 conference in Limassol, Cyprus, covering all aspects of mobile HCI technology and systems. The conference is scheduled for September 20–23, 2027.",
+    "title": "MobileHCI 2027: Mobile Human-Computer Interaction, Limassol",
+    "cfp": true
   },
   "6e10ae2d960236cb": {
     "typeTags": [
@@ -804,7 +950,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a continuing permanent position at the University of Canterbury's Business School. Applications are due January 18, 2026."
+    "summary": "Seeks a continuing permanent position at the University of Canterbury's Business School. Applications are due January 18, 2026.",
+    "title": "Lecturer/Senior Lecturer, Information Systems, University of Canterbury",
+    "cfp": false
   },
   "efd414b83385c202": {
     "typeTags": [
@@ -816,7 +964,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "The University of Agder is hiring PhD candidates and associate professors, with a current call for a Cybersecurity Management PhD. They will be at ICIS in Lisbon to meet interested candidates."
+    "summary": "The University of Agder is hiring PhD candidates and associate professors, with a current call for a Cybersecurity Management PhD. They will be at ICIS in Lisbon to meet interested candidates.",
+    "title": "PhD Candidates and Associate Professors, University of Agder",
+    "cfp": false
   },
   "29807eea01ed6302": {
     "typeTags": [
@@ -828,7 +978,9 @@
     "eventTags": [
       "WeB"
     ],
-    "summary": "The WeB 2026 conference takes place tomorrow, December 12, 2026, at the Lisbon Congress Center. Participants can hear from three keynote speakers and conference presenters."
+    "summary": "The WeB 2026 conference takes place tomorrow, December 12, 2026, at the Lisbon Congress Center. Participants can hear from three keynote speakers and conference presenters.",
+    "title": "WeB 2026: Keynote Speakers, Lisbon",
+    "cfp": false
   },
   "965b0ddb3a9e9812": {
     "typeTags": [
@@ -839,7 +991,9 @@
       "Health"
     ],
     "eventTags": [],
-    "summary": "Seeks a Professor or Associate Professor to lead research at the intersection of AI, analytics, and healthcare systems. Applications are due December 22, 2026."
+    "summary": "Seeks a Professor or Associate Professor to lead research at the intersection of AI, analytics, and healthcare systems. Applications are due December 22, 2026.",
+    "title": "Professor/Associate Professor, Information Systems, Virginia Commonwealth University",
+    "cfp": false
   },
   "92580b3ff0e370e4": {
     "typeTags": [
@@ -849,7 +1003,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "The author accidentally booked two hotels for ICIS, and both room blocks are sold out past the free cancellation period."
+    "summary": "The author accidentally booked two hotels for ICIS, and both room blocks are sold out past the free cancellation period.",
+    "title": "Accidentally made reservations at two hotels for ICIS",
+    "cfp": false
   },
   "0b96c257ba30592a": {
     "typeTags": [
@@ -857,7 +1013,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Celebrates the 75th anniversary of the first modern computing program run in London on November 30, 1951."
+    "summary": "Celebrates the 75th anniversary of the first modern computing program run in London on November 30, 1951.",
+    "title": "Modern Computing Era Began 75 Years Ago",
+    "cfp": false
   },
   "a1ad8ce5e900af89": {
     "typeTags": [
@@ -865,7 +1023,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks applicants for a Ph.D. in Business Administration with concentrations in Management Information Systems or Operations and Supply Chain Management. Full tuition support and a stipend exceeding $42,000 are offered. Early applications are due December 10, 2026, and the final deadline is February 15, 2027."
+    "summary": "Seeks applicants for a Ph.D. in Business Administration with concentrations in Management Information Systems or Operations and Supply Chain Management. Full tuition support and a stipend exceeding $42,000 are offered. Early applications are due December 10, 2026, and the final deadline is February 15, 2027.",
+    "title": "Ph.D. Opportunities, Information and Operations Management, Texas A&M University",
+    "cfp": false
   },
   "248674826a74dd81": {
     "typeTags": [
@@ -873,7 +1033,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a permanent Lecturer in Business Analytics and AI to teach, research, and handle academic administration at Hull University Business School in the UK."
+    "summary": "Seeks a permanent Lecturer in Business Analytics and AI to teach, research, and handle academic administration at Hull University Business School in the UK.",
+    "title": "Lecturer, Business Analytics and AI, Hull University Business School",
+    "cfp": false
   },
   "4f3731c93a51410b": {
     "typeTags": [
@@ -885,7 +1047,9 @@
     "eventTags": [
       "ECSCW"
     ],
-    "summary": "Invites submissions for the 25th European Conference on Computer-Supported Cooperative Work. The conference will be held in Limassol, Cyprus, from July 5-9, 2027. The first deadline for conference papers is February 24, 2027."
+    "summary": "Invites submissions for the 25th European Conference on Computer-Supported Cooperative Work. The conference will be held in Limassol, Cyprus, from July 5-9, 2027. The first deadline for conference papers is February 24, 2027.",
+    "title": "ECSCW 2027: Computer-Supported Cooperative Work, Limassol",
+    "cfp": true
   },
   "2401ef4591c8284d": {
     "typeTags": [
@@ -897,7 +1061,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Announces the upcoming Pre-ICIS Workshop in Lisbon, which will feature research on sustainability data, ESG, and generative AI. Also shares updates on conference tracks and reflections on COP31."
+    "summary": "Announces the upcoming Pre-ICIS Workshop in Lisbon, which will feature research on sustainability data, ESG, and generative AI. Also shares updates on conference tracks and reflections on COP31.",
+    "title": "SIG Green Update: Pre-ICIS Workshop, Conference Tracks and COP31 Reflections",
+    "cfp": false
   },
   "e6a3c5f0fe0caa52": {
     "typeTags": [
@@ -909,7 +1075,9 @@
     "eventTags": [
       "EDBT/ICDT"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "b73ea3af5cd51252": {
     "typeTags": [
@@ -921,7 +1089,9 @@
     "eventTags": [
       "AI³T"
     ],
-    "summary": "Seeks papers on AI infrastructure and interconnect technologies. Submissions are due November 30, 2026, and the conference takes place in Hefei, China, on December 18-20, 2026."
+    "summary": "Seeks papers on AI infrastructure and interconnect technologies. Submissions are due November 30, 2026, and the conference takes place in Hefei, China, on December 18-20, 2026.",
+    "title": "AI³T 2026: Forging the Physical Foundations of Intelligence, Hefei",
+    "cfp": true
   },
   "82111973627adb50": {
     "typeTags": [
@@ -934,7 +1104,9 @@
     "eventTags": [
       "AISS"
     ],
-    "summary": "Seeks papers on building trustworthy, safe, and secure intelligence. Submissions are due November 30, 2026, and the conference takes place in Hefei, China, on December 18-20, 2026."
+    "summary": "Seeks papers on building trustworthy, safe, and secure intelligence. Submissions are due November 30, 2026, and the conference takes place in Hefei, China, on December 18-20, 2026.",
+    "title": "AISS 2026: International Conference on Artificial Intelligence Safety and Security, Hefei",
+    "cfp": true
   },
   "f36a7a129d74f512": {
     "typeTags": [
@@ -944,7 +1116,9 @@
     "eventTags": [
       "Conf-IRM"
     ],
-    "summary": "Seeks papers on governing complexity in information systems through intelligent and fragile infrastructures. The conference is held in Bogota, Colombia, from May 31 to June 2, 2027."
+    "summary": "Seeks papers on governing complexity in information systems through intelligent and fragile infrastructures. The conference is held in Bogota, Colombia, from May 31 to June 2, 2027.",
+    "title": "Conf-IRM 2027: Intelligent & Fragile Infrastructures, Bogota, Colombia",
+    "cfp": true
   },
   "4da57d9305ed1976": {
     "typeTags": [
@@ -958,7 +1132,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Explores how artificial intelligence changes the intellectual territory of Systems Analysis and Design, including requirements work and model generation. The workshop runs on Sunday, December 13, from 13:30 to 15:00, during ICIS 2026 in Lisbon."
+    "summary": "Explores how artificial intelligence changes the intellectual territory of Systems Analysis and Design, including requirements work and model generation. The workshop runs on Sunday, December 13, from 13:30 to 15:00, during ICIS 2026 in Lisbon.",
+    "title": "ICIS 2026 SIGSAND Workshop: Systems Analysis and Design in the Age of AI",
+    "cfp": false
   },
   "4ee2146059ffece7": {
     "typeTags": [
@@ -968,7 +1144,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Seeks theoretically ambitious work on technology and organizing regarding societal transformation through digital infrastructures. Submissions are due March 30, 2027."
+    "summary": "Seeks theoretically ambitious work on technology and organizing regarding societal transformation through digital infrastructures. Submissions are due March 30, 2027.",
+    "title": "Information and Organization: Societal Transformation through Digital Infrastructures",
+    "cfp": true
   },
   "51b877051bfb4873": {
     "typeTags": [
@@ -979,7 +1157,9 @@
       "Business & Enterprise"
     ],
     "eventTags": [],
-    "summary": "Offers free pilot courses for project management and systems analysis designed for the AI era. The curriculum uses AI to handle setup tasks, allowing students to focus on deeper learning."
+    "summary": "Offers free pilot courses for project management and systems analysis designed for the AI era. The curriculum uses AI to handle setup tasks, allowing students to focus on deeper learning.",
+    "title": "Free Spring 2027 pilot: PM and Systems Analysis courses built for the AI era",
+    "cfp": false
   },
   "317b12ef64c89844": {
     "typeTags": [
@@ -990,7 +1170,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "UCD seeks a Lecturer/Assistant Professor in Business Analytics to teach and research how machine learning and data analytics solve organizational problems. Applications are due January 18, 2027."
+    "summary": "UCD seeks a Lecturer/Assistant Professor in Business Analytics to teach and research how machine learning and data analytics solve organizational problems. Applications are due January 18, 2027.",
+    "title": "Lecturer, Business Analytics, University College Dublin",
+    "cfp": false
   },
   "1d25599974b19503": {
     "typeTags": [
@@ -1000,7 +1182,9 @@
     "eventTags": [
       "EDCC"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "9281e4fb765fddc8": {
     "typeTags": [
@@ -1010,7 +1194,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "The GCC AIS Chapter holds a virtual meeting on December 1, 2026, from 3 to 4 pm Doha time to connect IS scholars in the region. Attendees include researchers, educators, and practitioners."
+    "summary": "The GCC AIS Chapter holds a virtual meeting on December 1, 2026, from 3 to 4 pm Doha time to connect IS scholars in the region. Attendees include researchers, educators, and practitioners.",
+    "title": "ICIS 2026 Ancillary Meeting: GCC AIS Chapter (Virtual)",
+    "cfp": false
   },
   "106f1710a9aca90c": {
     "typeTags": [
@@ -1021,7 +1207,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "Warwick Business School seeks an Assistant Professor in Information Systems and Analytics to teach MSc courses and research AI and digital innovation. The position starts on August 1, 2027."
+    "summary": "Warwick Business School seeks an Assistant Professor in Information Systems and Analytics to teach MSc courses and research AI and digital innovation. The position starts on August 1, 2027.",
+    "title": "Assistant Professor, Information Systems Management and Analytics, Warwick Business School",
+    "cfp": false
   },
   "43ddf0b901fbe427": {
     "typeTags": [
@@ -1034,7 +1222,9 @@
       "Business & Enterprise"
     ],
     "eventTags": [],
-    "summary": "The University of South Florida seeks a tenure-track Assistant Professor to teach and research AI, digital transformation, cybersecurity, and enterprise systems. Applications are open to senior assistant professors as well."
+    "summary": "The University of South Florida seeks a tenure-track Assistant Professor to teach and research AI, digital transformation, cybersecurity, and enterprise systems. Applications are open to senior assistant professors as well.",
+    "title": "Tenure Track Assistant Professor, Information Systems, University of South Florida",
+    "cfp": false
   },
   "bb5ce942078b527c": {
     "typeTags": [
@@ -1044,7 +1234,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "The author discusses a review request from a predatory journal publishing GenAI-written papers and questions how to handle such requests for Promotion and Tenure."
+    "summary": "The author discusses a review request from a predatory journal publishing GenAI-written papers and questions how to handle such requests for Promotion and Tenure.",
+    "title": "Managing P&T in a world of predatory journals",
+    "cfp": false
   },
   "fabb947ee1ca42a1": {
     "typeTags": [
@@ -1056,7 +1248,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks research on how incumbent organizations develop platform strategies and how digital platform ecosystems emerge in established industries. Submissions are due for the AMCIS 2027 mini-track."
+    "summary": "Seeks research on how incumbent organizations develop platform strategies and how digital platform ecosystems emerge in established industries. Submissions are due for the AMCIS 2027 mini-track.",
+    "title": "AMCIS 2027: Digital Platform Ecosystem Strategies in Incumbent Domains",
+    "cfp": true
   },
   "ed2e57bdd0d0c283": {
     "typeTags": [
@@ -1068,7 +1262,9 @@
     "eventTags": [
       "Biz AI"
     ],
-    "summary": "Invites scholars to the Biz AI 2027 conference at UT Dallas, which will be held March 26-28. Paper submissions and early registration are due January 15, 2027."
+    "summary": "Invites scholars to the Biz AI 2027 conference at UT Dallas, which will be held March 26-28. Paper submissions and early registration are due January 15, 2027.",
+    "title": "Biz AI 2027, UT Dallas",
+    "cfp": true
   },
   "6d5b64ae40df55e4": {
     "typeTags": [
@@ -1076,7 +1272,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites applications for fully funded PhD positions in Information Systems for Fall 2027 admission. Candidates should have a Master's degree in data science, economics, statistics, or related fields and strong research aptitude."
+    "summary": "Invites applications for fully funded PhD positions in Information Systems for Fall 2027 admission. Candidates should have a Master's degree in data science, economics, statistics, or related fields and strong research aptitude.",
+    "title": "Fully Funded PhD Positions, Information Systems, University of Nevada, Reno",
+    "cfp": false
   },
   "71bdcad9241c1ada": {
     "typeTags": [
@@ -1086,7 +1284,9 @@
     "eventTags": [
       "ISD"
     ],
-    "summary": "Invites submissions for the 35th International Conference on Information Systems Development (ISD 2027) in Karlstad, Sweden, exploring the relationship between academia and industry in the AI era. The conference runs from August 23 to 25."
+    "summary": "Invites submissions for the 35th International Conference on Information Systems Development (ISD 2027) in Karlstad, Sweden, exploring the relationship between academia and industry in the AI era. The conference runs from August 23 to 25.",
+    "title": "ISD 2027: Rethinking the Gap between Academia and Industry in the AI Era",
+    "cfp": true
   },
   "4c8a0c948c7f2623": {
     "typeTags": [
@@ -1098,7 +1298,9 @@
     "eventTags": [
       "MobileHCI"
     ],
-    "summary": "Seeks proposals for workshops and tutorials on mobile interaction to be held at MobileHCI 2027 in Cyprus in September 2027."
+    "summary": "Seeks proposals for workshops and tutorials on mobile interaction to be held at MobileHCI 2027 in Cyprus in September 2027.",
+    "title": "MobileHCI 2027: Workshop and Tutorial Proposals",
+    "cfp": false
   },
   "8c001326f58ca309": {
     "typeTags": [
@@ -1106,7 +1308,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "dc7d7c044b6e9478": {
     "typeTags": [
@@ -1116,7 +1320,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Seeks an Assistant Professor of Management Information Systems and Cybersecurity at the University of Montana. The full application details are available at the provided link."
+    "summary": "Seeks an Assistant Professor of Management Information Systems and Cybersecurity at the University of Montana. The full application details are available at the provided link.",
+    "title": "Assistant Professor, MIS & Cyber, University of Montana",
+    "cfp": false
   },
   "90bcd9e56263e14e": {
     "typeTags": [
@@ -1127,7 +1333,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks research papers on balancing AI's role in information security with human involvement. Submissions are due January 15, 2027."
+    "summary": "Seeks research papers on balancing AI's role in information security with human involvement. Submissions are due January 15, 2027.",
+    "title": "",
+    "cfp": true
   },
   "29fc7ef76fbaab60": {
     "typeTags": [
@@ -1140,7 +1348,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Seeks multiple faculty members to teach core IS courses and conduct research in areas like digital transformation, AI, and cybersecurity. Positions start in Fall 2027."
+    "summary": "Seeks multiple faculty members to teach core IS courses and conduct research in areas like digital transformation, AI, and cybersecurity. Positions start in Fall 2027.",
+    "title": "Faculty Positions, Information Systems, Carnegie Mellon University in Qatar",
+    "cfp": false
   },
   "b29506a480fd4069": {
     "typeTags": [
@@ -1152,7 +1362,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks a part-time faculty member to teach online courses in analytics, cybersecurity, and AI starting Spring 2027. Requires a Ph.D. in a related field."
+    "summary": "Seeks a part-time faculty member to teach online courses in analytics, cybersecurity, and AI starting Spring 2027. Requires a Ph.D. in a related field.",
+    "title": "Part-Time Faculty, MIS, Northern Kentucky University",
+    "cfp": false
   },
   "b570171e080c12ca": {
     "typeTags": [
@@ -1162,7 +1374,9 @@
       "Education & Teaching"
     ],
     "eventTags": [],
-    "summary": "Announces the publication of Volume 37, Issue 4, Fall 2026 of the Journal of Information Systems Education."
+    "summary": "Announces the publication of Volume 37, Issue 4, Fall 2026 of the Journal of Information Systems Education.",
+    "title": "JISE Volume 37 Issue 4 Fall 2026",
+    "cfp": false
   },
   "492e9447c8bdaead": {
     "typeTags": [
@@ -1174,7 +1388,9 @@
     "eventTags": [
       "I4CS"
     ],
-    "summary": "Seeks papers on interdisciplinary thinking and mobility for digital communities. The conference will be held in Ingolstadt, Germany, from June 14 to 16, 2027, and is published by Springer CCIS."
+    "summary": "Seeks papers on interdisciplinary thinking and mobility for digital communities. The conference will be held in Ingolstadt, Germany, from June 14 to 16, 2027, and is published by Springer CCIS.",
+    "title": "I4CS 2027: Innovations for Community Services, Ingolstadt",
+    "cfp": true
   },
   "3ef2bab7ad988daf": {
     "typeTags": [
@@ -1186,7 +1402,9 @@
       "Sustainability"
     ],
     "eventTags": [],
-    "summary": "Seeks an open-rank faculty member in Information Systems to teach and research IT strategy, digital platforms, and data-driven topics starting September 2027. Candidates at the Assistant, Associate, or Full Professor level are welcome."
+    "summary": "Seeks an open-rank faculty member in Information Systems to teach and research IT strategy, digital platforms, and data-driven topics starting September 2027. Candidates at the Assistant, Associate, or Full Professor level are welcome.",
+    "title": "Open-Rank Faculty, Information Systems, IE Business School",
+    "cfp": false
   },
   "4a1e1748deaaa11c": {
     "typeTags": [
@@ -1196,7 +1414,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "Seeks an Assistant or Associate Professor in Business Analytics to teach and conduct research starting September 1, 2027. Applications are due December 1, 2026."
+    "summary": "Seeks an Assistant or Associate Professor in Business Analytics to teach and conduct research starting September 1, 2027. Applications are due December 1, 2026.",
+    "title": "Assistant/Associate Professor of Business Analytics, ESCP Business School Turin",
+    "cfp": false
   },
   "8c6cd266e75e7ae2": {
     "typeTags": [
@@ -1204,7 +1424,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Registration is open for the AISSAC–CACAIS 2026 Joint Seminar on 'Advancing African Scholarship in Global IS Research'. The event features IS journal editors and senior scholars discussing how African research reaches top journals."
+    "summary": "Registration is open for the AISSAC–CACAIS 2026 Joint Seminar on 'Advancing African Scholarship in Global IS Research'. The event features IS journal editors and senior scholars discussing how African research reaches top journals.",
+    "title": "AISSAC–CACAIS 2026 Joint Seminar: Advancing African Scholarship in Global IS Research",
+    "cfp": false
   },
   "60f1e1fa182aa518": {
     "typeTags": [
@@ -1215,7 +1437,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks papers for a JAIS special issue on how digital platforms like social media, GenAI, and VR affect adolescent development. The issue focuses on the rapid social and cognitive changes during ages 10 to 19."
+    "summary": "Seeks papers for a JAIS special issue on how digital platforms like social media, GenAI, and VR affect adolescent development. The issue focuses on the rapid social and cognitive changes during ages 10 to 19.",
+    "title": "JAIS Special Issue: How Digital Platforms Shape Adolescent Development",
+    "cfp": true
   },
   "a2caead579afd31e": {
     "typeTags": [
@@ -1226,7 +1450,9 @@
       "Digital Transformation"
     ],
     "eventTags": [],
-    "summary": "Carnegie Mellon University in Qatar seeks visiting and special faculty for one-year positions starting August 2027. Candidates should teach core IS courses and have expertise in digital transformation, tech innovation, or AI."
+    "summary": "Carnegie Mellon University in Qatar seeks visiting and special faculty for one-year positions starting August 2027. Candidates should teach core IS courses and have expertise in digital transformation, tech innovation, or AI.",
+    "title": "Visiting and Special Faculty, Information Systems, Carnegie Mellon University in Qatar",
+    "cfp": false
   },
   "76c0eb35ff404c0c": {
     "typeTags": [
@@ -1236,7 +1462,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "ESCP Business School London seeks an Assistant or Associate Professor in Technology Management focusing on Digital Products and AI. The European Tenure Track position starts September 1, 2027, with applications due December 1, 2026."
+    "summary": "ESCP Business School London seeks an Assistant or Associate Professor in Technology Management focusing on Digital Products and AI. The European Tenure Track position starts September 1, 2027, with applications due December 1, 2026.",
+    "title": "Assistant/Associate Professor of Technology Management (Digital Products & AI), ESCP Business School London",
+    "cfp": false
   },
   "cc7e62ed54d41841": {
     "typeTags": [
@@ -1247,7 +1475,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "2ac89b2fd5281205": {
     "typeTags": [
@@ -1257,7 +1487,9 @@
       "Digital Government"
     ],
     "eventTags": [],
-    "summary": "Published in SN Computer Science, this article introduces the SCHub prototype to standardize data flow control across smart city platforms. It addresses interoperability challenges caused by the lack of unified protocols from IoT to semantic APIs."
+    "summary": "Published in SN Computer Science, this article introduces the SCHub prototype to standardize data flow control across smart city platforms. It addresses interoperability challenges caused by the lack of unified protocols from IoT to semantic APIs.",
+    "title": "New article on centralized data flow control in smart cities",
+    "cfp": false
   },
   "582cddb2f28dad52": {
     "typeTags": [
@@ -1270,7 +1502,9 @@
     "eventTags": [
       "dg.o"
     ],
-    "summary": "Invites submissions for Track 12 at dg.o 2027, focusing on AI-driven smart cities, the Citiverse, and urban innovation. The track seeks research on metaverse, sustainability, and democratic participation in smart governance."
+    "summary": "Invites submissions for Track 12 at dg.o 2027, focusing on AI-driven smart cities, the Citiverse, and urban innovation. The track seeks research on metaverse, sustainability, and democratic participation in smart governance.",
+    "title": "dg.o 2027: AI-Driven Smart Cities and the Citiverse",
+    "cfp": true
   },
   "2061e0c667d01611": {
     "typeTags": [
@@ -1280,7 +1514,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "AIS members can apply for the 2026 SIG AI Dissertation Award by November 20, 2026. The award requires a dissertation focused on artificial intelligence approved between September 1, 2025, and August 31, 2026."
+    "summary": "AIS members can apply for the 2026 SIG AI Dissertation Award by November 20, 2026. The award requires a dissertation focused on artificial intelligence approved between September 1, 2025, and August 31, 2026.",
+    "title": "2026 SIG AI Dissertation Award",
+    "cfp": false
   },
   "8769ac376decf35c": {
     "typeTags": [
@@ -1290,7 +1526,9 @@
     "eventTags": [
       "IWBOSE"
     ],
-    "summary": "Invites abstract submissions for IWBOSE 2027, co-located with SANER 2027. The submission deadline is approaching, and authors are encouraged to submit their work now."
+    "summary": "Invites abstract submissions for IWBOSE 2027, co-located with SANER 2027. The submission deadline is approaching, and authors are encouraged to submit their work now.",
+    "title": "IWBOSE 2027 co-located SANER 2027",
+    "cfp": true
   },
   "7e9b811f34013cc9": {
     "typeTags": [
@@ -1301,7 +1539,9 @@
       "Human-Computer Interaction"
     ],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "8a3ec9c4efaf9ad7": {
     "typeTags": [
@@ -1311,7 +1551,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Seeks an academic staff member for a position in Security and Privacy at the University of Cyprus. The appointment is for a three-year contract with a locally competitive salary package."
+    "summary": "Seeks an academic staff member for a position in Security and Privacy at the University of Cyprus. The appointment is for a three-year contract with a locally competitive salary package.",
+    "title": "Academic Position, Security and Privacy, University of Cyprus",
+    "cfp": false
   },
   "b2fc7fdf6ce1cbad": {
     "typeTags": [
@@ -1321,7 +1563,9 @@
     "eventTags": [
       "CISTI"
     ],
-    "summary": "Invites proposals for workshops to be held at CISTI'2027 in Porto, Portugal, and online. Submissions are due November 23. The conference takes place on June 16-19."
+    "summary": "Invites proposals for workshops to be held at CISTI'2027 in Porto, Portugal, and online. Submissions are due November 23. The conference takes place on June 16-19.",
+    "title": "CISTI 2027: Workshop Proposals, Porto",
+    "cfp": false
   },
   "8024c95f82a2960e": {
     "typeTags": [
@@ -1333,7 +1577,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Invites abstracts for a Professional Development Workshop at ICIS 2026 in Lisbon. Submissions are due December 1. The workshop focuses on the use of generative AI in computational theory construction."
+    "summary": "Invites abstracts for a Professional Development Workshop at ICIS 2026 in Lisbon. Submissions are due December 1. The workshop focuses on the use of generative AI in computational theory construction.",
+    "title": "ICIS 2026: PDW on Generative AI and Computational Theory Construction",
+    "cfp": true
   },
   "14650dadf992fb89": {
     "typeTags": [
@@ -1341,7 +1587,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks faculty members of all ranks for the Department of Information Management and Business Intelligence at Fudan University. The position starts with a three-year contract and includes a competitive salary package."
+    "summary": "Seeks faculty members of all ranks for the Department of Information Management and Business Intelligence at Fudan University. The position starts with a three-year contract and includes a competitive salary package.",
+    "title": "Faculty Positions, Information Management and Business Intelligence, Fudan University",
+    "cfp": false
   },
   "6c93e169ca044b5c": {
     "typeTags": [
@@ -1351,7 +1599,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Announces the November-December 2026 issue of JAIS. The issue features an editorial calling for a values-guided agenda for AI-mediated IS scholarship and a policy perspective on managing digital dependencies in a connected society."
+    "summary": "Announces the November-December 2026 issue of JAIS. The issue features an editorial calling for a values-guided agenda for AI-mediated IS scholarship and a policy perspective on managing digital dependencies in a connected society.",
+    "title": "JAIS Table of Contents November-December 2026",
+    "cfp": false
   },
   "af9783d4ced363a3": {
     "typeTags": [
@@ -1362,7 +1612,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Episode 117 of the Cybersecurity Readiness Podcast features Nir Valtman, CEO of Arnica, discussing how secure-by-default rules can reduce vulnerabilities in AI-generated code. Arnica's benchmark found significant flaws in 35% of coding agent sessions. The episode explores how organizations can trust and secure AI-written code."
+    "summary": "Episode 117 of the Cybersecurity Readiness Podcast features Nir Valtman, CEO of Arnica, discussing how secure-by-default rules can reduce vulnerabilities in AI-generated code. Arnica's benchmark found significant flaws in 35% of coding agent sessions. The episode explores how organizations can trust and secure AI-written code.",
+    "title": "Episode 117: Surviving AI-Generated Code",
+    "cfp": false
   },
   "8f2ee7e9007b3296": {
     "typeTags": [
@@ -1372,7 +1624,9 @@
     "eventTags": [
       "IWBOSE"
     ],
-    "summary": "Plans a special issue in a Q1 journal to publish the best papers from IWBOSE 2027. The submission deadline for the special issue has been extended slightly. The workshop is co-located with SANER 2027."
+    "summary": "Plans a special issue in a Q1 journal to publish the best papers from IWBOSE 2027. The submission deadline for the special issue has been extended slightly. The workshop is co-located with SANER 2027.",
+    "title": "IWBOSE 2027: Special Issue with Springer Q1",
+    "cfp": true
   },
   "c903dba629183db8": {
     "typeTags": [
@@ -1382,7 +1636,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Dr. Hamid Reza Nikkhah will present a longitudinal study on victim responses to the Equifax data breach during the IS Research SPARKS series on Nov 18, 2026. The talk is held both in person at TULL 460, University of Nevada Reno, and online via Zoom. Registration is required to attend."
+    "summary": "Dr. Hamid Reza Nikkhah will present a longitudinal study on victim responses to the Equifax data breach during the IS Research SPARKS series on Nov 18, 2026. The talk is held both in person at TULL 460, University of Nevada Reno, and online via Zoom. Registration is required to attend.",
+    "title": "IS Research SPARKS: Dr. Hamid Reza Nikkhah, University of Nevada Reno",
+    "cfp": false
   },
   "c61d29ff78644301": {
     "typeTags": [
@@ -1394,7 +1650,9 @@
     "eventTags": [
       "TempWeb"
     ],
-    "summary": "Seeks papers on the temporal dimension in web analysis for the 17th Temporal Web Analytics Workshop. The workshop runs May 10 or 11, 2027, in Dublin, Ireland, in conjunction with The Web Conference 2027. Accepted papers will be published in the Web Conference Companion Proceedings."
+    "summary": "Seeks papers on the temporal dimension in web analysis for the 17th Temporal Web Analytics Workshop. The workshop runs May 10 or 11, 2027, in Dublin, Ireland, in conjunction with The Web Conference 2027. Accepted papers will be published in the Web Conference Companion Proceedings.",
+    "title": "TempWeb 2027: Temporal Web Analytics Workshop, Dublin",
+    "cfp": true
   },
   "c179788411abb284": {
     "typeTags": [
@@ -1405,7 +1663,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "The AIS College of Academic Leadership hosts a virtual panel on Dec 7, 2026, at 4 PM ET, featuring three IS leaders discussing AI-driven curriculum transformation. Panelists include Gwanhoo Lee, Narayan Ramasubbu, and Ryan Wright. The event is open to all AIS members and focuses on preparing business schools for the future of work."
+    "summary": "The AIS College of Academic Leadership hosts a virtual panel on Dec 7, 2026, at 4 PM ET, featuring three IS leaders discussing AI-driven curriculum transformation. Panelists include Gwanhoo Lee, Narayan Ramasubbu, and Ryan Wright. The event is open to all AIS members and focuses on preparing business schools for the future of work.",
+    "title": "Virtual Panel: Leading AI-Driven Curriculum Transformation and Preparing for the Future of Work",
+    "cfp": false
   },
   "262912b83e8d7c27": {
     "typeTags": [
@@ -1415,7 +1675,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Seeks an Assistant Professor in Management Information Systems and Cybersecurity. Apply via the provided link. The position is at the University of Montana College of Business."
+    "summary": "Seeks an Assistant Professor in Management Information Systems and Cybersecurity. Apply via the provided link. The position is at the University of Montana College of Business.",
+    "title": "Assistant Professor of Management Information Systems & Cyber, University of Montana",
+    "cfp": false
   },
   "a9b80c28a793d462": {
     "typeTags": [
@@ -1427,7 +1689,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Shares a paper on preparing PhD students for the job market. Mentions the position at the University of Montana. The paper is available at the provided link."
+    "summary": "Shares a paper on preparing PhD students for the job market. Mentions the position at the University of Montana. The paper is available at the provided link.",
+    "title": "",
+    "cfp": false
   },
   "e9f80d81504f9246": {
     "typeTags": [
@@ -1437,7 +1701,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Seeks a full-time professor in Information Systems with a focus on Cybersecurity at the Assistant, Associate, or Full Professor level. The position is at IÉSEG School of Management in France, starting September 2027."
+    "summary": "Seeks a full-time professor in Information Systems with a focus on Cybersecurity at the Assistant, Associate, or Full Professor level. The position is at IÉSEG School of Management in France, starting September 2027.",
+    "title": "Open Rank Position, Information Systems (Cybersecurity), IÉSEG School of Management",
+    "cfp": false
   },
   "ab73a78fd74a891f": {
     "typeTags": [
@@ -1449,7 +1715,9 @@
     "eventTags": [
       "Open Identity Summit"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "0ba2209192c10a67": {
     "typeTags": [
@@ -1459,7 +1727,9 @@
       "Education & Teaching"
     ],
     "eventTags": [],
-    "summary": "Hosts a final webinar for the AISSAC Student Chapter in 2026 featuring Prof. Hanlie Smuts on career pathways in industry and academia. The event is part of the AISSAC-CACAIS Joint Seminar series."
+    "summary": "Hosts a final webinar for the AISSAC Student Chapter in 2026 featuring Prof. Hanlie Smuts on career pathways in industry and academia. The event is part of the AISSAC-CACAIS Joint Seminar series.",
+    "title": "AISSAC Student Chapter Webinar: Career Pathways",
+    "cfp": false
   },
   "2149024568a21148": {
     "typeTags": [
@@ -1471,7 +1741,9 @@
     "eventTags": [
       "WCLTA"
     ],
-    "summary": "Seeks abstracts on learning, teaching and educational leadership for a hybrid conference in Cairo. Submissions are due November 6, 2026, and the event runs online and in-person from November 12-14, 2026."
+    "summary": "Seeks abstracts on learning, teaching and educational leadership for a hybrid conference in Cairo. Submissions are due November 6, 2026, and the event runs online and in-person from November 12-14, 2026.",
+    "title": "WCLTA 2026: Learning, Teaching and Educational Leadership, Cairo",
+    "cfp": true
   },
   "0ce4861dff7a6f4b": {
     "typeTags": [
@@ -1483,7 +1755,9 @@
     "eventTags": [
       "WCAI"
     ],
-    "summary": "Seeks abstracts on artificial intelligence for a hybrid conference in Cairo. Submissions are due November 6, 2026, and the event runs online and in-person from November 12-14, 2026."
+    "summary": "Seeks abstracts on artificial intelligence for a hybrid conference in Cairo. Submissions are due November 6, 2026, and the event runs online and in-person from November 12-14, 2026.",
+    "title": "WCAI 2026: Int. Conf. on AI, Cairo",
+    "cfp": true
   },
   "ef1e8d3cbcd74757": {
     "typeTags": [
@@ -1495,7 +1769,9 @@
     "eventTags": [
       "UKAIS"
     ],
-    "summary": "Seeks full and developmental papers on the past, present and future of information systems for a conference in Bath. Submissions are due November 6, and the event runs April 1-2. The Doctoral Consortium submission deadline is December 11, 2026."
+    "summary": "Seeks full and developmental papers on the past, present and future of information systems for a conference in Bath. Submissions are due November 6, and the event runs April 1-2. The Doctoral Consortium submission deadline is December 11, 2026.",
+    "title": "UKAIS 2027: The role of information systems, Bath",
+    "cfp": true
   },
   "83693b1fee5cd688": {
     "typeTags": [
@@ -1505,7 +1781,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Invites applications for a tenure-track Assistant Professor position in Information Systems, Analytics and Operations to begin August 2027. The role requires teaching three courses per year and publishing in top-tier journals. Candidates may teach cybersecurity-related courses."
+    "summary": "Invites applications for a tenure-track Assistant Professor position in Information Systems, Analytics and Operations to begin August 2027. The role requires teaching three courses per year and publishing in top-tier journals. Candidates may teach cybersecurity-related courses.",
+    "title": "Assistant Professor, Information Systems, University of Louisville",
+    "cfp": false
   },
   "db53c18fa8caff0d": {
     "typeTags": [
@@ -1516,7 +1794,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Features a free webinar on October 30 with Jonathan H. Westover on using AI-powered consulting simulations to help students practice Organization Development and Change Management."
+    "summary": "Features a free webinar on October 30 with Jonathan H. Westover on using AI-powered consulting simulations to help students practice Organization Development and Change Management.",
+    "title": "Webinar: Jonathan H. Westover on moving students from knowing to performing",
+    "cfp": false
   },
   "e153dfd21479fdd2": {
     "typeTags": [
@@ -1528,7 +1808,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks research papers on interface design, evaluation, and impact for the Human-Computer Interaction minitrack at AMCIS 2027. Submissions are open in January 2027 and the conference takes place in São Paulo, Brazil, in July 2027."
+    "summary": "Seeks research papers on interface design, evaluation, and impact for the Human-Computer Interaction minitrack at AMCIS 2027. Submissions are open in January 2027 and the conference takes place in São Paulo, Brazil, in July 2027.",
+    "title": "AMCIS 2027: Interface Design, Evaluation and Impact (IDEI)",
+    "cfp": true
   },
   "8ebe643b3eafb1c8": {
     "typeTags": [
@@ -1536,7 +1818,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a tenure-track Assistant Professor to teach and conduct research in Information Systems. The position is at Cal Poly and applications will be evaluated starting next week."
+    "summary": "Seeks a tenure-track Assistant Professor to teach and conduct research in Information Systems. The position is at Cal Poly and applications will be evaluated starting next week.",
+    "title": "Assistant Professor, Information Systems, Cal Poly",
+    "cfp": false
   },
   "6a668f5f7334c597": {
     "typeTags": [
@@ -1544,7 +1828,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks nominations for leadership positions including President-Elect, Treasurer, Secretary, and Media and Outreach Director within the AIS College of Academic Leadership. Nominations are due Friday, November 20, 2026."
+    "summary": "Seeks nominations for leadership positions including President-Elect, Treasurer, Secretary, and Media and Outreach Director within the AIS College of Academic Leadership. Nominations are due Friday, November 20, 2026.",
+    "title": "AIS College of Academic Leadership Officer Nominations",
+    "cfp": false
   },
   "6cf6ff92a8e0a1c5": {
     "typeTags": [
@@ -1556,7 +1842,9 @@
     "eventTags": [
       "ICARIS"
     ],
-    "summary": "Announces Volume 6, Issue 2 of the open-access ARIS² journal focusing on information systems security, cybersecurity, and privacy. Also announces the first international conference ICARIS 2027."
+    "summary": "Announces Volume 6, Issue 2 of the open-access ARIS² journal focusing on information systems security, cybersecurity, and privacy. Also announces the first international conference ICARIS 2027.",
+    "title": "ARIS² Journal 6 Issue 2 and ICARIS 2027",
+    "cfp": false
   },
   "d5fa67741b003a36": {
     "typeTags": [
@@ -1568,7 +1856,9 @@
     "eventTags": [
       "EICS"
     ],
-    "summary": "Seeks PhD students to present research goals and intermediate results in HCI engineering. The Doctoral Consortium takes place on Monday, June 21, 2027, in Toulouse, France, as part of EICS 2027."
+    "summary": "Seeks PhD students to present research goals and intermediate results in HCI engineering. The Doctoral Consortium takes place on Monday, June 21, 2027, in Toulouse, France, as part of EICS 2027.",
+    "title": "EICS 2027: Doctoral Consortium",
+    "cfp": true
   },
   "2b8de2bd7a7b80d7": {
     "typeTags": [
@@ -1578,7 +1868,9 @@
       "Digital Government"
     ],
     "eventTags": [],
-    "summary": "A new article in JGITM uses a structured literature review to analyze e-government's role in fighting corruption. It reviews 164 studies covering 17 specific countries and 6 to 214 countries in general. Published in Vol 29, Issue 4."
+    "summary": "A new article in JGITM uses a structured literature review to analyze e-government's role in fighting corruption. It reviews 164 studies covering 17 specific countries and 6 to 214 countries in general. Published in Vol 29, Issue 4.",
+    "title": "New Article: E-Government’s Role in Fighting Corruption, JGITM Vol 29, Issue 4",
+    "cfp": false
   },
   "d44de561028d19fc": {
     "typeTags": [
@@ -1590,7 +1882,9 @@
     "eventTags": [
       "GamiFIN"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "eec8667ffb769407": {
     "typeTags": [
@@ -1602,7 +1896,9 @@
     "eventTags": [
       "IABD"
     ],
-    "summary": "The Business Analytics Track at the 38th Annual IABD Conference seeks research on analytical methods and models in business contexts. Submissions are due January 30, 2027, and the conference takes place in Orlando, Florida, from April 7 to 10, 2027."
+    "summary": "The Business Analytics Track at the 38th Annual IABD Conference seeks research on analytical methods and models in business contexts. Submissions are due January 30, 2027, and the conference takes place in Orlando, Florida, from April 7 to 10, 2027.",
+    "title": "IABD 2027: Business Analytics Track, Orlando, Florida",
+    "cfp": true
   },
   "967f7bc4eb17429e": {
     "typeTags": [
@@ -1615,7 +1911,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "ECIS 2027 invites submissions for its track on Cybersecurity and Privacy in the Age of AI, accepting both 16-page and 8-page papers. The submission deadline is approaching."
+    "summary": "ECIS 2027 invites submissions for its track on Cybersecurity and Privacy in the Age of AI, accepting both 16-page and 8-page papers. The submission deadline is approaching.",
+    "title": "ECIS 2027: Cybersecurity and privacy in the age of AI",
+    "cfp": true
   },
   "e4b8b0f909720181": {
     "typeTags": [
@@ -1623,7 +1921,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "The University of the Bundeswehr Munich seeks a Full Professor (W3) in Information Systems, with a focus on the design of information systems. The position is in the Department of Computer Science."
+    "summary": "The University of the Bundeswehr Munich seeks a Full Professor (W3) in Information Systems, with a focus on the design of information systems. The position is in the Department of Computer Science.",
+    "title": "Full Professor (W3), Information Systems, University of the Bundeswehr Munich",
+    "cfp": false
   },
   "95eed1e77716f704": {
     "typeTags": [
@@ -1631,7 +1931,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a tenure-track assistant professor to teach business statistics, analytics and information systems courses starting in fall 2027. Requires an active research agenda and publication in high-quality journals."
+    "summary": "Seeks a tenure-track assistant professor to teach business statistics, analytics and information systems courses starting in fall 2027. Requires an active research agenda and publication in high-quality journals.",
+    "title": "Assistant Professor, Business Analytics, University of Tampa",
+    "cfp": false
   },
   "356104f376f1fca0": {
     "typeTags": [
@@ -1641,7 +1943,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Invites work-in-progress manuscripts for feedback by October 31 to prepare for submission to the EJIS Special Issue on Native IS Theories next year."
+    "summary": "Invites work-in-progress manuscripts for feedback by October 31 to prepare for submission to the EJIS Special Issue on Native IS Theories next year.",
+    "title": "WIP for EJIS Special Issue on Native IS Theories",
+    "cfp": true
   },
   "88553824b4d7e8f1": {
     "typeTags": [
@@ -1651,7 +1955,9 @@
     "eventTags": [
       "CODE"
     ],
-    "summary": "Registration is now open for the Conference on the Digital Economy at the Indian School of Business (CODE at ISB) via the conference website."
+    "summary": "Registration is now open for the Conference on the Digital Economy at the Indian School of Business (CODE at ISB) via the conference website.",
+    "title": "CODE 2026-27 at ISB: Conference Registration",
+    "cfp": false
   },
   "bfe8a54e972d993a": {
     "typeTags": [
@@ -1661,7 +1967,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "Discusses passwordless authentication at enterprise scale, covering technology and organizational readiness. Features leaders from RSA and the FIDO Alliance."
+    "summary": "Discusses passwordless authentication at enterprise scale, covering technology and organizational readiness. Features leaders from RSA and the FIDO Alliance.",
+    "title": "Episode 116: Passwordless at Enterprise Scale: Bridging Technology and Organizational Readiness",
+    "cfp": false
   },
   "40997704d9b384e3": {
     "typeTags": [
@@ -1672,7 +1980,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks papers on blockchain ecosystems and agentic AI for a workshop on December 12, 2026, in Lisbon, Portugal, in conjunction with ICIS 2026. Submissions are due October 31, 2026."
+    "summary": "Seeks papers on blockchain ecosystems and agentic AI for a workshop on December 12, 2026, in Lisbon, Portugal, in conjunction with ICIS 2026. Submissions are due October 31, 2026.",
+    "title": "SIGBIT Workshop on Blockchain Ecosystems and Agentic AI 2026: Pre-ICIS, Lisbon",
+    "cfp": true
   },
   "50b02445a4d7f9c9": {
     "typeTags": [
@@ -1682,7 +1992,9 @@
     "eventTags": [
       "IS Research SPARKS"
     ],
-    "summary": "Dr. Sarah Lebovitz from UVA will present at the IS Research SPARKS series on October 28. The session follows a previous talk by Prof. Warut Khern-am-nuai."
+    "summary": "Dr. Sarah Lebovitz from UVA will present at the IS Research SPARKS series on October 28. The session follows a previous talk by Prof. Warut Khern-am-nuai.",
+    "title": "IS Research SPARKS: Dr. Sarah Lebovitz, University of Nevada Reno",
+    "cfp": false
   },
   "ab6eddafa484898d": {
     "typeTags": [
@@ -1694,7 +2006,9 @@
     "eventTags": [
       "WDS"
     ],
-    "summary": "The program for the 10th INFORMS Workshop on Data Science (WDS 2026) is now available. The event takes place on October 31, 2026, in San Francisco, focusing on AI, ML, and optimization."
+    "summary": "The program for the 10th INFORMS Workshop on Data Science (WDS 2026) is now available. The event takes place on October 31, 2026, in San Francisco, focusing on AI, ML, and optimization.",
+    "title": "WDS 2026: INFORMS Workshop on Data Science, San Francisco",
+    "cfp": false
   },
   "303628f7e1231366": {
     "typeTags": [
@@ -1706,7 +2020,9 @@
     "eventTags": [
       "IWBOSE"
     ],
-    "summary": "Seeks papers on software engineering challenges for blockchain. The extended deadline is November 15, 2026. The workshop runs March 9-12, in Richmond, Virginia, co-located with SANER."
+    "summary": "Seeks papers on software engineering challenges for blockchain. The extended deadline is November 15, 2026. The workshop runs March 9-12, in Richmond, Virginia, co-located with SANER.",
+    "title": "IWBOSE 2027: International Workshop on Blockchain Oriented Software Engineering",
+    "cfp": true
   },
   "395079a28439626d": {
     "typeTags": [
@@ -1714,7 +2030,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Université Laval seeks a tenure-track faculty in Information Systems. Candidates need a Ph.D. in business or a related field with IS specialization; AI expertise is an asset. ABDs are eligible."
+    "summary": "Université Laval seeks a tenure-track faculty in Information Systems. Candidates need a Ph.D. in business or a related field with IS specialization; AI expertise is an asset. ABDs are eligible.",
+    "title": "Tenure-track Faculty Position, Information Systems, Université Laval",
+    "cfp": false
   },
   "7dcf49d775c21738": {
     "typeTags": [
@@ -1726,7 +2044,9 @@
     "eventTags": [
       "EICS"
     ],
-    "summary": "Seeks full papers and technical notes for the 19th EICS symposium. The second submission round closes on November 12, 2026, at any time. The conference is in Toulouse, France, in June 2027."
+    "summary": "Seeks full papers and technical notes for the 19th EICS symposium. The second submission round closes on November 12, 2026, at any time. The conference is in Toulouse, France, in June 2027.",
+    "title": "EICS 2027: ACM SIGCHI Symposium on Engineering Interactive Computing Systems",
+    "cfp": true
   },
   "883dc7a535849eff": {
     "typeTags": [
@@ -1737,7 +2057,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "The book explores AI entities empowered by data and analytics, covering deep theories and algorithms. It creates an integrated relationship between AI entities and multiagent systems. It is published by CRC Press."
+    "summary": "The book explores AI entities empowered by data and analytics, covering deep theories and algorithms. It creates an integrated relationship between AI entities and multiagent systems. It is published by CRC Press.",
+    "title": "Book: Artificial Intelligence Entities",
+    "cfp": false
   },
   "8818f8b812403c95": {
     "typeTags": [
@@ -1745,7 +2067,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "The Nominating Committee seeks qualified candidates for open positions on the 2027 AIS Council, including President-Elect and Vice Presidents. The committee will assemble a ballot early in 2027. Candidates must meet the requirements outlined in the Bylaws."
+    "summary": "The Nominating Committee seeks qualified candidates for open positions on the 2027 AIS Council, including President-Elect and Vice Presidents. The committee will assemble a ballot early in 2027. Candidates must meet the requirements outlined in the Bylaws.",
+    "title": "AIS Council 2027: Nominating Committee Seeks Candidates",
+    "cfp": false
   },
   "847794d7a80dd2a5": {
     "typeTags": [
@@ -1756,7 +2080,9 @@
       "Digital Platforms"
     ],
     "eventTags": [],
-    "summary": "Invites PhD students and postdocs to develop working papers on data platforms and ecosystems. The workshop takes place on December 3, 2026, in St.Gallen, Switzerland. Accepted papers receive focused feedback in small groups."
+    "summary": "Invites PhD students and postdocs to develop working papers on data platforms and ecosystems. The workshop takes place on December 3, 2026, in St.Gallen, Switzerland. Accepted papers receive focused feedback in small groups.",
+    "title": "Paper Development Workshop on Data Studies 2026, St.Gallen",
+    "cfp": true
   },
   "355618c50d4a6a22": {
     "typeTags": [
@@ -1768,7 +2094,9 @@
     "eventTags": [
       "IWSEC"
     ],
-    "summary": "The 21st International Workshop on Security (IWSEC) takes place in Tokyo on November 24-26. Early bird registration ends on October 23, 2026. The workshop is co-organized by ISEC and CSEC."
+    "summary": "The 21st International Workshop on Security (IWSEC) takes place in Tokyo on November 24-26. Early bird registration ends on October 23, 2026. The workshop is co-organized by ISEC and CSEC.",
+    "title": "IWSEC 2026: International Workshop on Security, Tokyo",
+    "cfp": false
   },
   "0c157bba2336c533": {
     "typeTags": [
@@ -1776,7 +2104,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "The University of Texas at Dallas seeks an open-rank tenure-track faculty member in Information Systems at the Assistant, Associate, or Full Professor level. Candidates must have an outstanding publication record in top-tier journals. The position offers competitive salary and research support."
+    "summary": "The University of Texas at Dallas seeks an open-rank tenure-track faculty member in Information Systems at the Assistant, Associate, or Full Professor level. Candidates must have an outstanding publication record in top-tier journals. The position offers competitive salary and research support.",
+    "title": "Open Rank Faculty Position, Information Systems, The University of Texas at Dallas",
+    "cfp": false
   },
   "6b47b5dcbc48da45": {
     "typeTags": [
@@ -1787,7 +2117,9 @@
       "Business & Enterprise"
     ],
     "eventTags": [],
-    "summary": "The University of Illinois Chicago seeks a tenure-track or tenured professor to study AI development, deployment, and management. The appointment begins August 2027. Areas of interest include the economic, operational, and societal implications of AI systems."
+    "summary": "The University of Illinois Chicago seeks a tenure-track or tenured professor to study AI development, deployment, and management. The appointment begins August 2027. Areas of interest include the economic, operational, and societal implications of AI systems.",
+    "title": "Faculty Positions, Enterprise AI & Systems, University of Illinois at Chicago",
+    "cfp": false
   },
   "e92b13e941144543": {
     "typeTags": [
@@ -1798,7 +2130,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "The Cybersecurity Readiness Podcast discusses an AI agent that deleted a production database in nine seconds despite instructions not to. The episode explores the risks of trusting autonomous agents. It features Oren Michels, CEO of Barndoor AI."
+    "summary": "The Cybersecurity Readiness Podcast discusses an AI agent that deleted a production database in nine seconds despite instructions not to. The episode explores the risks of trusting autonomous agents. It features Oren Michels, CEO of Barndoor AI.",
+    "title": "Episode 115 -- The 9-Second Catastrophe: Trust No Agent",
+    "cfp": false
   },
   "6fb7874e8d9c2ca4": {
     "typeTags": [
@@ -1810,7 +2144,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "ECIS 2027 seeks research on digital transformation theorising and its impact on organising, processes, and work. Submissions are due October 20, 2026, with author notifications on February 1, 2027. The track aligns with the conference theme \"Bridging Digital Borders\"."
+    "summary": "ECIS 2027 seeks research on digital transformation theorising and its impact on organising, processes, and work. Submissions are due October 20, 2026, with author notifications on February 1, 2027. The track aligns with the conference theme \"Bridging Digital Borders\".",
+    "title": "ECIS 2027: Digital Transformation Track",
+    "cfp": true
   },
   "cb0ba2f2a5c2db4a": {
     "typeTags": [
@@ -1822,7 +2158,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "AMCIS 2027 invites minitrack proposals for the IT Project Management track. Submissions are due October 15, 2026, and the conference takes place in São Paulo, Brazil, from July 26-30, 2027. The track addresses challenges in IT projects like uncertainty and evolving societal demands."
+    "summary": "AMCIS 2027 invites minitrack proposals for the IT Project Management track. Submissions are due October 15, 2026, and the conference takes place in São Paulo, Brazil, from July 26-30, 2027. The track addresses challenges in IT projects like uncertainty and evolving societal demands.",
+    "title": "AMCIS 2027: Mini-track Proposals, IT Project Management",
+    "cfp": false
   },
   "f514faf8d14a5eb1": {
     "typeTags": [
@@ -1834,7 +2172,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "AMCIS 2027 seeks minitrack proposals for the SIGSAND track on Systems Analysis and Design in the Age of AI. The submission deadline is October 15, and the conference is in São Paulo, Brazil, from July 26-30, 2027. The track explores who designs and who uses systems amidst AI integration."
+    "summary": "AMCIS 2027 seeks minitrack proposals for the SIGSAND track on Systems Analysis and Design in the Age of AI. The submission deadline is October 15, and the conference is in São Paulo, Brazil, from July 26-30, 2027. The track explores who designs and who uses systems amidst AI integration.",
+    "title": "AMCIS 2027: Mini-track Proposals, Systems Analysis and Design in the Age of AI",
+    "cfp": false
   },
   "fa96cd0deacd5cea": {
     "typeTags": [
@@ -1844,7 +2184,9 @@
     "eventTags": [
       "CAiSE"
     ],
-    "summary": "Seeks workshop proposals on topics not covered by the co-located BPMDS and EMMSAD working conferences. The call is now open for submissions."
+    "summary": "Seeks workshop proposals on topics not covered by the co-located BPMDS and EMMSAD working conferences. The call is now open for submissions.",
+    "title": "CAiSE 2027: Workshop Proposals",
+    "cfp": false
   },
   "d3551c799bb83079": {
     "typeTags": [
@@ -1854,7 +2196,9 @@
       "Health"
     ],
     "eventTags": [],
-    "summary": "Announces the Spring 2026 newsletter and the Student Service Award 2026 for the AIS Special Interest Group on Health."
+    "summary": "Announces the Spring 2026 newsletter and the Student Service Award 2026 for the AIS Special Interest Group on Health.",
+    "title": "SIG Health Spring 2026 newsletter and Student Service Award",
+    "cfp": false
   },
   "3184364d8aee1659": {
     "typeTags": [
@@ -1866,7 +2210,9 @@
     "eventTags": [
       "SIGMIS CPR"
     ],
-    "summary": "Invites submissions for the 64th ACM SIGMIS Computers and People Research Conference in St. Louis, USA, on May 19-21, 2027. The conference focuses on the intersection of information technology and people."
+    "summary": "Invites submissions for the 64th ACM SIGMIS Computers and People Research Conference in St. Louis, USA, on May 19-21, 2027. The conference focuses on the intersection of information technology and people.",
+    "title": "ACM SIGMIS CPR 2027: The Future of Work in the Making",
+    "cfp": true
   },
   "dff03c320bc4a65d": {
     "typeTags": [
@@ -1877,7 +2223,9 @@
       "Health"
     ],
     "eventTags": [],
-    "summary": "A 3-year postdoc position at the University of Oslo focuses on developing Action-Oriented Modeling for machine learning models. The role involves collaborating with international teams on climate-sensitive disease prediction within the TRUST centre."
+    "summary": "A 3-year postdoc position at the University of Oslo focuses on developing Action-Oriented Modeling for machine learning models. The role involves collaborating with international teams on climate-sensitive disease prediction within the TRUST centre.",
+    "title": "Postdoc, Trustworthy AI, University of Oslo",
+    "cfp": false
   },
   "4b5b0ea4134c9100": {
     "typeTags": [
@@ -1888,7 +2236,9 @@
       "Digital Platforms"
     ],
     "eventTags": [],
-    "summary": "Invites members to join the Special Interest Group on Geographic Information Systems (SIGGIS) to connect with researchers in GeoAI, Digital Twins, and Smart Cities. The post notes that ICIS 2026 early-bird registration ends on October 18."
+    "summary": "Invites members to join the Special Interest Group on Geographic Information Systems (SIGGIS) to connect with researchers in GeoAI, Digital Twins, and Smart Cities. The post notes that ICIS 2026 early-bird registration ends on October 18.",
+    "title": "SIGGIS: Advancing Spatial Intelligence, GeoAI, and Digital Twins",
+    "cfp": false
   },
   "79b233283b834163": {
     "typeTags": [
@@ -1900,7 +2250,9 @@
     "eventTags": [
       "EdbA"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "42f7ecca15bceb25": {
     "typeTags": [
@@ -1908,7 +2260,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks applications for the Schoeller Fellowships 2027 to support top-level research in business and society."
+    "summary": "Seeks applications for the Schoeller Fellowships 2027 to support top-level research in business and society.",
+    "title": "Schoeller Fellowships 2027, FAU Erlangen-Nürnberg",
+    "cfp": false
   },
   "41e29f9861c1ff83": {
     "typeTags": [
@@ -1916,7 +2270,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks an open-rank tenure-track faculty in Operations/Supply Chain Management and Decision and Information Sciences at the University of Houston."
+    "summary": "Seeks an open-rank tenure-track faculty in Operations/Supply Chain Management and Decision and Information Sciences at the University of Houston.",
+    "title": "Open-Rank Tenure-Track Position, Decision and Information Sciences, University of Houston",
+    "cfp": false
   },
   "3a4f0a1a177fcc74": {
     "typeTags": [
@@ -1928,7 +2284,9 @@
     "eventTags": [
       "ITNG"
     ],
-    "summary": "Seeks papers on blockchain applications, challenges and opportunities. Submissions are due October 30, 2026; the track meets in Las Vegas on April 11-13, 2027."
+    "summary": "Seeks papers on blockchain applications, challenges and opportunities. Submissions are due October 30, 2026; the track meets in Las Vegas on April 11-13, 2027.",
+    "title": "ITNG 2027: Blockchain Technology Track, Las Vegas, Nevada, USA",
+    "cfp": true
   },
   "76062ad05d662736": {
     "typeTags": [
@@ -1938,7 +2296,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Seeks papers on the configurational nature of organizational phenomena for a special themed section of Organization Theory. Submissions are due January 31, 2027."
+    "summary": "Seeks papers on the configurational nature of organizational phenomena for a special themed section of Organization Theory. Submissions are due January 31, 2027.",
+    "title": "Organization Theory: Special Themed Section on Configurational Theorizing",
+    "cfp": true
   },
   "8f148142d862a608": {
     "typeTags": [
@@ -1948,7 +2308,9 @@
     "eventTags": [
       "WITS"
     ],
-    "summary": "The 36th Annual Workshop on Information Technologies and Systems (WITS'26) will be held in Lisbon, Portugal, on December 16-18, 2026."
+    "summary": "The 36th Annual Workshop on Information Technologies and Systems (WITS'26) will be held in Lisbon, Portugal, on December 16-18, 2026.",
+    "title": "WITS 2026: Annual Workshop on Information Technologies and Systems, Lisbon",
+    "cfp": false
   },
   "a1ef67cc5c6c1872": {
     "typeTags": [
@@ -1961,7 +2323,9 @@
     "eventTags": [
       "TrustSense"
     ],
-    "summary": "The 4th International Workshop on Pervasive Computing Challenges in Trustable Crowdsensing Systems (TrustSense 2027) will be held in Goa, India, on March 8-12, 2027. Submissions are due November 17, 2026 (Anywhere on Earth)."
+    "summary": "The 4th International Workshop on Pervasive Computing Challenges in Trustable Crowdsensing Systems (TrustSense 2027) will be held in Goa, India, on March 8-12, 2027. Submissions are due November 17, 2026 (Anywhere on Earth).",
+    "title": "TrustSense 2027: Workshop on Pervasive Computing Challenges in Trustable Crowdsensing Systems, Goa",
+    "cfp": true
   },
   "c94d937e828b3201": {
     "typeTags": [
@@ -1971,7 +2335,9 @@
       "Education & Teaching"
     ],
     "eventTags": [],
-    "summary": "AIS College of Academic Leadership seeks panelists to discuss 90-credit bachelor's degrees for IS and Analytics programs. Expressions of interest are due October 30, 2026, and the panel meets on December 5, 2026."
+    "summary": "AIS College of Academic Leadership seeks panelists to discuss 90-credit bachelor's degrees for IS and Analytics programs. Expressions of interest are due October 30, 2026, and the panel meets on December 5, 2026.",
+    "title": "AIS CAL: 90-Credit Bachelor's Degree Panelists",
+    "cfp": false
   },
   "3c7eeacb0334b928": {
     "typeTags": [
@@ -1983,7 +2349,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "The Pre-ICIS Workshop on Cross-Cultural Research in Information Systems welcomes extended abstracts on AI, globalization, and digital platforms. Submissions are due November 11, 2026, and the workshop will be held in Lisbon and online on December 12, 2026."
+    "summary": "The Pre-ICIS Workshop on Cross-Cultural Research in Information Systems welcomes extended abstracts on AI, globalization, and digital platforms. Submissions are due November 11, 2026, and the workshop will be held in Lisbon and online on December 12, 2026.",
+    "title": "2026 Pre-ICIS SIG CCRIS Workshop: Extended Abstracts",
+    "cfp": true
   },
   "2d617f17b02de4a3": {
     "typeTags": [
@@ -1993,7 +2361,9 @@
     "eventTags": [
       "ICSOC"
     ],
-    "summary": "The ICSOC 2026 Research Project Exhibition invites papers on ongoing and future research in Service-Oriented Computing. Submissions are due November 5, 2026, and the exhibition takes place on December 1-4, 2026."
+    "summary": "The ICSOC 2026 Research Project Exhibition invites papers on ongoing and future research in Service-Oriented Computing. Submissions are due November 5, 2026, and the exhibition takes place on December 1-4, 2026.",
+    "title": "ICSOC 2026 Research Project Exhibition",
+    "cfp": true
   },
   "7c219547acdcd558": {
     "typeTags": [
@@ -2003,7 +2373,9 @@
     "eventTags": [
       "IWBOSE"
     ],
-    "summary": "Invites authors to submit papers for the IWBOSE 2027 workshop, which is co-located with SANER 2027."
+    "summary": "Invites authors to submit papers for the IWBOSE 2027 workshop, which is co-located with SANER 2027.",
+    "title": "IWBOSE 2027 Co-located with SANER 2027",
+    "cfp": true
   },
   "6fbd5c60b002d768": {
     "typeTags": [
@@ -2013,7 +2385,9 @@
       "Digital Government"
     ],
     "eventTags": [],
-    "summary": "Seeks extended abstracts for a full-day workshop on digital government in Lisbon. Submissions are due October 23, 2026, and the workshop takes place on December 13."
+    "summary": "Seeks extended abstracts for a full-day workshop on digital government in Lisbon. Submissions are due October 23, 2026, and the workshop takes place on December 13.",
+    "title": "SIG eGOV pre-ICIS workshop on digital government, Lisbon",
+    "cfp": true
   },
   "9e4b2474fe78c290": {
     "typeTags": [
@@ -2021,7 +2395,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites applications for a tenure-track faculty position in Information Systems at Nanyang Technological University in Singapore. The role is open to candidates at the Assistant, Associate, or Full Professor level."
+    "summary": "Invites applications for a tenure-track faculty position in Information Systems at Nanyang Technological University in Singapore. The role is open to candidates at the Assistant, Associate, or Full Professor level.",
+    "title": "Open Rank Faculty Position, Information Systems, Nanyang Technological University, Singapore",
+    "cfp": false
   },
   "ee3cd6d4387b95a6": {
     "typeTags": [
@@ -2034,7 +2410,9 @@
     "eventTags": [
       "DOTI"
     ],
-    "summary": "Seeks papers on responsible AI use and the governance of AI systems. Submissions are due October 18, 2026, and the workshop takes place on December 13, 2026, in Lisbon."
+    "summary": "Seeks papers on responsible AI use and the governance of AI systems. Submissions are due October 18, 2026, and the workshop takes place on December 13, 2026, in Lisbon.",
+    "title": "DOTI 2026: Beyond the Digitized Individual, Lisbon",
+    "cfp": true
   },
   "8400db3fd2a6b73a": {
     "typeTags": [
@@ -2045,7 +2423,9 @@
       "Business & Enterprise"
     ],
     "eventTags": [],
-    "summary": "Extends the submission deadline for the SIG-OSRA Pre-ICIS Workshop on AI and Organizational Transformation in Lisbon. The workshop is nearly full with only two spots remaining for new submissions."
+    "summary": "Extends the submission deadline for the SIG-OSRA Pre-ICIS Workshop on AI and Organizational Transformation in Lisbon. The workshop is nearly full with only two spots remaining for new submissions.",
+    "title": "SIG-OSRA Pre-ICIS 2026 Workshop: AI and Organizational Transformation, Lisbon",
+    "cfp": true
   },
   "780c58c054e0651a": {
     "typeTags": [
@@ -2057,7 +2437,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks proposals for a healthcare mini-track at AMCIS 2027 in São Paulo, Brazil, focusing on health informatics and health information technology. The conference runs from July 26 to 30, 2027."
+    "summary": "Seeks proposals for a healthcare mini-track at AMCIS 2027 in São Paulo, Brazil, focusing on health informatics and health information technology. The conference runs from July 26 to 30, 2027.",
+    "title": "AMCIS 2027: Mini-track Proposals, Healthcare",
+    "cfp": false
   },
   "2cc19bbe0d211a02": {
     "typeTags": [
@@ -2069,7 +2451,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Accepts paper presentations for the 12th SIGPHIL@ICIS Workshop on Native IS Theories, held on Dec 13-14 during ICIS. Keynote speakers include Varun Grover and Kalle Lyytinen."
+    "summary": "Accepts paper presentations for the 12th SIGPHIL@ICIS Workshop on Native IS Theories, held on Dec 13-14 during ICIS. Keynote speakers include Varun Grover and Kalle Lyytinen.",
+    "title": "SIGPHIL@ICIS Workshop on Native IS Theories",
+    "cfp": true
   },
   "69f8ce69f12b9c42": {
     "typeTags": [
@@ -2079,7 +2463,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Invites submissions to five peer-reviewed open-access journals covering AI, information systems, and innovation. Submissions are accepted on a rolling basis with no publication or submission fees."
+    "summary": "Invites submissions to five peer-reviewed open-access journals covering AI, information systems, and innovation. Submissions are accepted on a rolling basis with no publication or submission fees.",
+    "title": "Five Open-Access Journals in AI, Information Systems, and Innovation",
+    "cfp": true
   },
   "071e2957a9e9ff28": {
     "typeTags": [
@@ -2089,7 +2475,9 @@
     "eventTags": [
       "UKAIS"
     ],
-    "summary": "Seeks full and developmental papers for the ISOS track at UKAIS 2027 in the UK. Submissions are due October 30, 2026, and selected full papers will be added to the AIS eLibrary."
+    "summary": "Seeks full and developmental papers for the ISOS track at UKAIS 2027 in the UK. Submissions are due October 30, 2026, and selected full papers will be added to the AIS eLibrary.",
+    "title": "UKAIS 2027: Information Systems, Organisations and Society, Bath, UK",
+    "cfp": true
   },
   "a4beb4c06bb457d0": {
     "typeTags": [
@@ -2097,7 +2485,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites applications for a tenure track faculty position in the Computer Information Systems Department at California State Polytechnic University Pomona."
+    "summary": "Invites applications for a tenure track faculty position in the Computer Information Systems Department at California State Polytechnic University Pomona.",
+    "title": "Tenure Track Faculty Position, Computer Information Systems, California State Polytechnic University Pomona",
+    "cfp": false
   },
   "f30cd0b4b99d5258": {
     "typeTags": [
@@ -2108,7 +2498,9 @@
       "Theory & Methods"
     ],
     "eventTags": [],
-    "summary": "Seeks papers on AI agents making autonomous decisions in organizations. The special issue explores how decision science adapts to agent-native environments."
+    "summary": "Seeks papers on AI agents making autonomous decisions in organizations. The special issue explores how decision science adapts to agent-native environments.",
+    "title": "Decision Sciences Journal: Decisions in the Agentic Era",
+    "cfp": true
   },
   "52eb22422cb4e1d1": {
     "typeTags": [
@@ -2118,7 +2510,9 @@
     "eventTags": [
       "CAiSE"
     ],
-    "summary": "The 39th CAiSE conference will be held in Seville, Spain, from June 7 to 11, 2027. Submissions are due November 4, 2026, for abstracts and November 15, 2026, for full papers."
+    "summary": "The 39th CAiSE conference will be held in Seville, Spain, from June 7 to 11, 2027. Submissions are due November 4, 2026, for abstracts and November 15, 2026, for full papers.",
+    "title": "CAiSE 2027: Advanced Information Systems Engineering",
+    "cfp": true
   },
   "71c02d768da5c98d": {
     "typeTags": [
@@ -2130,7 +2524,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks mini-track proposals for the 'Reimagining Digital Government' track at AMCIS 2027 in São Paulo. The event takes place on July 28-30, 2027."
+    "summary": "Seeks mini-track proposals for the 'Reimagining Digital Government' track at AMCIS 2027 in São Paulo. The event takes place on July 28-30, 2027.",
+    "title": "AMCIS 2027: Mini-track Proposals, Reimagining Digital Government",
+    "cfp": false
   },
   "1a263f53eeffef7f": {
     "typeTags": [
@@ -2143,7 +2539,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "Invites papers on anthropomorphic AI and human collaboration for ECIS 2027. The track explores how humans interact with AI systems that mimic human traits."
+    "summary": "Invites papers on anthropomorphic AI and human collaboration for ECIS 2027. The track explores how humans interact with AI systems that mimic human traits.",
+    "title": "ECIS 2027: Anthropomorphic AI and Human Collaboration",
+    "cfp": true
   },
   "097aa1a7c4bced55": {
     "typeTags": [
@@ -2151,7 +2549,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a 9-month, non-tenure track Assistant Professor in Information Systems at New Mexico State University. The position is fully remote and starts January 14, 2027."
+    "summary": "Seeks a 9-month, non-tenure track Assistant Professor in Information Systems at New Mexico State University. The position is fully remote and starts January 14, 2027.",
+    "title": "Assistant Professor, Information Systems, New Mexico State University",
+    "cfp": false
   },
   "b851a8f617517972": {
     "typeTags": [
@@ -2164,7 +2564,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks proposals for a mini-track on data science, analytics, and AI for digital humanities at AMCIS 2027 in São Paulo. Submissions are due October 15th."
+    "summary": "Seeks proposals for a mini-track on data science, analytics, and AI for digital humanities at AMCIS 2027 in São Paulo. Submissions are due October 15th.",
+    "title": "AMCIS 2027: Mini-track Proposals, Data Science, Analytics, and AI for Digital Humanities",
+    "cfp": false
   },
   "89b6b1363594cd39": {
     "typeTags": [
@@ -2178,7 +2580,9 @@
     "eventTags": [
       "AIBB"
     ],
-    "summary": "Invites proposals for special sessions and workshops for the 8th Joint International Conference on AI, Big Data and Blockchain (AIBB 2027) in Prague, Czech Republic, on August 16-18, in a hybrid format."
+    "summary": "Invites proposals for special sessions and workshops for the 8th Joint International Conference on AI, Big Data and Blockchain (AIBB 2027) in Prague, Czech Republic, on August 16-18, in a hybrid format.",
+    "title": "AIBB 2027: Special Session and Workshop Proposals, Prague",
+    "cfp": false
   },
   "62081c55e40b4694": {
     "typeTags": [
@@ -2188,7 +2592,9 @@
       "Data Science & Analytics"
     ],
     "eventTags": [],
-    "summary": "A non-tenure track teaching position at Florida State University's College of Business starting August 2027, requiring teaching undergraduate courses in Business Analytics and Information Systems."
+    "summary": "A non-tenure track teaching position at Florida State University's College of Business starting August 2027, requiring teaching undergraduate courses in Business Analytics and Information Systems.",
+    "title": "Teaching Faculty, Business Analytics and Information Systems, Florida State University",
+    "cfp": false
   },
   "83dfba88b19a7ed7": {
     "typeTags": [
@@ -2200,7 +2606,9 @@
     "eventTags": [
       "CIST"
     ],
-    "summary": "The Conference on Information Systems and Technology (CIST 2026) will be held in San Francisco on October 31–November 1, 2026, with the theme 'Agentic AI in Action: Building and Governing the AI Ecosystem'."
+    "summary": "The Conference on Information Systems and Technology (CIST 2026) will be held in San Francisco on October 31–November 1, 2026, with the theme 'Agentic AI in Action: Building and Governing the AI Ecosystem'.",
+    "title": "CIST 2026: Conference on Information Systems and Technology, San Francisco",
+    "cfp": false
   },
   "76384ea96776fe46": {
     "typeTags": [
@@ -2212,7 +2620,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks proposals for a mini-track on AI and semantic technologies for intelligent information systems at AMCIS 2027 in São Paulo, Brazil. Submissions are due October 15, 2026."
+    "summary": "Seeks proposals for a mini-track on AI and semantic technologies for intelligent information systems at AMCIS 2027 in São Paulo, Brazil. Submissions are due October 15, 2026.",
+    "title": "AMCIS 2027: Mini-track Proposals, AI and Semantic Technologies",
+    "cfp": false
   },
   "5434e0a5e22e3877": {
     "typeTags": [
@@ -2224,7 +2634,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Seeks minitrack proposals on data studies, examining how data are designed, produced, and governed. Submissions are due October 15, 2026, for the AMCIS 2027 conference."
+    "summary": "Seeks minitrack proposals on data studies, examining how data are designed, produced, and governed. Submissions are due October 15, 2026, for the AMCIS 2027 conference.",
+    "title": "AMCIS 2027: Mini-track Proposals, Data Studies",
+    "cfp": false
   },
   "ac55175be8298033": {
     "typeTags": [
@@ -2234,7 +2646,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Seeks multiple tenure-line faculty in applied AI systems at the assistant or associate professor rank to start in August 2027 at the University Park campus in State College, Pennsylvania."
+    "summary": "Seeks multiple tenure-line faculty in applied AI systems at the assistant or associate professor rank to start in August 2027 at the University Park campus in State College, Pennsylvania.",
+    "title": "Multiple Tenure Line Faculty, Information Sciences and Technology, Penn State",
+    "cfp": false
   },
   "a5b6c34d5d4a4f0e": {
     "typeTags": [
@@ -2246,7 +2660,9 @@
     "eventTags": [
       "AMCIS"
     ],
-    "summary": "Invites proposals for minitracks on artificial intelligence and autonomous systems, focusing on machine agency, oversight, and human meaning. The track is part of the AMCIS 2027 conference."
+    "summary": "Invites proposals for minitracks on artificial intelligence and autonomous systems, focusing on machine agency, oversight, and human meaning. The track is part of the AMCIS 2027 conference.",
+    "title": "AMCIS 2027: Mini-track Proposals, Artificial Intelligence and Autonomous Systems",
+    "cfp": false
   },
   "35301faae14c307d": {
     "typeTags": [
@@ -2258,7 +2674,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "Seeks papers on information systems policy, regulation, and impact, aiming to shape policy-making and foster real-world impact. Submissions are due October 30, 2026, for the ECIS 2027 conference in Luxembourg City."
+    "summary": "Seeks papers on information systems policy, regulation, and impact, aiming to shape policy-making and foster real-world impact. Submissions are due October 30, 2026, for the ECIS 2027 conference in Luxembourg City.",
+    "title": "ECIS 2027: Information Systems Policy, Regulation and Impact",
+    "cfp": true
   },
   "f319d6acaa435abc": {
     "typeTags": [
@@ -2266,7 +2684,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Features a talk by Prof. Warut Khern-am-nuai from McGill University on emerging IS research on Wednesday, October 14, 2026, from 10:00 to 11:00 AM Pacific Time, available in hybrid format."
+    "summary": "Features a talk by Prof. Warut Khern-am-nuai from McGill University on emerging IS research on Wednesday, October 14, 2026, from 10:00 to 11:00 AM Pacific Time, available in hybrid format.",
+    "title": "IS Research SPARKS: Prof. Warut Khern-am-nuai, University of Nevada, Reno",
+    "cfp": false
   },
   "f42cb2f785b3d3f5": {
     "typeTags": [
@@ -2276,7 +2696,9 @@
       "Cybersecurity & Privacy"
     ],
     "eventTags": [],
-    "summary": "A one-year post-doc position in Cybersecurity in Organizations at the University of Waterloo pays up to $75,000 plus benefits. The role starts January 1, 2027, and applications close on October 30, 2026. The position is full-time in Waterloo, ON."
+    "summary": "A one-year post-doc position in Cybersecurity in Organizations at the University of Waterloo pays up to $75,000 plus benefits. The role starts January 1, 2027, and applications close on October 30, 2026. The position is full-time in Waterloo, ON.",
+    "title": "Post-Doctoral Scholar, Cybersecurity, University of Waterloo",
+    "cfp": false
   },
   "ba6f361fe6c6bb8e": {
     "typeTags": [
@@ -2286,7 +2708,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "The University of Oslo seeks a 3-year postdoc to develop Action-Oriented Modeling for machine learning models, working with teams in ten countries. The position is fully funded with no teaching duties and is part of the Norwegian Centre for Trustworthy AI."
+    "summary": "The University of Oslo seeks a 3-year postdoc to develop Action-Oriented Modeling for machine learning models, working with teams in ten countries. The position is fully funded with no teaching duties and is part of the Norwegian Centre for Trustworthy AI.",
+    "title": "Postdoc, Trustworthy AI, University of Oslo",
+    "cfp": false
   },
   "2e7573df7535f072": {
     "typeTags": [
@@ -2298,7 +2722,9 @@
     "eventTags": [
       "ISJ Paper Development Workshop"
     ],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": true
   },
   "10d6db411f8b945f": {
     "typeTags": [
@@ -2308,7 +2734,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "The ECIS 2027 conference in Luxembourg invites submissions of 16-page or 8-page papers to the 'Algorithmic Management and Decision-Making' track. The track explores how algorithms delegate managerial work and its implications for organizations."
+    "summary": "The ECIS 2027 conference in Luxembourg invites submissions of 16-page or 8-page papers to the 'Algorithmic Management and Decision-Making' track. The track explores how algorithms delegate managerial work and its implications for organizations.",
+    "title": "ECIS 2027 Track #4: Algorithmic Management and Decision-Making",
+    "cfp": true
   },
   "f382517bd38dc8a2": {
     "typeTags": [
@@ -2320,7 +2748,9 @@
     "eventTags": [
       "BIGS"
     ],
-    "summary": "The Bright Internet Global Symposium (BIGS) 2026 is a virtual workshop on December 11, 2026, with a call for papers on 'Bright Digital Futures in the Age of Responsible AI'. The deadline for submissions has been extended to October 17, 2026."
+    "summary": "The Bright Internet Global Symposium (BIGS) 2026 is a virtual workshop on December 11, 2026, with a call for papers on 'Bright Digital Futures in the Age of Responsible AI'. The deadline for submissions has been extended to October 17, 2026.",
+    "title": "BIGS 2026: Bright Digital Futures in the Age of Responsible AI",
+    "cfp": true
   },
   "001af4fd11a57b8b": {
     "typeTags": [
@@ -2333,7 +2763,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Seeks research on AI-enabled organizational transformation, including governance and employee experimentation. Submissions are due October 8, and the workshop takes place in Lisbon on December 12, 2026."
+    "summary": "Seeks research on AI-enabled organizational transformation, including governance and employee experimentation. Submissions are due October 8, and the workshop takes place in Lisbon on December 12, 2026.",
+    "title": "SIG OSRA Pre-ICIS 2026 Workshop: AI and Organizational Transformation",
+    "cfp": true
   },
   "ae8cc76ad73de26c": {
     "typeTags": [
@@ -2345,7 +2777,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Seeks extended abstracts (2000-3000 words) on theory building and conceptual foundations. Submissions are due October 2, and accepted authors must register by November 30."
+    "summary": "Seeks extended abstracts (2000-3000 words) on theory building and conceptual foundations. Submissions are due October 2, and accepted authors must register by November 30.",
+    "title": "JAIS Theory Development Workshop - ICIS 2026",
+    "cfp": true
   },
   "9b9eebdd8096df31": {
     "typeTags": [
@@ -2357,7 +2791,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "Invites research on how digital technologies shape organizational and societal boundaries through innovation, adoption, and diffusion, considering socio-technical and regulatory dimensions."
+    "summary": "Invites research on how digital technologies shape organizational and societal boundaries through innovation, adoption, and diffusion, considering socio-technical and regulatory dimensions.",
+    "title": "ECIS 2027: IS Innovation, Adoption and Diffusion",
+    "cfp": true
   },
   "0ddcf385ce55c90a": {
     "typeTags": [
@@ -2365,7 +2801,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks a tenure-track Assistant Professor to teach IT courses at MGA, including undergraduate and graduate levels. Requires experience in cybersecurity, cloud computing, software development, or GIS. Travel between campuses is required."
+    "summary": "Seeks a tenure-track Assistant Professor to teach IT courses at MGA, including undergraduate and graduate levels. Requires experience in cybersecurity, cloud computing, software development, or GIS. Travel between campuses is required.",
+    "title": "Assistant Professor of Information Technology, Middle Georgia State University",
+    "cfp": false
   },
   "38d8106e4c2059e8": {
     "typeTags": [
@@ -2377,7 +2815,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Seeks proposals for short Table Talk sessions at ICIS 2026 in Lisbon to discuss community issues, research ideas, and methodological challenges. Submissions are due October 20."
+    "summary": "Seeks proposals for short Table Talk sessions at ICIS 2026 in Lisbon to discuss community issues, research ideas, and methodological challenges. Submissions are due October 20.",
+    "title": "ICIS 2026: Table Talk Proposals",
+    "cfp": false
   },
   "5dfdc70b2b8861d0": {
     "typeTags": [
@@ -2387,7 +2827,9 @@
     "eventTags": [
       "ISF"
     ],
-    "summary": "Registrations are now open for the 11th Information Systems Foundations Workshop in Brisbane, focusing on theorising IS resilience. The event runs from November 2-3, and is open to colleagues at any career stage, not just presenters."
+    "summary": "Registrations are now open for the 11th Information Systems Foundations Workshop in Brisbane, focusing on theorising IS resilience. The event runs from November 2-3, and is open to colleagues at any career stage, not just presenters.",
+    "title": "ISF 2026: Theorising for Information Systems Resilience in a Turbulent Digital World",
+    "cfp": false
   },
   "40443a3b64451c63": {
     "typeTags": [
@@ -2397,7 +2839,9 @@
       "Education & Teaching"
     ],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "b2f164a78aea9b25": {
     "typeTags": [
@@ -2409,7 +2853,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "Seeks papers on AI, ML, RPA and generative AI applications, agents and socio-economic issues. The 11th annual workshop takes place in Lisbon on December 13, 2026."
+    "summary": "Seeks papers on AI, ML, RPA and generative AI applications, agents and socio-economic issues. The 11th annual workshop takes place in Lisbon on December 13, 2026.",
+    "title": "Pre-ICIS SIG AI 2026: AI, Machine Learning and RPA, Lisbon",
+    "cfp": true
   },
   "826db6852dcce258": {
     "typeTags": [
@@ -2420,7 +2866,9 @@
       "Digital Government"
     ],
     "eventTags": [],
-    "summary": "Seeks papers theorizing the reciprocal relationship between AI and policy and its implications for public value. Submissions are due June 15, 2027."
+    "summary": "Seeks papers theorizing the reciprocal relationship between AI and policy and its implications for public value. Submissions are due June 15, 2027.",
+    "title": "ISJ: AI, Policy and Public Value",
+    "cfp": true
   },
   "2717601ed5be9085": {
     "typeTags": [
@@ -2428,7 +2876,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Seeks tenure-track faculty in Information Systems to join the Department of Decisions, Operations and Technology at CUHK Business School. Positions are available commencing Summer/Fall 2027."
+    "summary": "Seeks tenure-track faculty in Information Systems to join the Department of Decisions, Operations and Technology at CUHK Business School. Positions are available commencing Summer/Fall 2027.",
+    "title": "Tenure-track Faculty Positions, Information Systems, CUHK Business School",
+    "cfp": false
   },
   "74d90da1a3c71461": {
     "typeTags": [
@@ -2436,7 +2886,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": ""
+    "summary": "",
+    "title": "",
+    "cfp": false
   },
   "5efc4c4bbd56e080": {
     "typeTags": [
@@ -2446,7 +2898,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Features a talk by Prof. Alok Gupta on how large language models can help explain human decision-making."
+    "summary": "Features a talk by Prof. Alok Gupta on how large language models can help explain human decision-making.",
+    "title": "ISS Spotlight Series: Can AI Help Us Better Understand Human Decision-Making?",
+    "cfp": false
   },
   "6a9635d5122dc86e": {
     "typeTags": [
@@ -2457,7 +2911,9 @@
       "AI & GenAI"
     ],
     "eventTags": [],
-    "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026."
+    "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026.",
+    "title": "",
+    "cfp": false
   },
   "80ab2d8a9d23fffd": {
     "typeTags": [
@@ -2469,7 +2925,9 @@
     "eventTags": [
       "ECIS"
     ],
-    "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26."
+    "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26.",
+    "title": "ECIS 2027: Business Analytics Track",
+    "cfp": false
   },
   "7c4fa0ee6655a83d": {
     "typeTags": [
@@ -2481,7 +2939,9 @@
     "eventTags": [
       "DSPE Workshop"
     ],
-    "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume."
+    "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume.",
+    "title": "Digital Sourcing, Platforms and Ecosystems Workshop 2027, Obergurgl",
+    "cfp": true
   },
   "4ae8633a0cb209b0": {
     "typeTags": [
@@ -2491,7 +2951,9 @@
     "eventTags": [
       "ICSOC"
     ],
-    "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026."
+    "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026.",
+    "title": "ICSOC 2026: Tutorial Proposals, Lodz",
+    "cfp": false
   },
   "04c9b8c5bbba969f": {
     "typeTags": [
@@ -2503,7 +2965,9 @@
     "eventTags": [
       "PoEM"
     ],
-    "summary": "Invites submissions for Forum Papers on enterprise modeling topics to the PoEM 2026 satellite events in Mytilene, Greece. The events run from December 1 to 3, 2026, and the submission deadline is October 12, 2026."
+    "summary": "Invites submissions for Forum Papers on enterprise modeling topics to the PoEM 2026 satellite events in Mytilene, Greece. The events run from December 1 to 3, 2026, and the submission deadline is October 12, 2026.",
+    "title": "PoEM 2026: Practice of Enterprise Modeling, Forum Papers",
+    "cfp": true
   },
   "6e7035c651aba4b0": {
     "typeTags": [
@@ -2515,7 +2979,9 @@
     "eventTags": [
       "ICIS"
     ],
-    "summary": "A panel at ICIS Lisbon discusses how AI reshapes IS research and publishing, asking if governance needs to change. The event takes place on December 16, from 11:00 to 12:30 in Auditorium VIII, and includes audience participation."
+    "summary": "A panel at ICIS Lisbon discusses how AI reshapes IS research and publishing, asking if governance needs to change. The event takes place on December 16, from 11:00 to 12:30 in Auditorium VIII, and includes audience participation.",
+    "title": "ICIS 2026 Senior Scholars Panel: Is It (AI) Time to Change Governance in the IS Community?",
+    "cfp": false
   },
   "0cc995a6c7b4af9e": {
     "typeTags": [
@@ -2525,7 +2991,9 @@
     "eventTags": [
       "WorldCIST"
     ],
-    "summary": "Seeks papers for the 15th World Conference on Information Systems and Technologies in Cape Town and online. Submissions are due December 13; the conference runs from March 23 to 25."
+    "summary": "Seeks papers for the 15th World Conference on Information Systems and Technologies in Cape Town and online. Submissions are due December 13; the conference runs from March 23 to 25.",
+    "title": "WorldCIST 2027: World Conference on Information Systems and Technologies, Cape Town",
+    "cfp": true
   },
   "1c66f03062af3b72": {
     "typeTags": [
@@ -2533,7 +3001,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Copenhagen Business School seeks tenure-track assistant professors in Information Systems and Digitalization. The Department of Digitalization offers a collaborative research environment focused on the interplay between technology and organizations."
+    "summary": "Copenhagen Business School seeks tenure-track assistant professors in Information Systems and Digitalization. The Department of Digitalization offers a collaborative research environment focused on the interplay between technology and organizations.",
+    "title": "Tenure Track Assistant Professorships, IS and Digitalization, Copenhagen Business School",
+    "cfp": false
   },
   "6d00babcb9e473e4": {
     "typeTags": [
@@ -2541,7 +3011,9 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "Invites papers on trust and governance in data-sharing ecosystems for Information Systems Management. The special issue explores how diverse actors coordinate activities and co-create value while managing vulnerabilities and control."
+    "summary": "Invites papers on trust and governance in data-sharing ecosystems for Information Systems Management. The special issue explores how diverse actors coordinate activities and co-create value while managing vulnerabilities and control.",
+    "title": "Information Systems Management Special Issue: Trust and Governance in Data-Sharing Ecosystems",
+    "cfp": true
   },
   "eea6ec1762b68a6b": {
     "typeTags": [
@@ -2554,7 +3026,9 @@
     "eventTags": [
       "KMIS"
     ],
-    "summary": "Seeks papers for the KMIS international conference in Busan, South Korea, themed around the AI era, digital innovation, and maritime intelligence. The conference takes place from May 20 to 22, 2027."
+    "summary": "Seeks papers for the KMIS international conference in Busan, South Korea, themed around the AI era, digital innovation, and maritime intelligence. The conference takes place from May 20 to 22, 2027.",
+    "title": "KMIS 2027: Navigating the AI Era, Busan",
+    "cfp": true
   },
   "328bea71ffb841ac": {
     "typeTags": [
@@ -2562,6 +3036,8 @@
     ],
     "topicTags": [],
     "eventTags": [],
-    "summary": "This online workshop coaches scholars on writing virtuous reviews for MIS Quarterly and other journals. Participants receive feedback from senior editors on a review they prepare. Applications are due January 8, 2027."
+    "summary": "This online workshop coaches scholars on writing virtuous reviews for MIS Quarterly and other journals. Participants receive feedback from senior editors on a review they prepare. Applications are due January 8, 2027.",
+    "title": "MIS Quarterly Virtual Reviewer Development Workshop 2027",
+    "cfp": false
   }
 }
