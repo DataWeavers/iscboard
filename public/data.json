@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:22:21.433Z",
+  "lastUpdated": "2026-12-30T23:26:59.997Z",
   "messages": [
     {
       "key": "cfp amcis 2027 minitrack aipowered digital humans impacts challenges and ecosystem",
@@ -21,7 +21,8 @@
         "2026-11-03T17:30:16.000Z",
         "2026-12-29T18:02:00.000Z"
       ],
-      "title": "CFP: AMCIS 2027 Mini-Track: AI-Powered Digital Humans: Impacts, Challenges, and Ecosystem"
+      "title": "CFP: AMCIS 2027: AI-Powered Digital Humans Mini-Track",
+      "summary": "Seeks papers on AI-powered digital humans, their impacts and ecosystems. The mini-track is part of the AMCIS 2027 conference in São Paulo, Brazil, on July 28-30."
     },
     {
       "key": "acm 7th international conference on information technology for social good goodit 2027 first call for papers",
@@ -34,17 +35,17 @@
         "Conference & Workshop"
       ],
       "topicTags": [
-        "Health",
         "Sustainability"
       ],
       "eventTags": [
-        "GOODIT"
+        "GoodIT"
       ],
       "reposts": [
         "2026-12-19T12:42:43.000Z",
         "2026-12-29T11:59:13.000Z"
       ],
-      "title": "CFP: ACM 7th International Conference on Information Technology for Social Good (GoodIT 2027)"
+      "title": "CFP: GoodIT 2027: Information Technology for Social Good",
+      "summary": "Seeks papers on using technology for social good and the UN Sustainable Development Goals. The conference takes place in Larnaca, Cyprus, on September 8-10, 2027."
     },
     {
       "key": "position announcement phd students in information systems virginia commonwealth university",
@@ -54,7 +55,6 @@
       "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;bf646790.2612D",
       "snippet": "The Information Systems (IS) department of Virginia Commonwealth University’s School of Business invites Ph.D. students who will contribute to the advancement of information systems knowledge through high-quality, discipline-based scholarship. *Our application for Fall 2027 is now open until January 15, 2027*. *Assistantships for Full-Time Ph.D. Students* Graduate research and teaching assistantships are available to support our full-time Ph.D. students. Accepted and funded students receive a graduate assistantship that covers all required tuition and fees and provides an annual stipend (as compensation for teaching and/or research performed for the department). Students making satisfactory progress in the program typically receive tuition and [...]",
       "typeTags": [
-        "Job Posting",
         "PhD & Funding"
       ],
       "topicTags": [],
@@ -62,7 +62,8 @@
       "reposts": [
         "2026-12-28T22:17:53.000Z"
       ],
-      "title": "Position Announcement: Ph.D. Students in Information Systems, Virginia Commonwealth University"
+      "title": "Ph.D. Students, Information Systems, Virginia Commonwealth University",
+      "summary": "Offers full-time Ph.D. positions in Information Systems at Virginia Commonwealth University with assistantships covering tuition and fees and providing a stipend. Applications for Fall 2027 are due January 15, 2027."
     },
     {
       "key": "2nd call for applications mis quarterly virtual reviewer development workshop 45 february 2027 deadline 8 january 2027",
@@ -4873,111 +4874,6 @@
       ],
       "title": "ISF 2026: Theorising for Information Systems Resilience in a Turbulent Digital World",
       "summary": "Registrations are now open for the 11th Information Systems Foundations Workshop in Brisbane, focusing on theorising IS resilience. The event runs from November 2-3, and is open to colleagues at any career stage, not just presenters."
-    },
-    {
-      "key": "unlvs new phd program in business",
-      "subject": "UNLV’s new PhD program in Business",
-      "sender": "Sutirtha Chatterjee",
-      "date": "2026-10-01T20:57:39.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;8246728b.2610A",
-      "snippet": "Full message available at: UNLV’s new PhD program in Business",
-      "typeTags": [
-        "PhD & Funding"
-      ],
-      "topicTags": [
-        "Education & Teaching"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-10-01T20:57:39.000Z"
-      ],
-      "title": "UNLV’s new PhD program in Business",
-      "summary": ""
-    },
-    {
-      "key": "the governance illusion why boards mistake compliance for cyber and ai readiness",
-      "subject": "The Governance Illusion: Why Boards Mistake Compliance for Cyber and AI Readiness",
-      "sender": "Dave Chatterjee, Ph.D.",
-      "date": "2026-10-01T12:00:00.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;e7801ad0.2610A",
-      "snippet": "Dear Colleagues: I am delighted to share my latest article, The Governance Illusion: Why Boards Mistake Compliance for Cyber and AI Readiness&lt;https://doi.org/10.1287/LYTX.2026.03.14&gt; published September 29, 2026, in The INFORMS Analytics Magazine: [cid:6ce2ef32-2b1c-41be-9569-38745155e9dc]&lt;https://doi.org/10.1287/LYTX.2026.03.14&gt; Boards are asking more cybersecurity and AI governance questions than ever, yet post-incident reviews keep surfacing the same finding: the board had confirmed that policies existed and audits had been passed, but never confirmed that the organization could actually detect, contain, and recover from a real cyber incident or AI failure. Overseeing the paperwork of governance is not the same as overseeing the capability itself. The article explores [...]",
-      "typeTags": [
-        "Publication & News"
-      ],
-      "topicTags": [
-        "Cybersecurity & Privacy",
-        "AI & GenAI"
-      ],
-      "eventTags": [],
-      "reposts": [
-        "2026-10-01T12:00:00.000Z"
-      ],
-      "title": "The Governance Illusion: Why Boards Mistake Compliance for Cyber and AI Readiness",
-      "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026."
-    },
-    {
-      "key": "call for papers ecis 2027 track 06 business analytics",
-      "subject": "Call for Papers: ECIS 2027 – Track 06 | Business Analytics",
-      "sender": "Caddie Gao",
-      "date": "2026-10-01T07:46:25.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;5714eb5f.2610A",
-      "snippet": "(Apologies for cross-posting) === CALL FOR PAPERS === 35th European Conference on Information Systems (ECIS 2027) 21–26 May 2027, Luxembourg City, Luxembourg https://ecis2027.uni.lu/ Deadline for paper submissions: 30 October 2026 Track 06 | Business Analytics https://ecis2027.uni.lu/track-06/ Dear Colleagues, We cordially invite you to submit your latest research on the design, analysis and use of analytical information systems to the Business Analytics track at ECIS 2027. [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [
-        "Data Science & Analytics"
-      ],
-      "eventTags": [
-        "ECIS"
-      ],
-      "reposts": [
-        "2026-10-01T07:46:25.000Z"
-      ],
-      "title": "CFP: ECIS 2027: Business Analytics Track",
-      "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26."
-    },
-    {
-      "key": "deadline extended phd stipend 18th digital sourcing platforms and ecosystems workshop obergurgl",
-      "subject": "Deadline Extended & PhD stipend: 18th Digital Sourcing, Platforms and Ecosystems Workshop, Obergurgl",
-      "sender": "Schreieck, Maximilian",
-      "date": "2026-10-01T06:38:41.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;af5a200.2610A",
-      "snippet": "Dear colleagues, We have extended the submission deadline for the 18th DSPE Workshop: extended abstracts are now due on 16 October 2026. The workshop takes place in Obergurgl, Austria, from 29 March to 1 April 2027. Selected papers will be invited to the Electronic Markets fast track and to an edited Springer volume. Full call for papers: https://communities.aisnet.org/sigdspe-thrive/dspe-conferences-and-workshops/dspeworkshop [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [
-        "Digital Platforms"
-      ],
-      "eventTags": [
-        "DSPE Workshop"
-      ],
-      "reposts": [
-        "2026-10-01T06:38:41.000Z"
-      ],
-      "title": "CFP: Digital Sourcing, Platforms and Ecosystems Workshop 2027, Obergurgl",
-      "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume."
-    },
-    {
-      "key": "icsoc 2026 call for tutorials",
-      "subject": "ICSOC 2026 Call for Tutorials",
-      "sender": "Aneta Poniszewska-Marańda I72",
-      "date": "2026-09-30T19:40:07.000Z",
-      "url": "https://listserv.isworld.org/scripts/wa-ISWORLD.exe?A2=AISWORLD;ede357e8.2609E",
-      "snippet": "ICSOC 2026 Call for Tutorials 24th International Conference on Service-Oriented Computing (December 1-4, 2026, Lodz, Poland) Conference Website: https://icsoc2026.it.p.lodz.pl/ * Call for Tutorials * ICSOC, the International Conference on Service-Oriented Computing, is the premier international forum for academics, industry researchers, developers, and practitioners to report and share groundbreaking work in service-oriented computing. ICSOC fosters cross-community scientific excellence and provides a high-quality forum for presenting results and discussing ideas that advance our knowledge and understanding of service computing. ICSOC 2026, the 24th event in this series, will take place in Lodz, Poland, from 1 to 4 December 2026. ICSOC 2026 will [...]",
-      "typeTags": [
-        "Conference & Workshop"
-      ],
-      "topicTags": [],
-      "eventTags": [
-        "ICSOC"
-      ],
-      "reposts": [
-        "2026-09-30T19:40:07.000Z"
-      ],
-      "title": "ICSOC 2026: Tutorial Proposals, Lodz",
-      "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026."
     }
   ]
 }

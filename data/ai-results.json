@@ -2773,18 +2773,6 @@
     "title": "ISF 2026: Theorising for Information Systems Resilience in a Turbulent Digital World",
     "cfp": false
   },
-  "40443a3b64451c63": {
-    "typeTags": [
-      "PhD & Funding"
-    ],
-    "topicTags": [
-      "Education & Teaching"
-    ],
-    "eventTags": [],
-    "summary": "",
-    "title": "",
-    "cfp": false
-  },
   "b2f164a78aea9b25": {
     "typeTags": [
       "Conference & Workshop"
@@ -2842,59 +2830,6 @@
     "eventTags": [],
     "summary": "Features a talk by Prof. Alok Gupta on how large language models can help explain human decision-making.",
     "title": "ISS Spotlight Series: Can AI Help Us Better Understand Human Decision-Making?",
-    "cfp": false
-  },
-  "6a9635d5122dc86e": {
-    "typeTags": [
-      "Publication & News"
-    ],
-    "topicTags": [
-      "Cybersecurity & Privacy",
-      "AI & GenAI"
-    ],
-    "eventTags": [],
-    "summary": "Announces a new article in The INFORMS Analytics Magazine about how corporate boards focus on compliance paperwork rather than actual cyber and AI readiness. It was published on September 29, 2026.",
-    "title": "",
-    "cfp": false
-  },
-  "80ab2d8a9d23fffd": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Data Science & Analytics"
-    ],
-    "eventTags": [
-      "ECIS"
-    ],
-    "summary": "Invites submissions on the design, analysis, and use of analytical information systems for the Business Analytics track at ECIS 2027. Submissions are due October 30, 2026, and the conference takes place in Luxembourg City from May 21 to 26.",
-    "title": "ECIS 2027: Business Analytics Track",
-    "cfp": false
-  },
-  "7c4fa0ee6655a83d": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Digital Platforms"
-    ],
-    "eventTags": [
-      "DSPE Workshop"
-    ],
-    "summary": "Extends the submission deadline for the 18th Digital Sourcing, Platforms and Ecosystems Workshop to October 16, 2026. The workshop in Obergurgl, Austria, runs from March 29 to April 1, 2027, and offers a PhD stipend. Selected papers will be fast-tracked to Electronic Markets and a Springer volume.",
-    "title": "Digital Sourcing, Platforms and Ecosystems Workshop 2027, Obergurgl",
-    "cfp": true
-  },
-  "4ae8633a0cb209b0": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [],
-    "eventTags": [
-      "ICSOC"
-    ],
-    "summary": "Invites proposals for tutorials on service-oriented computing for ICSOC 2026. The conference takes place in Lodz, Poland, from December 1 to 4, 2026.",
-    "title": "ICSOC 2026: Tutorial Proposals, Lodz",
     "cfp": false
   },
   "6e7035c651aba4b0": {
@@ -2966,6 +2901,44 @@
     "eventTags": [],
     "summary": "This online workshop coaches scholars on writing virtuous reviews for MIS Quarterly and other journals. Participants receive feedback from senior editors on a review they prepare. Applications are due January 8, 2027.",
     "title": "MIS Quarterly Virtual Reviewer Development Workshop 2027",
+    "cfp": false
+  },
+  "79b1d4179af7e05c": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI"
+    ],
+    "eventTags": [
+      "AMCIS"
+    ],
+    "summary": "Seeks papers on AI-powered digital humans, their impacts and ecosystems. The mini-track is part of the AMCIS 2027 conference in São Paulo, Brazil, on July 28-30.",
+    "title": "AMCIS 2027: AI-Powered Digital Humans Mini-Track",
+    "cfp": true
+  },
+  "cb63670f5e2ecbdd": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "Sustainability"
+    ],
+    "eventTags": [
+      "GoodIT"
+    ],
+    "summary": "Seeks papers on using technology for social good and the UN Sustainable Development Goals. The conference takes place in Larnaca, Cyprus, on September 8-10, 2027.",
+    "title": "GoodIT 2027: Information Technology for Social Good",
+    "cfp": true
+  },
+  "332829f8a841a1bb": {
+    "typeTags": [
+      "PhD & Funding"
+    ],
+    "topicTags": [],
+    "eventTags": [],
+    "summary": "Offers full-time Ph.D. positions in Information Systems at Virginia Commonwealth University with assistantships covering tuition and fees and providing a stipend. Applications for Fall 2027 are due January 15, 2027.",
+    "title": "Ph.D. Students, Information Systems, Virginia Commonwealth University",
     "cfp": false
   }
 }
