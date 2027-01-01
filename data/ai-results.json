@@ -2737,42 +2737,6 @@
     "title": "ECIS 2027: IS Innovation, Adoption and Diffusion",
     "cfp": true
   },
-  "0ddcf385ce55c90a": {
-    "typeTags": [
-      "Job Posting"
-    ],
-    "topicTags": [],
-    "eventTags": [],
-    "summary": "Seeks a tenure-track Assistant Professor to teach IT courses at MGA, including undergraduate and graduate levels. Requires experience in cybersecurity, cloud computing, software development, or GIS. Travel between campuses is required.",
-    "title": "Assistant Professor of Information Technology, Middle Georgia State University",
-    "cfp": false
-  },
-  "38d8106e4c2059e8": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [
-      "Theory & Methods"
-    ],
-    "eventTags": [
-      "ICIS"
-    ],
-    "summary": "Seeks proposals for short Table Talk sessions at ICIS 2026 in Lisbon to discuss community issues, research ideas, and methodological challenges. Submissions are due October 20.",
-    "title": "ICIS 2026: Table Talk Proposals",
-    "cfp": false
-  },
-  "5dfdc70b2b8861d0": {
-    "typeTags": [
-      "Conference & Workshop"
-    ],
-    "topicTags": [],
-    "eventTags": [
-      "ISF"
-    ],
-    "summary": "Registrations are now open for the 11th Information Systems Foundations Workshop in Brisbane, focusing on theorising IS resilience. The event runs from November 2-3, and is open to colleagues at any career stage, not just presenters.",
-    "title": "ISF 2026: Theorising for Information Systems Resilience in a Turbulent Digital World",
-    "cfp": false
-  },
   "b2f164a78aea9b25": {
     "typeTags": [
       "Conference & Workshop"
@@ -2940,5 +2904,20 @@
     "summary": "Offers full-time Ph.D. positions in Information Systems at Virginia Commonwealth University with assistantships covering tuition and fees and providing a stipend. Applications for Fall 2027 are due January 15, 2027.",
     "title": "Ph.D. Students, Information Systems, Virginia Commonwealth University",
     "cfp": false
+  },
+  "0f80840f6924d49d": {
+    "typeTags": [
+      "Conference & Workshop"
+    ],
+    "topicTags": [
+      "AI & GenAI",
+      "Digital Platforms"
+    ],
+    "eventTags": [
+      "Smart Tourism Forum"
+    ],
+    "summary": "Seeks papers on AI-enabled destinations, human-AI interaction and tourism governance. Submissions are due February 28, 2027; the forum runs June 28 to July 1, 2027, in Busan.",
+    "title": "Smart Tourism Forum 2027, Busan, South Korea",
+    "cfp": true
   }
 }
